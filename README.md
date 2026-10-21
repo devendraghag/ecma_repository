@@ -1,6 +1,81 @@
-# ECMAScript Learning
+# ECMAScript Learning Lab
 
-## Additional modules
+**Read a concept. Predict the output. Run the example. Make it your own.**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Runtime-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Hands-on learning](https://img.shields.io/badge/Learning-Hands--on-2563EB?style=flat-square)
+
+A hands-on JavaScript and ECMAScript reference for developers who want to understand language behavior through small, focused programs. Explore fundamentals, functions, objects, modules and modern APIs, then reinforce each topic with practice.
+
+[Quick start](#quick-start) · [Learning paths](#choose-a-learning-path) · [Study routine](#a-simple-study-routine) · [Module catalog](#module-catalog) · [Verification](#verification)
+
+## What you will find
+
+- **Topic-focused folders** that keep explanations and examples together.
+- **An extended catalog** documenting 119 additional modules, 1,190 runnable examples and 1,785 unsolved exercises.
+- **Progressive examples:** the modules guide moves from easy programs to harder cases and a real-world or interview example.
+- **Practice and revision:** module READMEs explain concepts, execution instructions and questions to check your understanding.
+- **Runtime-aware verification:** unsupported native APIs are reported separately as skipped.
+
+## Quick start
+
+Install Node.js and Git, then clone the repository:
+
+```bash
+git clone https://github.com/devendraghag/ecma_repository.git
+cd ecma_repository
+node --version
+node modules/01-named-import.js
+```
+
+The last command runs the first [ECMAScript modules example](modules/01-named-import.js). Read the [module guide](modules/README.md), explore the remaining examples, then try [practice.js](modules/practice.js).
+
+Use a current Node.js release. Support for newer APIs varies by runtime; check the relevant module notes if a feature is unavailable. Run the Node-based course verifier directly:
+
+```bash
+node scripts/verify-course.cjs
+```
+
+## Choose a learning path
+
+| Your goal | Suggested starting points |
+| --- | --- |
+| Build a strong foundation | [Data types](data-types/README.md) → [Type conversion](type-conversion/README.md) → [Equality](equality-comparison/README.md) → [Array basics](array-basics/README.md) |
+| Understand functions and scope | [Functions](function/README.md) → [Lexical scope](lexical-scope/README.md) → [Call](function-call/README.md) → [Apply](function-apply/README.md) → [Bind](function-bind/README.md) |
+| Write modular JavaScript | [Modules](modules/README.md) → [Classes](classes/README.md) → [Inheritance](class-inheritance/README.md) → [Dynamic import](dynamic-import/README.md) |
+| Explore objects and collections | [Prototypes](object-prototypes/README.md) → [Property descriptors](property-descriptors/README.md) → [Collection iteration](collection-iteration/README.md) → [Proxy](proxy/README.md) |
+| Study advanced language behavior | [Typed arrays](typed-arrays/README.md) → [ArrayBuffer](array-buffer/README.md) → [DataView](data-view/README.md) → [Async generators](async-generator-interaction/README.md) |
+
+Returning for interview revision? Pick a topic, explain its rules aloud, predict an example output, and attempt a practice exercise before checking the guide.
+
+## A simple study routine
+
+1. **Read** the topic README and its important rules.
+2. **Predict** the output before executing an example.
+3. **Run** the program and explain any difference from your prediction.
+4. **Experiment** locally by changing one input or condition.
+5. **Practice** with the module exercises and revision questions.
+
+> **For Java developers:** compare actual JavaScript behavior rather than assuming a direct Java equivalent. Pay particular attention to dynamic typing, coercion, prototypes, lexical scope and asynchronous execution.
+
+<details>
+<summary><strong>Try a 20-minute learning session</strong></summary>
+
+- 5 minutes: read one module explanation and its rules.
+- 5 minutes: predict and run two examples.
+- 5 minutes: vary an input and explain the result.
+- 5 minutes: attempt one exercise without copying the solution.
+
+Keep a note of the behavior that surprised you and revisit it the next day.
+
+</details>
+
+## Module catalog
+
+The full index below preserves the course links and edition labels. Use it as a reference after choosing a starting point above.
+
+### Additional modules
 
 These 119 modules extend the original course with 1190 runnable examples and 1785 unsolved exercises. Each folder has ten formatted examples, a README, and practice.js.
 
