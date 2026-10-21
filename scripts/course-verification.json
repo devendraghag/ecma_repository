@@ -1,0 +1,4949 @@
+{
+  "node": "v24.22.0",
+  "examples": 1190,
+  "passed": 1130,
+  "skipped": 60,
+  "failed": 0,
+  "results": [
+    {
+      "file": "aggregate-error/01-construct.js",
+      "status": "passed"
+    },
+    {
+      "file": "aggregate-error/02-name.js",
+      "status": "passed"
+    },
+    {
+      "file": "aggregate-error/03-error-subclass.js",
+      "status": "passed"
+    },
+    {
+      "file": "aggregate-error/04-messages.js",
+      "status": "passed"
+    },
+    {
+      "file": "aggregate-error/05-arbitrary-errors.js",
+      "status": "passed"
+    },
+    {
+      "file": "aggregate-error/06-empty.js",
+      "status": "passed"
+    },
+    {
+      "file": "aggregate-error/07-iterable-input.js",
+      "status": "passed"
+    },
+    {
+      "file": "aggregate-error/08-cause.js",
+      "status": "passed"
+    },
+    {
+      "file": "aggregate-error/09-catch.js",
+      "status": "passed"
+    },
+    {
+      "file": "aggregate-error/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "arguments-object/01-count.js",
+      "status": "passed"
+    },
+    {
+      "file": "arguments-object/02-index.js",
+      "status": "passed"
+    },
+    {
+      "file": "arguments-object/03-not-array.js",
+      "status": "passed"
+    },
+    {
+      "file": "arguments-object/04-convert.js",
+      "status": "passed"
+    },
+    {
+      "file": "arguments-object/05-spread.js",
+      "status": "passed"
+    },
+    {
+      "file": "arguments-object/06-strict-unmapped.js",
+      "status": "passed"
+    },
+    {
+      "file": "arguments-object/07-sloppy-mapped.js",
+      "status": "passed"
+    },
+    {
+      "file": "arguments-object/08-default-unmapped.js",
+      "status": "passed"
+    },
+    {
+      "file": "arguments-object/09-arrow-lexical-access.js",
+      "status": "passed"
+    },
+    {
+      "file": "arguments-object/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-basics/01-push-pop.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-basics/02-shift-unshift.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-basics/03-slice.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-basics/04-negative-slice.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-basics/05-splice-removed.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-basics/06-numeric-sort.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-basics/07-sparse-slots.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-basics/08-truncate.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-basics/09-shallow-slice.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-basics/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer-transfer/01-transfer-bytes.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer-transfer/02-source-detached.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer-transfer/03-new-length.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer-transfer/04-zero-extension.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer-transfer/05-truncate.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer-transfer/06-old-view.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer-transfer/07-fixed-destination.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer-transfer/08-retain-resizing.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer-transfer/09-second-transfer.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer-transfer/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer/01-byte-length.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer/02-zero-initialized.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer/03-shared-views.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer/04-view-predicate.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer/05-slice-copy.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer/06-offset-view.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer/07-buffer-identity.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer/08-alignment-failure.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer/09-empty.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-buffer/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-copy-within/01-copy-suffix.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-copy-within/02-end.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-copy-within/03-overlap.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-copy-within/04-negative-target.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-copy-within/05-negative-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-copy-within/06-same-array.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-copy-within/07-length.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-copy-within/08-empty.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-copy-within/09-holes-copied.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-copy-within/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-fill/01-all.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-fill/02-start.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-fill/03-exclusive-end.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-fill/04-negative-start.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-fill/05-empty-range.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-fill/06-same-array.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-fill/07-empty-array.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-fill/08-sparse.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-fill/09-shared-reference.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-fill/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-from-async/01-async-generator.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-from-async/02-promises.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-from-async/03-sync-iterable.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-from-async/04-string.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-from-async/05-array-like.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-from-async/06-async-mapper.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-from-async/07-mapper-index.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-from-async/08-empty.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-from-async/09-source-error.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-from-async/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-index-of/01-first.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-index-of/02-last.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-index-of/03-missing.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-index-of/04-start.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-index-of/05-negative-start.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-index-of/06-backward-start.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-index-of/07-types.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-index-of/08-nan.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-index-of/09-identity.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-index-of/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-is-array/01-array.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-is-array/02-empty.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-is-array/03-object.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-is-array/04-array-like.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-is-array/05-null.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-is-array/06-typed-array.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-is-array/07-array-prototype.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-is-array/08-fake-prototype.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-is-array/09-proxy.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-is-array/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-iterators/01-keys.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-iterators/02-values.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-iterators/03-entries.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-iterators/04-next.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-iterators/05-sparse-keys.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-iterators/06-sparse-values.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-iterators/07-live-array.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-iterators/08-iterator-itself.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-iterators/09-empty.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-iterators/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-reduce-right/01-sum.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-reduce-right/02-direction.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-reduce-right/03-subtract.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-reduce-right/04-initial.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-reduce-right/05-empty-initial.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-reduce-right/06-empty-error.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-reduce-right/07-indexes.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-reduce-right/08-holes.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-reduce-right/09-groups.js",
+      "status": "passed"
+    },
+    {
+      "file": "array-reduce-right/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "async-generator-interaction/01-next-promise.js",
+      "status": "passed"
+    },
+    {
+      "file": "async-generator-interaction/02-send.js",
+      "status": "passed"
+    },
+    {
+      "file": "async-generator-interaction/03-return.js",
+      "status": "passed"
+    },
+    {
+      "file": "async-generator-interaction/04-throw-caught.js",
+      "status": "passed"
+    },
+    {
+      "file": "async-generator-interaction/05-delegate-sync.js",
+      "status": "passed"
+    },
+    {
+      "file": "async-generator-interaction/06-delegate-async.js",
+      "status": "passed"
+    },
+    {
+      "file": "async-generator-interaction/07-await-yielded-promise.js",
+      "status": "passed"
+    },
+    {
+      "file": "async-generator-interaction/08-finally.js",
+      "status": "passed"
+    },
+    {
+      "file": "async-generator-interaction/09-break-closes.js",
+      "status": "passed"
+    },
+    {
+      "file": "async-generator-interaction/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics-wait-async/01-not-equal.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics-wait-async/02-zero-timeout.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics-wait-async/03-not-equal-priority.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics-wait-async/04-promise-wait.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics-wait-async/05-notify-count.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics-wait-async/06-store-notify.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics-wait-async/07-index-bounds.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics-wait-async/08-wrong-view.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics-wait-async/09-bigint-view.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics-wait-async/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics/01-store-load.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics/02-add-old-value.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics/03-subtract.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics/04-exchange.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics/05-compare-exchange.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics/06-failed-compare.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics/07-bitwise.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics/08-wait-not-equal.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics/09-wait-timeout.js",
+      "status": "passed"
+    },
+    {
+      "file": "atomics/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "bigint-typed-arrays/01-signed.js",
+      "status": "passed"
+    },
+    {
+      "file": "bigint-typed-arrays/02-unsigned.js",
+      "status": "passed"
+    },
+    {
+      "file": "bigint-typed-arrays/03-negative.js",
+      "status": "passed"
+    },
+    {
+      "file": "bigint-typed-arrays/04-wrap-unsigned.js",
+      "status": "passed"
+    },
+    {
+      "file": "bigint-typed-arrays/05-wrap-signed.js",
+      "status": "passed"
+    },
+    {
+      "file": "bigint-typed-arrays/06-number-rejected.js",
+      "status": "passed"
+    },
+    {
+      "file": "bigint-typed-arrays/07-bytes.js",
+      "status": "passed"
+    },
+    {
+      "file": "bigint-typed-arrays/08-dataview-signed.js",
+      "status": "passed"
+    },
+    {
+      "file": "bigint-typed-arrays/09-dataview-unsigned.js",
+      "status": "passed"
+    },
+    {
+      "file": "bigint-typed-arrays/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-fields/01-public-field.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-fields/02-static-field.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-fields/03-private-field.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-fields/04-private-static.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-fields/05-private-method.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-fields/06-private-accessors.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-fields/07-static-block.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-fields/08-brand-check.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-fields/09-private-static-method-accessor.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-fields/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-inheritance/01-extends.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-inheritance/02-super-constructor.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-inheritance/03-override.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-inheritance/04-super-method.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-inheritance/05-instanceof-chain.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-inheritance/06-inherited-static.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-inheritance/07-array-subclass.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-inheritance/08-error-subclass.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-inheritance/09-super-before-this.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-inheritance/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-static-methods/01-static-call.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-static-methods/02-not-on-instance.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-static-methods/03-factory.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-static-methods/04-inheritance.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-static-methods/05-override.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-static-methods/06-static-getter.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-static-methods/07-static-setter.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-static-methods/08-computed-static.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-static-methods/09-polymorphic-factory.js",
+      "status": "passed"
+    },
+    {
+      "file": "class-static-methods/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "classes/01-declaration.js",
+      "status": "passed"
+    },
+    {
+      "file": "classes/02-method.js",
+      "status": "passed"
+    },
+    {
+      "file": "classes/03-expression.js",
+      "status": "passed"
+    },
+    {
+      "file": "classes/04-named-expression.js",
+      "status": "passed"
+    },
+    {
+      "file": "classes/05-shared-method.js",
+      "status": "passed"
+    },
+    {
+      "file": "classes/06-getter.js",
+      "status": "passed"
+    },
+    {
+      "file": "classes/07-setter.js",
+      "status": "passed"
+    },
+    {
+      "file": "classes/08-new-required.js",
+      "status": "passed"
+    },
+    {
+      "file": "classes/09-strict-methods.js",
+      "status": "passed"
+    },
+    {
+      "file": "classes/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "collection-iteration/01-map-keys.js",
+      "status": "passed"
+    },
+    {
+      "file": "collection-iteration/02-map-values.js",
+      "status": "passed"
+    },
+    {
+      "file": "collection-iteration/03-map-entries.js",
+      "status": "passed"
+    },
+    {
+      "file": "collection-iteration/04-map-foreach.js",
+      "status": "passed"
+    },
+    {
+      "file": "collection-iteration/05-map-clear.js",
+      "status": "passed"
+    },
+    {
+      "file": "collection-iteration/06-set-keys-values.js",
+      "status": "passed"
+    },
+    {
+      "file": "collection-iteration/07-set-entries.js",
+      "status": "passed"
+    },
+    {
+      "file": "collection-iteration/08-set-foreach.js",
+      "status": "passed"
+    },
+    {
+      "file": "collection-iteration/09-set-clear.js",
+      "status": "passed"
+    },
+    {
+      "file": "collection-iteration/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-types/01-string.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-types/02-number.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-types/03-boolean.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-types/04-undefined.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-types/05-null-quirk.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-types/06-symbol.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-types/07-bigint.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-types/08-arrays.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-types/09-function.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-types/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-view/01-uint8.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-view/02-int8.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-view/03-uint16-big-endian.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-view/04-little-endian.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-view/05-int16.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-view/06-int32-uint32.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-view/07-floats.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-view/08-unaligned-access.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-view/09-bounds.js",
+      "status": "passed"
+    },
+    {
+      "file": "data-view/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "date/01-iso.js",
+      "status": "passed"
+    },
+    {
+      "file": "date/02-epoch.js",
+      "status": "passed"
+    },
+    {
+      "file": "date/03-utc-factory.js",
+      "status": "passed"
+    },
+    {
+      "file": "date/04-utc-fields.js",
+      "status": "passed"
+    },
+    {
+      "file": "date/05-parse.js",
+      "status": "passed"
+    },
+    {
+      "file": "date/06-invalid.js",
+      "status": "passed"
+    },
+    {
+      "file": "date/07-elapsed.js",
+      "status": "passed"
+    },
+    {
+      "file": "date/08-update.js",
+      "status": "passed"
+    },
+    {
+      "file": "date/09-json.js",
+      "status": "passed"
+    },
+    {
+      "file": "date/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "do-while/01-counter.js",
+      "status": "passed"
+    },
+    {
+      "file": "do-while/02-guaranteed-run.js",
+      "status": "passed"
+    },
+    {
+      "file": "do-while/03-sum.js",
+      "status": "passed"
+    },
+    {
+      "file": "do-while/04-countdown.js",
+      "status": "passed"
+    },
+    {
+      "file": "do-while/05-break.js",
+      "status": "passed"
+    },
+    {
+      "file": "do-while/06-continue.js",
+      "status": "passed"
+    },
+    {
+      "file": "do-while/07-array.js",
+      "status": "passed"
+    },
+    {
+      "file": "do-while/08-while-comparison.js",
+      "status": "passed"
+    },
+    {
+      "file": "do-while/09-retry.js",
+      "status": "passed"
+    },
+    {
+      "file": "do-while/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "dynamic-import/01-load.js",
+      "status": "passed"
+    },
+    {
+      "file": "dynamic-import/02-default.js",
+      "status": "passed"
+    },
+    {
+      "file": "dynamic-import/03-computed-path.js",
+      "status": "passed"
+    },
+    {
+      "file": "dynamic-import/04-promise.js",
+      "status": "passed"
+    },
+    {
+      "file": "dynamic-import/05-namespace.js",
+      "status": "passed"
+    },
+    {
+      "file": "dynamic-import/06-cache-identity.js",
+      "status": "passed"
+    },
+    {
+      "file": "dynamic-import/07-live-state.js",
+      "status": "passed"
+    },
+    {
+      "file": "dynamic-import/08-missing-module.js",
+      "status": "passed"
+    },
+    {
+      "file": "dynamic-import/09-parallel-loading.js",
+      "status": "passed"
+    },
+    {
+      "file": "dynamic-import/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "equality-comparison/01-loose.js",
+      "status": "passed"
+    },
+    {
+      "file": "equality-comparison/02-strict.js",
+      "status": "passed"
+    },
+    {
+      "file": "equality-comparison/03-nullish.js",
+      "status": "passed"
+    },
+    {
+      "file": "equality-comparison/04-boolean.js",
+      "status": "passed"
+    },
+    {
+      "file": "equality-comparison/05-identity.js",
+      "status": "passed"
+    },
+    {
+      "file": "equality-comparison/06-arrays.js",
+      "status": "passed"
+    },
+    {
+      "file": "equality-comparison/07-nan.js",
+      "status": "passed"
+    },
+    {
+      "file": "equality-comparison/08-zero.js",
+      "status": "passed"
+    },
+    {
+      "file": "equality-comparison/09-ordering.js",
+      "status": "passed"
+    },
+    {
+      "file": "equality-comparison/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-is-error/01-error.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-is-error/02-typeerror.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-is-error/03-aggregateerror.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-is-error/04-plain-object.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-is-error/05-prototype-imitation.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-is-error/06-null.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-is-error/07-string.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-is-error/08-subclass.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-is-error/09-proxy.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-is-error/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-types/01-error.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-types/02-typeerror.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-types/03-referenceerror.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-types/04-rangeerror.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-types/05-syntaxerror.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-types/06-urierror.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-types/07-legacy-evalerror.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-types/08-aggregate.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-types/09-custom-error.js",
+      "status": "passed"
+    },
+    {
+      "file": "error-types/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "eval/01-expression.js",
+      "status": "passed"
+    },
+    {
+      "file": "eval/02-direct-local.js",
+      "status": "passed"
+    },
+    {
+      "file": "eval/03-indirect-global.js",
+      "status": "passed"
+    },
+    {
+      "file": "eval/04-strict-isolation.js",
+      "status": "passed"
+    },
+    {
+      "file": "eval/05-parse-error.js",
+      "status": "passed"
+    },
+    {
+      "file": "eval/06-json-alternative.js",
+      "status": "passed"
+    },
+    {
+      "file": "eval/07-completion.js",
+      "status": "passed"
+    },
+    {
+      "file": "eval/08-global-var-redeclaration.js",
+      "status": "passed"
+    },
+    {
+      "file": "eval/09-lexical-isolation.js",
+      "status": "passed"
+    },
+    {
+      "file": "eval/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "finalization-registry/01-construct.js",
+      "status": "passed"
+    },
+    {
+      "file": "finalization-registry/02-register-return.js",
+      "status": "passed"
+    },
+    {
+      "file": "finalization-registry/03-unregister-token.js",
+      "status": "passed"
+    },
+    {
+      "file": "finalization-registry/04-unknown-token.js",
+      "status": "passed"
+    },
+    {
+      "file": "finalization-registry/05-one-shot-unregister.js",
+      "status": "passed"
+    },
+    {
+      "file": "finalization-registry/06-multiple-registrations-token.js",
+      "status": "passed"
+    },
+    {
+      "file": "finalization-registry/07-primitive-invalid.js",
+      "status": "passed"
+    },
+    {
+      "file": "finalization-registry/08-same-target-holdings-invalid.js",
+      "status": "passed"
+    },
+    {
+      "file": "finalization-registry/09-callback-not-synchronously-forced.js",
+      "status": "passed"
+    },
+    {
+      "file": "finalization-registry/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "float16/01-create.js",
+      "status": "passed"
+    },
+    {
+      "file": "float16/02-bytes.js",
+      "status": "passed"
+    },
+    {
+      "file": "float16/03-round.js",
+      "status": "passed"
+    },
+    {
+      "file": "float16/04-precision.js",
+      "status": "passed"
+    },
+    {
+      "file": "float16/05-overflow.js",
+      "status": "passed"
+    },
+    {
+      "file": "float16/06-nan.js",
+      "status": "passed"
+    },
+    {
+      "file": "float16/07-negative-zero.js",
+      "status": "passed"
+    },
+    {
+      "file": "float16/08-dataview.js",
+      "status": "passed"
+    },
+    {
+      "file": "float16/09-little-endian.js",
+      "status": "passed"
+    },
+    {
+      "file": "float16/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "for-in-order/01-integer-keys.js",
+      "status": "passed"
+    },
+    {
+      "file": "for-in-order/02-string-insertion.js",
+      "status": "passed"
+    },
+    {
+      "file": "for-in-order/03-mixed.js",
+      "status": "passed"
+    },
+    {
+      "file": "for-in-order/04-prototype-after-own.js",
+      "status": "passed"
+    },
+    {
+      "file": "for-in-order/05-shadow-duplicate.js",
+      "status": "passed"
+    },
+    {
+      "file": "for-in-order/06-symbols-excluded.js",
+      "status": "passed"
+    },
+    {
+      "file": "for-in-order/07-nonenumerable-shadows.js",
+      "status": "passed"
+    },
+    {
+      "file": "for-in-order/08-delete-reinsert.js",
+      "status": "passed"
+    },
+    {
+      "file": "for-in-order/09-numeric-looking-strings.js",
+      "status": "passed"
+    },
+    {
+      "file": "for-in-order/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-apply/01-array-arguments.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-apply/02-receiver.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-apply/03-maximum.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-apply/04-array-like.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-apply/05-empty.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-apply/06-null-list.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-apply/07-append.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-apply/08-strict-receiver.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-apply/09-spread-comparison.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-apply/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-bind/01-receiver.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-bind/02-partial-arguments.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-bind/03-detached-method.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-bind/04-second-bind.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-bind/05-live-object.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-bind/06-name.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-bind/07-length.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-bind/08-constructor.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-bind/09-arrow-unchanged.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-bind/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-call/01-receiver.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-call/02-arguments.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-call/03-borrowing.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-call/04-strict-null.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-call/05-strict-primitive.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-call/06-arrow-receiver.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-call/07-array-like-join.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-call/08-object-tag.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-call/09-safe-ownership.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-call/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-constructor/01-basic.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-constructor/02-without-new.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-constructor/03-length.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-constructor/04-name.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-constructor/05-no-local-capture.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-constructor/06-strict-body.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-constructor/07-parse-error.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-constructor/08-explicit-inputs.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-constructor/09-ordinary-alternative.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-constructor/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-metadata/01-inferred-variable-name.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-metadata/02-arrow-name.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-metadata/03-explicit-expression-name.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-metadata/04-method-name.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-metadata/05-accessor-names.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-metadata/06-length.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-metadata/07-default-affects-length.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-metadata/08-rest-excluded.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-metadata/09-arrow-no-prototype.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-metadata/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-to-string/01-declaration-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-to-string/02-arrow-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-to-string/03-comments-preserved.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-to-string/04-native-placeholder.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-to-string/05-bound-placeholder.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-to-string/06-method-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-to-string/07-class-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-to-string/08-async-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-to-string/09-generator-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "function-to-string/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "generator-interaction/01-send-value.js",
+      "status": "passed"
+    },
+    {
+      "file": "generator-interaction/02-first-argument-ignored.js",
+      "status": "passed"
+    },
+    {
+      "file": "generator-interaction/03-return-closes.js",
+      "status": "passed"
+    },
+    {
+      "file": "generator-interaction/04-throw-caught.js",
+      "status": "passed"
+    },
+    {
+      "file": "generator-interaction/05-throw-uncaught.js",
+      "status": "passed"
+    },
+    {
+      "file": "generator-interaction/06-delegate-array.js",
+      "status": "passed"
+    },
+    {
+      "file": "generator-interaction/07-delegate-return.js",
+      "status": "passed"
+    },
+    {
+      "file": "generator-interaction/08-finally-cleanup.js",
+      "status": "passed"
+    },
+    {
+      "file": "generator-interaction/09-break-cleanup.js",
+      "status": "passed"
+    },
+    {
+      "file": "generator-interaction/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "global-this/01-exists.js",
+      "status": "passed"
+    },
+    {
+      "file": "global-this/02-self.js",
+      "status": "passed"
+    },
+    {
+      "file": "global-this/03-standard-global.js",
+      "status": "passed"
+    },
+    {
+      "file": "global-this/04-property.js",
+      "status": "passed"
+    },
+    {
+      "file": "global-this/05-local-distinct.js",
+      "status": "passed"
+    },
+    {
+      "file": "global-this/06-function-access.js",
+      "status": "passed"
+    },
+    {
+      "file": "global-this/07-computed-property.js",
+      "status": "passed"
+    },
+    {
+      "file": "global-this/08-cleanup.js",
+      "status": "passed"
+    },
+    {
+      "file": "global-this/09-strict-compatible.js",
+      "status": "passed"
+    },
+    {
+      "file": "global-this/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "growable-shared-array-buffer/01-create.js",
+      "status": "passed"
+    },
+    {
+      "file": "growable-shared-array-buffer/02-grow.js",
+      "status": "passed"
+    },
+    {
+      "file": "growable-shared-array-buffer/03-tracking.js",
+      "status": "passed"
+    },
+    {
+      "file": "growable-shared-array-buffer/04-fixed-view.js",
+      "status": "passed"
+    },
+    {
+      "file": "growable-shared-array-buffer/05-new-bytes-zero.js",
+      "status": "passed"
+    },
+    {
+      "file": "growable-shared-array-buffer/06-no-shrink.js",
+      "status": "passed"
+    },
+    {
+      "file": "growable-shared-array-buffer/07-maximum.js",
+      "status": "passed"
+    },
+    {
+      "file": "growable-shared-array-buffer/08-same-size.js",
+      "status": "passed"
+    },
+    {
+      "file": "growable-shared-array-buffer/09-fixed-buffer.js",
+      "status": "passed"
+    },
+    {
+      "file": "growable-shared-array-buffer/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "hashbang/01-first-line.js",
+      "status": "passed"
+    },
+    {
+      "file": "hashbang/02-node-runtime.js",
+      "status": "passed"
+    },
+    {
+      "file": "hashbang/03-main-script.js",
+      "status": "passed"
+    },
+    {
+      "file": "hashbang/04-script-path.js",
+      "status": "passed"
+    },
+    {
+      "file": "hashbang/05-argument-array.js",
+      "status": "passed"
+    },
+    {
+      "file": "hashbang/06-explicit-exit-status.js",
+      "status": "passed"
+    },
+    {
+      "file": "hashbang/07-standard-output.js",
+      "status": "passed"
+    },
+    {
+      "file": "hashbang/08-working-directory.js",
+      "status": "passed"
+    },
+    {
+      "file": "hashbang/09-script-location.js",
+      "status": "passed"
+    },
+    {
+      "file": "hashbang/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "import-meta/01-url-string.js",
+      "status": "passed"
+    },
+    {
+      "file": "import-meta/02-file-scheme.js",
+      "status": "passed"
+    },
+    {
+      "file": "import-meta/03-own-url.js",
+      "status": "passed"
+    },
+    {
+      "file": "import-meta/04-null-prototype.js",
+      "status": "passed"
+    },
+    {
+      "file": "import-meta/05-same-object.js",
+      "status": "passed"
+    },
+    {
+      "file": "import-meta/06-module-this.js",
+      "status": "passed"
+    },
+    {
+      "file": "import-meta/07-relative-url.js",
+      "status": "passed"
+    },
+    {
+      "file": "import-meta/08-custom-field.js",
+      "status": "passed"
+    },
+    {
+      "file": "import-meta/09-per-module-identity.js",
+      "status": "passed"
+    },
+    {
+      "file": "import-meta/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "iterator-concat/01-two-arrays.js",
+      "status": "skipped",
+      "actual": "SKIP: Iterator concat is not supported by this runtime",
+      "expected": "1,2,3",
+      "stderr": ""
+    },
+    {
+      "file": "iterator-concat/02-empty-source.js",
+      "status": "skipped",
+      "actual": "SKIP: Iterator concat is not supported by this runtime",
+      "expected": "1",
+      "stderr": ""
+    },
+    {
+      "file": "iterator-concat/03-zero-sources.js",
+      "status": "skipped",
+      "actual": "SKIP: Iterator concat is not supported by this runtime",
+      "expected": "0",
+      "stderr": ""
+    },
+    {
+      "file": "iterator-concat/04-set-source.js",
+      "status": "skipped",
+      "actual": "SKIP: Iterator concat is not supported by this runtime",
+      "expected": "1,2,3",
+      "stderr": ""
+    },
+    {
+      "file": "iterator-concat/05-generator-source.js",
+      "status": "skipped",
+      "actual": "SKIP: Iterator concat is not supported by this runtime",
+      "expected": "1,2,3",
+      "stderr": ""
+    },
+    {
+      "file": "iterator-concat/06-lazy-body.js",
+      "status": "skipped",
+      "actual": "SKIP: Iterator concat is not supported by this runtime",
+      "expected": "false\n1 true",
+      "stderr": ""
+    },
+    {
+      "file": "iterator-concat/07-bounded.js",
+      "status": "skipped",
+      "actual": "SKIP: Iterator concat is not supported by this runtime",
+      "expected": "1,2,3",
+      "stderr": ""
+    },
+    {
+      "file": "iterator-concat/08-invalid-source.js",
+      "status": "skipped",
+      "actual": "SKIP: Iterator concat is not supported by this runtime",
+      "expected": "TypeError",
+      "stderr": ""
+    },
+    {
+      "file": "iterator-concat/09-cleanup.js",
+      "status": "skipped",
+      "actual": "SKIP: Iterator concat is not supported by this runtime",
+      "expected": "1\nclosed",
+      "stderr": ""
+    },
+    {
+      "file": "iterator-concat/10-real-world-example.js",
+      "status": "skipped",
+      "actual": "SKIP: Iterator concat is not supported by this runtime",
+      "expected": "1,2,3",
+      "stderr": ""
+    },
+    {
+      "file": "iterator-helpers/01-from-map.js",
+      "status": "passed"
+    },
+    {
+      "file": "iterator-helpers/02-filter.js",
+      "status": "passed"
+    },
+    {
+      "file": "iterator-helpers/03-take.js",
+      "status": "passed"
+    },
+    {
+      "file": "iterator-helpers/04-drop.js",
+      "status": "passed"
+    },
+    {
+      "file": "iterator-helpers/05-flatmap.js",
+      "status": "passed"
+    },
+    {
+      "file": "iterator-helpers/06-reduce.js",
+      "status": "passed"
+    },
+    {
+      "file": "iterator-helpers/07-foreach.js",
+      "status": "passed"
+    },
+    {
+      "file": "iterator-helpers/08-some-every-find.js",
+      "status": "passed"
+    },
+    {
+      "file": "iterator-helpers/09-lazy-consumption.js",
+      "status": "passed"
+    },
+    {
+      "file": "iterator-helpers/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-modules/01-static-import.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-modules/02-dynamic-import.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-modules/03-array-data.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-modules/04-nested-data.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-modules/05-default-binding.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-modules/06-namespace-shape.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-modules/07-cache-identity.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-modules/08-data-mutable.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-modules/09-record-extraction.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-modules/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse-source/01-number-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse-source/02-string-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse-source/03-boolean-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse-source/04-null-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse-source/05-scientific-notation.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse-source/06-large-integer.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse-source/07-object-no-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse-source/08-array-primitives.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse-source/09-whitespace-excluded.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse-source/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse/01-object.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse/02-array.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse/03-primitives.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse/04-syntax-error.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse/05-transform.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse/06-delete.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse/07-root.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse/08-date.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse/09-prototype-key.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-parse/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-raw/01-raw-number.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-raw/02-raw-predicate.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-raw/03-plain-predicate.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-raw/04-boolean.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-raw/05-null.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-raw/06-string.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-raw/07-array-disallowed.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-raw/08-object-disallowed.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-raw/09-frozen-wrapper.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-raw/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-stringify-options/01-replacer.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-stringify-options/02-whitelist.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-stringify-options/03-indent.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-stringify-options/04-tojson.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-stringify-options/05-undefined-object.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-stringify-options/06-unsupported-array.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-stringify-options/07-nonfinite.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-stringify-options/08-cycle.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-stringify-options/09-bigint.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-stringify-options/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-unicode-semantics/01-lone-high-surrogate.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-unicode-semantics/02-lone-low-surrogate.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-unicode-semantics/03-valid-pair.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-unicode-semantics/04-roundtrip.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-unicode-semantics/05-ordinary-string.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-unicode-semantics/06-line-separator-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-unicode-semantics/07-paragraph-separator-source.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-unicode-semantics/08-line-separator-json.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-unicode-semantics/09-surrogate-record.js",
+      "status": "passed"
+    },
+    {
+      "file": "json-unicode-semantics/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "labelled-statements/01-block-exit.js",
+      "status": "passed"
+    },
+    {
+      "file": "labelled-statements/02-outer-break.js",
+      "status": "passed"
+    },
+    {
+      "file": "labelled-statements/03-search.js",
+      "status": "passed"
+    },
+    {
+      "file": "labelled-statements/04-outer-continue.js",
+      "status": "passed"
+    },
+    {
+      "file": "labelled-statements/05-skip-row.js",
+      "status": "passed"
+    },
+    {
+      "file": "labelled-statements/06-local-break.js",
+      "status": "passed"
+    },
+    {
+      "file": "labelled-statements/07-nested-block.js",
+      "status": "passed"
+    },
+    {
+      "file": "labelled-statements/08-pair-search.js",
+      "status": "passed"
+    },
+    {
+      "file": "labelled-statements/09-validation.js",
+      "status": "passed"
+    },
+    {
+      "file": "labelled-statements/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "map-get-or-insert/01-insert-default.js",
+      "status": "skipped",
+      "actual": "SKIP: Map getOrInsert is not supported by this runtime",
+      "expected": "7 7",
+      "stderr": ""
+    },
+    {
+      "file": "map-get-or-insert/02-retain-existing.js",
+      "status": "skipped",
+      "actual": "SKIP: Map getOrInsert is not supported by this runtime",
+      "expected": "1",
+      "stderr": ""
+    },
+    {
+      "file": "map-get-or-insert/03-undefined-is-existing.js",
+      "status": "skipped",
+      "actual": "SKIP: Map getOrInsert is not supported by this runtime",
+      "expected": "undefined true",
+      "stderr": ""
+    },
+    {
+      "file": "map-get-or-insert/04-computed-default.js",
+      "status": "skipped",
+      "actual": "SKIP: Map getOrInsert is not supported by this runtime",
+      "expected": "9",
+      "stderr": ""
+    },
+    {
+      "file": "map-get-or-insert/05-lazy-callback.js",
+      "status": "skipped",
+      "actual": "SKIP: Map getOrInsert is not supported by this runtime",
+      "expected": "1 0",
+      "stderr": ""
+    },
+    {
+      "file": "map-get-or-insert/06-key-argument.js",
+      "status": "skipped",
+      "actual": "SKIP: Map getOrInsert is not supported by this runtime",
+      "expected": "true",
+      "stderr": ""
+    },
+    {
+      "file": "map-get-or-insert/07-separate-keys.js",
+      "status": "skipped",
+      "actual": "SKIP: Map getOrInsert is not supported by this runtime",
+      "expected": "2 1",
+      "stderr": ""
+    },
+    {
+      "file": "map-get-or-insert/08-callback-throw.js",
+      "status": "skipped",
+      "actual": "SKIP: Map getOrInsert is not supported by this runtime",
+      "expected": "bad false",
+      "stderr": ""
+    },
+    {
+      "file": "map-get-or-insert/09-invalid-callback.js",
+      "status": "skipped",
+      "actual": "SKIP: Map getOrInsert is not supported by this runtime",
+      "expected": "TypeError",
+      "stderr": ""
+    },
+    {
+      "file": "map-get-or-insert/10-real-world-example.js",
+      "status": "skipped",
+      "actual": "SKIP: Map getOrInsert is not supported by this runtime",
+      "expected": "A,B",
+      "stderr": ""
+    },
+    {
+      "file": "map-group-by/01-parity.js",
+      "status": "passed"
+    },
+    {
+      "file": "map-group-by/02-object-key.js",
+      "status": "passed"
+    },
+    {
+      "file": "map-group-by/03-identity.js",
+      "status": "passed"
+    },
+    {
+      "file": "map-group-by/04-empty.js",
+      "status": "passed"
+    },
+    {
+      "file": "map-group-by/05-number-key.js",
+      "status": "passed"
+    },
+    {
+      "file": "map-group-by/06-nan.js",
+      "status": "passed"
+    },
+    {
+      "file": "map-group-by/07-iterable.js",
+      "status": "passed"
+    },
+    {
+      "file": "map-group-by/08-callback-index.js",
+      "status": "passed"
+    },
+    {
+      "file": "map-group-by/09-insertion-order.js",
+      "status": "passed"
+    },
+    {
+      "file": "map-group-by/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-basics/01-round.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-basics/02-abs-min.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-basics/03-power-root.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-basics/04-log-exp.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-basics/05-trigonometry.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-basics/06-inverse-trig.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-basics/07-constants.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-basics/08-empty-extrema.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-basics/09-random-range.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-basics/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-es2015/01-trunc-sign.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-es2015/02-cbrt-hypot.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-es2015/03-imul.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-es2015/04-clz32.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-es2015/05-fround.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-es2015/06-logarithms.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-es2015/07-expm1.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-es2015/08-hyperbolic.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-es2015/09-inverse-hyperbolic.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-es2015/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "math-sum-precise/01-basic.js",
+      "status": "skipped",
+      "actual": "SKIP: Math sumPrecise is not supported by this runtime",
+      "expected": "6",
+      "stderr": ""
+    },
+    {
+      "file": "math-sum-precise/02-cancellation.js",
+      "status": "skipped",
+      "actual": "SKIP: Math sumPrecise is not supported by this runtime",
+      "expected": "1",
+      "stderr": ""
+    },
+    {
+      "file": "math-sum-precise/03-iterable.js",
+      "status": "skipped",
+      "actual": "SKIP: Math sumPrecise is not supported by this runtime",
+      "expected": "6",
+      "stderr": ""
+    },
+    {
+      "file": "math-sum-precise/04-empty-negative-zero.js",
+      "status": "skipped",
+      "actual": "SKIP: Math sumPrecise is not supported by this runtime",
+      "expected": "true",
+      "stderr": ""
+    },
+    {
+      "file": "math-sum-precise/05-positive-zero.js",
+      "status": "skipped",
+      "actual": "SKIP: Math sumPrecise is not supported by this runtime",
+      "expected": "true",
+      "stderr": ""
+    },
+    {
+      "file": "math-sum-precise/06-negative-zero.js",
+      "status": "skipped",
+      "actual": "SKIP: Math sumPrecise is not supported by this runtime",
+      "expected": "true",
+      "stderr": ""
+    },
+    {
+      "file": "math-sum-precise/07-nan.js",
+      "status": "skipped",
+      "actual": "SKIP: Math sumPrecise is not supported by this runtime",
+      "expected": "true",
+      "stderr": ""
+    },
+    {
+      "file": "math-sum-precise/08-opposite-infinity.js",
+      "status": "skipped",
+      "actual": "SKIP: Math sumPrecise is not supported by this runtime",
+      "expected": "true",
+      "stderr": ""
+    },
+    {
+      "file": "math-sum-precise/09-nonnumber-rejected.js",
+      "status": "skipped",
+      "actual": "SKIP: Math sumPrecise is not supported by this runtime",
+      "expected": "TypeError",
+      "stderr": ""
+    },
+    {
+      "file": "math-sum-precise/10-real-world-example.js",
+      "status": "skipped",
+      "actual": "SKIP: Math sumPrecise is not supported by this runtime",
+      "expected": "30",
+      "stderr": ""
+    },
+    {
+      "file": "modules/01-named-import.js",
+      "status": "passed"
+    },
+    {
+      "file": "modules/02-default-import.js",
+      "status": "passed"
+    },
+    {
+      "file": "modules/03-namespace.js",
+      "status": "passed"
+    },
+    {
+      "file": "modules/04-alias.js",
+      "status": "passed"
+    },
+    {
+      "file": "modules/05-live-binding.js",
+      "status": "passed"
+    },
+    {
+      "file": "modules/06-reexport.js",
+      "status": "passed"
+    },
+    {
+      "file": "modules/07-namespace-reexport.js",
+      "status": "passed"
+    },
+    {
+      "file": "modules/08-dynamic-import.js",
+      "status": "passed"
+    },
+    {
+      "file": "modules/09-module-context.js",
+      "status": "passed"
+    },
+    {
+      "file": "modules/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "new-target/01-ordinary-call.js",
+      "status": "passed"
+    },
+    {
+      "file": "new-target/02-construction.js",
+      "status": "passed"
+    },
+    {
+      "file": "new-target/03-require-new.js",
+      "status": "passed"
+    },
+    {
+      "file": "new-target/04-derived-target.js",
+      "status": "passed"
+    },
+    {
+      "file": "new-target/05-arrow-capture.js",
+      "status": "passed"
+    },
+    {
+      "file": "new-target/06-reflect-target.js",
+      "status": "passed"
+    },
+    {
+      "file": "new-target/07-abstract-base.js",
+      "status": "passed"
+    },
+    {
+      "file": "new-target/08-factory-fallback.js",
+      "status": "passed"
+    },
+    {
+      "file": "new-target/09-bound-constructor.js",
+      "status": "passed"
+    },
+    {
+      "file": "new-target/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-behavior/01-precision.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-behavior/02-tolerance.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-behavior/03-nan.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-behavior/04-infinity.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-behavior/05-negative-infinity.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-behavior/06-negative-zero.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-behavior/07-safe-bounds.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-behavior/08-unsafe-arithmetic.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-behavior/09-finite.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-behavior/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-methods/01-isnan.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-methods/02-isfinite.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-methods/03-isinteger.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-methods/04-safe-integer.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-methods/05-parseint.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-methods/06-parsefloat.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-methods/07-epsilon.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-methods/08-limits.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-methods/09-nan-invalid-input.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-methods/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-parsing/01-decimal.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-parsing/02-radix.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-parsing/03-prefix.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-parsing/04-float.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-parsing/05-scientific.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-parsing/06-invalid.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-parsing/07-isnan-coercion.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-parsing/08-isfinite-coercion.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-parsing/09-callback-radix.js",
+      "status": "passed"
+    },
+    {
+      "file": "number-parsing/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-accessors/01-getter.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-accessors/02-setter.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-accessors/03-computed.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-accessors/04-live.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-accessors/05-validation.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-accessors/06-getter-only.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-accessors/07-descriptor.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-accessors/08-define-accessor.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-accessors/09-inherited-receiver.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-accessors/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-get-own-property-symbols/01-one-symbol.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-get-own-property-symbols/02-no-symbols.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-get-own-property-symbols/03-key-identity.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-get-own-property-symbols/04-read-value.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-get-own-property-symbols/05-strings-excluded.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-get-own-property-symbols/06-inherited-excluded.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-get-own-property-symbols/07-nonenumerable-included.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-get-own-property-symbols/08-description.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-get-own-property-symbols/09-reflect-comparison.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-get-own-property-symbols/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-group-by/01-parity.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-group-by/02-strings.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-group-by/03-empty.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-group-by/04-null-prototype.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-group-by/05-identity-retained.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-group-by/06-iterable.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-group-by/07-index-callback.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-group-by/08-symbol-key.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-group-by/09-prototype-like-key.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-group-by/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-inspection/01-own-names.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-inspection/02-keys-vs-names.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-inspection/03-descriptor.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-inspection/04-missing.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-inspection/05-descriptors.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-inspection/06-prototype.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-inspection/07-ownership.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-inspection/08-enumerability.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-inspection/09-prototype-predicate.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-inspection/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-integrity/01-prevent-extensions.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-integrity/02-existing-write.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-integrity/03-seal.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-integrity/04-sealed-write.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-integrity/05-freeze.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-integrity/06-strict-write-failure.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-integrity/07-shallow.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-integrity/08-implications.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-integrity/09-empty-object.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-integrity/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-is/01-same-number.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-is/02-different-types.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-is/03-nan.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-is/04-negative-zero.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-is/05-null.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-is/06-undefined.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-is/07-same-object.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-is/08-different-objects.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-is/09-symbols.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-is/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-literal-prototype/01-initializer.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-literal-prototype/02-identity.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-literal-prototype/03-null.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-literal-prototype/04-not-own-property.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-literal-prototype/05-computed-data-key.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-literal-prototype/06-primitive-ignored.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-literal-prototype/07-own-overrides.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-literal-prototype/08-json-distinction.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-literal-prototype/09-spread-distinction.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-literal-prototype/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-prototypes/01-inherit.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-prototypes/02-own-keys.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-prototypes/03-prototype.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-prototypes/04-predicate.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-prototypes/05-shadow.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-prototypes/06-delete-shadow.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-prototypes/07-enumerable.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-prototypes/08-null-prototype.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-prototypes/09-constructor-prototype.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-prototypes/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-set-prototype-of/01-set-prototype.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-set-prototype-of/02-return-target.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-set-prototype-of/03-null-prototype.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-set-prototype-of/04-own-shadow.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-set-prototype-of/05-inherited-update.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-set-prototype-of/06-cycle-rejected.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-set-prototype-of/07-nonextensible-rejected.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-set-prototype-of/08-same-allowed.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-set-prototype-of/09-reflect-return.js",
+      "status": "passed"
+    },
+    {
+      "file": "object-set-prototype-of/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "operator-precedence/01-multiplication.js",
+      "status": "passed"
+    },
+    {
+      "file": "operator-precedence/02-grouping.js",
+      "status": "passed"
+    },
+    {
+      "file": "operator-precedence/03-left-associative.js",
+      "status": "passed"
+    },
+    {
+      "file": "operator-precedence/04-right-associative-power.js",
+      "status": "passed"
+    },
+    {
+      "file": "operator-precedence/05-negative-base.js",
+      "status": "passed"
+    },
+    {
+      "file": "operator-precedence/06-logical.js",
+      "status": "passed"
+    },
+    {
+      "file": "operator-precedence/07-grouped-logical.js",
+      "status": "passed"
+    },
+    {
+      "file": "operator-precedence/08-comparison.js",
+      "status": "passed"
+    },
+    {
+      "file": "operator-precedence/09-nullish-grouping.js",
+      "status": "passed"
+    },
+    {
+      "file": "operator-precedence/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "operators/01-delete.js",
+      "status": "passed"
+    },
+    {
+      "file": "operators/02-in.js",
+      "status": "passed"
+    },
+    {
+      "file": "operators/03-void.js",
+      "status": "passed"
+    },
+    {
+      "file": "operators/04-unary.js",
+      "status": "passed"
+    },
+    {
+      "file": "operators/05-bitwise-not.js",
+      "status": "passed"
+    },
+    {
+      "file": "operators/06-signed-shift.js",
+      "status": "passed"
+    },
+    {
+      "file": "operators/07-unsigned-shift.js",
+      "status": "passed"
+    },
+    {
+      "file": "operators/08-decrement.js",
+      "status": "passed"
+    },
+    {
+      "file": "operators/09-compound.js",
+      "status": "passed"
+    },
+    {
+      "file": "operators/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "optional-catch-binding/01-basic-catch.js",
+      "status": "passed"
+    },
+    {
+      "file": "optional-catch-binding/02-parse-fallback.js",
+      "status": "passed"
+    },
+    {
+      "file": "optional-catch-binding/03-success.js",
+      "status": "passed"
+    },
+    {
+      "file": "optional-catch-binding/04-finally.js",
+      "status": "passed"
+    },
+    {
+      "file": "optional-catch-binding/05-outer-binding.js",
+      "status": "passed"
+    },
+    {
+      "file": "optional-catch-binding/06-return-fallback.js",
+      "status": "passed"
+    },
+    {
+      "file": "optional-catch-binding/07-nested.js",
+      "status": "passed"
+    },
+    {
+      "file": "optional-catch-binding/08-no-local-parameter.js",
+      "status": "passed"
+    },
+    {
+      "file": "optional-catch-binding/09-valid-json.js",
+      "status": "passed"
+    },
+    {
+      "file": "optional-catch-binding/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-try/01-plain-return.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-try/02-sync-throw.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-try/03-promise-return.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-try/04-arguments.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-try/05-synchronous-invocation.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-try/06-async-result.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-try/07-thenable.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-try/08-chaining.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-try/09-cleanup.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-try/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-with-resolvers/01-resolve.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-with-resolvers/02-reject.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-with-resolvers/03-shape.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-with-resolvers/04-first-settlement.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-with-resolvers/05-adopt-promise.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-with-resolvers/06-thenable.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-with-resolvers/07-async-callback.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-with-resolvers/08-multiple-consumers.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-with-resolvers/09-subclass.js",
+      "status": "passed"
+    },
+    {
+      "file": "promise-with-resolvers/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "property-descriptors/01-define.js",
+      "status": "passed"
+    },
+    {
+      "file": "property-descriptors/02-defaults.js",
+      "status": "passed"
+    },
+    {
+      "file": "property-descriptors/03-writable.js",
+      "status": "passed"
+    },
+    {
+      "file": "property-descriptors/04-enumerable.js",
+      "status": "passed"
+    },
+    {
+      "file": "property-descriptors/05-configurable.js",
+      "status": "passed"
+    },
+    {
+      "file": "property-descriptors/06-multiple.js",
+      "status": "passed"
+    },
+    {
+      "file": "property-descriptors/07-accessor.js",
+      "status": "passed"
+    },
+    {
+      "file": "property-descriptors/08-mixed-invalid.js",
+      "status": "passed"
+    },
+    {
+      "file": "property-descriptors/09-fixed-redefinition.js",
+      "status": "passed"
+    },
+    {
+      "file": "property-descriptors/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "proxy/01-get.js",
+      "status": "passed"
+    },
+    {
+      "file": "proxy/02-default-get.js",
+      "status": "passed"
+    },
+    {
+      "file": "proxy/03-set-validation.js",
+      "status": "passed"
+    },
+    {
+      "file": "proxy/04-has.js",
+      "status": "passed"
+    },
+    {
+      "file": "proxy/05-delete.js",
+      "status": "passed"
+    },
+    {
+      "file": "proxy/06-ownkeys.js",
+      "status": "passed"
+    },
+    {
+      "file": "proxy/07-apply-trap.js",
+      "status": "passed"
+    },
+    {
+      "file": "proxy/08-construct-trap.js",
+      "status": "passed"
+    },
+    {
+      "file": "proxy/09-revocable.js",
+      "status": "passed"
+    },
+    {
+      "file": "proxy/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "reflect/01-get.js",
+      "status": "passed"
+    },
+    {
+      "file": "reflect/02-set.js",
+      "status": "passed"
+    },
+    {
+      "file": "reflect/03-has.js",
+      "status": "passed"
+    },
+    {
+      "file": "reflect/04-delete.js",
+      "status": "passed"
+    },
+    {
+      "file": "reflect/05-own-keys.js",
+      "status": "passed"
+    },
+    {
+      "file": "reflect/06-descriptor.js",
+      "status": "passed"
+    },
+    {
+      "file": "reflect/07-prototype.js",
+      "status": "passed"
+    },
+    {
+      "file": "reflect/08-extensibility.js",
+      "status": "passed"
+    },
+    {
+      "file": "reflect/09-apply.js",
+      "status": "passed"
+    },
+    {
+      "file": "reflect/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-dot-all/01-newline.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-dot-all/02-without-flag.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-dot-all/03-carriage-return.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-dot-all/04-line-separator.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-dot-all/05-paragraph-separator.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-dot-all/06-ordinary-character.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-dot-all/07-missing-character.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-dot-all/08-multiple-lines.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-dot-all/09-unicode-combined.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-dot-all/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-duplicate-names/01-first-alternative.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-duplicate-names/02-second-alternative.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-duplicate-names/03-no-match.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-duplicate-names/04-global-alternatives.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-duplicate-names/05-replacement.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-duplicate-names/06-indices.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-duplicate-names/07-numeric-captures.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-duplicate-names/08-same-branch-invalid.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-duplicate-names/09-case-flag.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-duplicate-names/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-escape/01-dot-literal.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-escape/02-plus-literal.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-escape/03-parentheses.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-escape/04-brackets.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-escape/05-hyphen.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-escape/06-slash.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-escape/07-leading-letter.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-escape/08-empty.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-escape/09-backslash.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-escape/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-lookbehind/01-positive.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-lookbehind/02-missing-prefix.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-lookbehind/03-negative.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-lookbehind/04-negative-excluded.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-lookbehind/05-word-prefix.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-lookbehind/06-anchor-context.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-lookbehind/07-case-insensitive.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-lookbehind/08-alternate-prefix.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-lookbehind/09-capture-preceding-digit.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-lookbehind/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-match-indices/01-whole-match.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-match-indices/02-capture.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-match-indices/03-named-group.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-match-indices/04-flag-property.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-match-indices/05-without-flag.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-match-indices/06-missing-capture.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-match-indices/07-zero-length.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-match-indices/08-utf16-offsets.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-match-indices/09-all-offsets.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-match-indices/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-modifiers/01-scoped-ignore-case.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-modifiers/02-outside-case-sensitive.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-modifiers/03-disable-ignore-case.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-modifiers/04-disabled-mismatch.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-modifiers/05-scoped-dotall.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-modifiers/06-outside-dotall.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-modifiers/07-scoped-multiline.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-modifiers/08-combined-flags.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-modifiers/09-nested-modifier.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-modifiers/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-named-groups/01-named-value.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-named-groups/02-multiple-groups.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-named-groups/03-backreference.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-named-groups/04-different-repeated-word.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-named-groups/05-replace-token.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-named-groups/06-optional-capture.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-named-groups/07-null-prototype-groups.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-named-groups/08-numeric-access-still-works.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-named-groups/09-no-match.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-named-groups/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-properties/01-letter.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-properties/02-number.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-properties/03-nonletter.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-properties/04-script.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-properties/05-emoji.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-properties/06-ascii.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-properties/07-nonascii.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-properties/08-mark.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-properties/09-separator.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-properties/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sets/01-intersection.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sets/02-intersection-excludes.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sets/03-subtraction.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sets/04-vowel-excluded.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sets/05-string-disjunction.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sets/06-string-miss.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sets/07-emoji-sequence.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sets/08-flag-property.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sets/09-u-v-exclusive.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sets/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sticky/01-unicode-code-point.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sticky/02-code-unit-contrast.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sticky/03-unicode-escape.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sticky/04-sticky-start.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sticky/05-sticky-position.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sticky/06-sticky-failure-reset.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sticky/07-flags.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sticky/08-boolean-properties.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sticky/09-constructor-copy.js",
+      "status": "passed"
+    },
+    {
+      "file": "regexp-unicode-sticky/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "regular-expressions/01-literal.js",
+      "status": "passed"
+    },
+    {
+      "file": "regular-expressions/02-constructor.js",
+      "status": "passed"
+    },
+    {
+      "file": "regular-expressions/03-ignore-case.js",
+      "status": "passed"
+    },
+    {
+      "file": "regular-expressions/04-digits.js",
+      "status": "passed"
+    },
+    {
+      "file": "regular-expressions/05-quantifier.js",
+      "status": "passed"
+    },
+    {
+      "file": "regular-expressions/06-capture.js",
+      "status": "passed"
+    },
+    {
+      "file": "regular-expressions/07-lookahead.js",
+      "status": "passed"
+    },
+    {
+      "file": "regular-expressions/08-global-state.js",
+      "status": "passed"
+    },
+    {
+      "file": "regular-expressions/09-replacement.js",
+      "status": "passed"
+    },
+    {
+      "file": "regular-expressions/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "resizable-array-buffer/01-create.js",
+      "status": "passed"
+    },
+    {
+      "file": "resizable-array-buffer/02-grow.js",
+      "status": "passed"
+    },
+    {
+      "file": "resizable-array-buffer/03-zero-new-bytes.js",
+      "status": "passed"
+    },
+    {
+      "file": "resizable-array-buffer/04-shrink.js",
+      "status": "passed"
+    },
+    {
+      "file": "resizable-array-buffer/05-tracking.js",
+      "status": "passed"
+    },
+    {
+      "file": "resizable-array-buffer/06-fixed-view.js",
+      "status": "passed"
+    },
+    {
+      "file": "resizable-array-buffer/07-out-of-bounds-view.js",
+      "status": "passed"
+    },
+    {
+      "file": "resizable-array-buffer/08-maximum-exceeded.js",
+      "status": "passed"
+    },
+    {
+      "file": "resizable-array-buffer/09-fixed-buffer.js",
+      "status": "passed"
+    },
+    {
+      "file": "resizable-array-buffer/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "set-methods/01-union.js",
+      "status": "passed"
+    },
+    {
+      "file": "set-methods/02-intersection.js",
+      "status": "passed"
+    },
+    {
+      "file": "set-methods/03-difference.js",
+      "status": "passed"
+    },
+    {
+      "file": "set-methods/04-symmetric-difference.js",
+      "status": "passed"
+    },
+    {
+      "file": "set-methods/05-subset.js",
+      "status": "passed"
+    },
+    {
+      "file": "set-methods/06-superset.js",
+      "status": "passed"
+    },
+    {
+      "file": "set-methods/07-disjoint.js",
+      "status": "passed"
+    },
+    {
+      "file": "set-methods/08-original-unchanged.js",
+      "status": "passed"
+    },
+    {
+      "file": "set-methods/09-map-set-like.js",
+      "status": "passed"
+    },
+    {
+      "file": "set-methods/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "shared-array-buffer/01-allocation.js",
+      "status": "passed"
+    },
+    {
+      "file": "shared-array-buffer/02-zeroes.js",
+      "status": "passed"
+    },
+    {
+      "file": "shared-array-buffer/03-shared-views.js",
+      "status": "passed"
+    },
+    {
+      "file": "shared-array-buffer/04-identity.js",
+      "status": "passed"
+    },
+    {
+      "file": "shared-array-buffer/05-copy-slice.js",
+      "status": "passed"
+    },
+    {
+      "file": "shared-array-buffer/06-typed-view.js",
+      "status": "passed"
+    },
+    {
+      "file": "shared-array-buffer/07-distinct-from-arraybuffer.js",
+      "status": "passed"
+    },
+    {
+      "file": "shared-array-buffer/08-dataview.js",
+      "status": "passed"
+    },
+    {
+      "file": "shared-array-buffer/09-atomic-store-load.js",
+      "status": "passed"
+    },
+    {
+      "file": "shared-array-buffer/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "stable-sort/01-equal-keys.js",
+      "status": "passed"
+    },
+    {
+      "file": "stable-sort/02-mixed-keys.js",
+      "status": "passed"
+    },
+    {
+      "file": "stable-sort/03-zero-comparator.js",
+      "status": "passed"
+    },
+    {
+      "file": "stable-sort/04-descending-ties.js",
+      "status": "passed"
+    },
+    {
+      "file": "stable-sort/05-mutation.js",
+      "status": "passed"
+    },
+    {
+      "file": "stable-sort/06-copy-sorting.js",
+      "status": "passed"
+    },
+    {
+      "file": "stable-sort/07-tosorted-stable.js",
+      "status": "passed"
+    },
+    {
+      "file": "stable-sort/08-secondary-key.js",
+      "status": "passed"
+    },
+    {
+      "file": "stable-sort/09-empty.js",
+      "status": "passed"
+    },
+    {
+      "file": "stable-sort/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "strict-mode/01-this.js",
+      "status": "passed"
+    },
+    {
+      "file": "strict-mode/02-undeclared.js",
+      "status": "passed"
+    },
+    {
+      "file": "strict-mode/03-frozen-write.js",
+      "status": "passed"
+    },
+    {
+      "file": "strict-mode/04-delete-fixed.js",
+      "status": "passed"
+    },
+    {
+      "file": "strict-mode/05-arguments.js",
+      "status": "passed"
+    },
+    {
+      "file": "strict-mode/06-eval-local.js",
+      "status": "passed"
+    },
+    {
+      "file": "strict-mode/07-duplicate-parameters.js",
+      "status": "passed"
+    },
+    {
+      "file": "strict-mode/08-primitive-write.js",
+      "status": "passed"
+    },
+    {
+      "file": "strict-mode/09-callee-restricted.js",
+      "status": "passed"
+    },
+    {
+      "file": "strict-mode/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-basics/01-char.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-basics/02-code-unit.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-basics/03-substring.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-basics/04-slice.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-basics/05-indexes.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-basics/06-missing.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-basics/07-case.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-basics/08-split-concat.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-basics/09-immutability.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-basics/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-match-all/01-all-matches.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-match-all/02-captures.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-match-all/03-indexes.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-match-all/04-no-match.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-match-all/05-global-required.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-match-all/06-string-pattern.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-match-all/07-named-capture.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-match-all/08-original-state.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-match-all/09-single-use-iterator.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-match-all/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-raw/01-raw-newline.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-raw/02-cooked-newline.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-raw/03-path.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-raw/04-substitution.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-raw/05-unicode-escape.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-raw/06-raw-object.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-raw/07-multiple-substitutions.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-raw/08-missing-substitution.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-raw/09-substitution-not-escaped.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-raw/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-replace-all/01-string-pattern.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-replace-all/02-no-match.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-replace-all/03-case-sensitive.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-replace-all/04-global-regex.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-replace-all/05-nonglobal-error.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-replace-all/06-callback.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-replace-all/07-empty-pattern.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-replace-all/08-literal-dollar.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-replace-all/09-immutability.js",
+      "status": "passed"
+    },
+    {
+      "file": "string-replace-all/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "switch/01-match.js",
+      "status": "passed"
+    },
+    {
+      "file": "switch/02-default.js",
+      "status": "passed"
+    },
+    {
+      "file": "switch/03-strict-matching.js",
+      "status": "passed"
+    },
+    {
+      "file": "switch/04-group-cases.js",
+      "status": "passed"
+    },
+    {
+      "file": "switch/05-fallthrough.js",
+      "status": "passed"
+    },
+    {
+      "file": "switch/06-block-locals.js",
+      "status": "passed"
+    },
+    {
+      "file": "switch/07-return.js",
+      "status": "passed"
+    },
+    {
+      "file": "switch/08-expression.js",
+      "status": "passed"
+    },
+    {
+      "file": "switch/09-boolean-dispatch.js",
+      "status": "passed"
+    },
+    {
+      "file": "switch/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-description/01-label.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-description/02-no-label.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-description/03-empty-label.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-description/04-registered-label.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-description/05-same-label-distinct.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-description/06-numeric-label.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-description/07-null-label.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-description/08-undefined-label.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-description/09-tostring-comparison.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-description/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-hooks/01-toprimitive.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-hooks/02-hasinstance.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-hooks/03-tostringtag.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-hooks/04-concat-spreadable.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-hooks/05-species.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-hooks/06-match.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-hooks/07-replace.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-hooks/08-search-split.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-hooks/09-matchall.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-hooks/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-registry/01-unique.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-registry/02-registered.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-registry/03-key-lookup.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-registry/04-unregistered-key.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-registry/05-description-not-key.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-registry/06-object-key.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-registry/07-different-keys.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-registry/08-conversion.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-registry/09-invalid-lookup.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbol-registry/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbols-in-weak-collections/01-weakmap-key.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbols-in-weak-collections/02-weakset-member.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbols-in-weak-collections/03-weakref-symbol.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbols-in-weak-collections/04-registered-key-rejected.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbols-in-weak-collections/05-registered-set-rejected.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbols-in-weak-collections/06-registered-ref-rejected.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbols-in-weak-collections/07-symbol-identity.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbols-in-weak-collections/08-delete.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbols-in-weak-collections/09-registry-target.js",
+      "status": "passed"
+    },
+    {
+      "file": "symbols-in-weak-collections/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "tagged-template-escapes/01-invalid-unicode.js",
+      "status": "passed"
+    },
+    {
+      "file": "tagged-template-escapes/02-invalid-hex.js",
+      "status": "passed"
+    },
+    {
+      "file": "tagged-template-escapes/03-valid-escape.js",
+      "status": "passed"
+    },
+    {
+      "file": "tagged-template-escapes/04-raw-newline.js",
+      "status": "passed"
+    },
+    {
+      "file": "tagged-template-escapes/05-substitutions-retained.js",
+      "status": "passed"
+    },
+    {
+      "file": "tagged-template-escapes/06-frozen-template.js",
+      "status": "passed"
+    },
+    {
+      "file": "tagged-template-escapes/07-template-caching.js",
+      "status": "passed"
+    },
+    {
+      "file": "tagged-template-escapes/08-tag-result-arbitrary.js",
+      "status": "passed"
+    },
+    {
+      "file": "tagged-template-escapes/09-ordinary-literal-rejected.js",
+      "status": "passed"
+    },
+    {
+      "file": "tagged-template-escapes/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "tail-calls/01-tail-return.js",
+      "status": "passed"
+    },
+    {
+      "file": "tail-calls/02-non-tail-addition.js",
+      "status": "passed"
+    },
+    {
+      "file": "tail-calls/03-tail-accumulator.js",
+      "status": "passed"
+    },
+    {
+      "file": "tail-calls/04-non-tail-recursion.js",
+      "status": "passed"
+    },
+    {
+      "file": "tail-calls/05-iterative-equivalent.js",
+      "status": "passed"
+    },
+    {
+      "file": "tail-calls/06-base-case.js",
+      "status": "passed"
+    },
+    {
+      "file": "tail-calls/07-tail-conditional.js",
+      "status": "passed"
+    },
+    {
+      "file": "tail-calls/08-small-factorial-accumulator.js",
+      "status": "passed"
+    },
+    {
+      "file": "tail-calls/09-trampoline.js",
+      "status": "passed"
+    },
+    {
+      "file": "tail-calls/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "temporal-dead-zone/01-let-before-init.js",
+      "status": "passed"
+    },
+    {
+      "file": "temporal-dead-zone/02-const-before-init.js",
+      "status": "passed"
+    },
+    {
+      "file": "temporal-dead-zone/03-typeof-tdz.js",
+      "status": "passed"
+    },
+    {
+      "file": "temporal-dead-zone/04-typeof-absent.js",
+      "status": "passed"
+    },
+    {
+      "file": "temporal-dead-zone/05-shadow-outer.js",
+      "status": "passed"
+    },
+    {
+      "file": "temporal-dead-zone/06-after-initialization.js",
+      "status": "passed"
+    },
+    {
+      "file": "temporal-dead-zone/07-closure-called-later.js",
+      "status": "passed"
+    },
+    {
+      "file": "temporal-dead-zone/08-closure-too-early.js",
+      "status": "passed"
+    },
+    {
+      "file": "temporal-dead-zone/09-parameter-tdz.js",
+      "status": "passed"
+    },
+    {
+      "file": "temporal-dead-zone/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "trailing-commas/01-one-parameter.js",
+      "status": "passed"
+    },
+    {
+      "file": "trailing-commas/02-two-parameters.js",
+      "status": "passed"
+    },
+    {
+      "file": "trailing-commas/03-arrow.js",
+      "status": "passed"
+    },
+    {
+      "file": "trailing-commas/04-argument-count.js",
+      "status": "passed"
+    },
+    {
+      "file": "trailing-commas/05-default.js",
+      "status": "passed"
+    },
+    {
+      "file": "trailing-commas/06-method.js",
+      "status": "passed"
+    },
+    {
+      "file": "trailing-commas/07-destructured.js",
+      "status": "passed"
+    },
+    {
+      "file": "trailing-commas/08-length.js",
+      "status": "passed"
+    },
+    {
+      "file": "trailing-commas/09-rest-comma-invalid.js",
+      "status": "passed"
+    },
+    {
+      "file": "trailing-commas/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "try-catch-finally/01-catch.js",
+      "status": "passed"
+    },
+    {
+      "file": "try-catch-finally/02-success-cleanup.js",
+      "status": "passed"
+    },
+    {
+      "file": "try-catch-finally/03-error-cleanup.js",
+      "status": "passed"
+    },
+    {
+      "file": "try-catch-finally/04-return-cleanup.js",
+      "status": "passed"
+    },
+    {
+      "file": "try-catch-finally/05-rethrow.js",
+      "status": "passed"
+    },
+    {
+      "file": "try-catch-finally/06-thrown-primitive.js",
+      "status": "passed"
+    },
+    {
+      "file": "try-catch-finally/07-typed-error.js",
+      "status": "passed"
+    },
+    {
+      "file": "try-catch-finally/08-return-override.js",
+      "status": "passed"
+    },
+    {
+      "file": "try-catch-finally/09-cleanup-failure.js",
+      "status": "passed"
+    },
+    {
+      "file": "try-catch-finally/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "type-conversion/01-number.js",
+      "status": "passed"
+    },
+    {
+      "file": "type-conversion/02-invalid.js",
+      "status": "passed"
+    },
+    {
+      "file": "type-conversion/03-empty.js",
+      "status": "passed"
+    },
+    {
+      "file": "type-conversion/04-nullish.js",
+      "status": "passed"
+    },
+    {
+      "file": "type-conversion/05-boolean.js",
+      "status": "passed"
+    },
+    {
+      "file": "type-conversion/06-string.js",
+      "status": "passed"
+    },
+    {
+      "file": "type-conversion/07-addition.js",
+      "status": "passed"
+    },
+    {
+      "file": "type-conversion/08-subtraction.js",
+      "status": "passed"
+    },
+    {
+      "file": "type-conversion/09-object-conversion.js",
+      "status": "passed"
+    },
+    {
+      "file": "type-conversion/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-array-modern-methods/01-at.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-array-modern-methods/02-out-of-range.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-array-modern-methods/03-findlast.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-array-modern-methods/04-findlastindex.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-array-modern-methods/05-tosorted.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-array-modern-methods/06-toreversed.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-array-modern-methods/07-with.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-array-modern-methods/08-unchanged.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-array-modern-methods/09-range-error.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-array-modern-methods/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-arrays/01-creation.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-arrays/02-width-coercion.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-arrays/03-signed.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-arrays/04-clamped.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-arrays/05-float.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-arrays/06-bytes-per-element.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-arrays/07-set.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-arrays/08-subarray-shared.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-arrays/09-slice-copied.js",
+      "status": "passed"
+    },
+    {
+      "file": "typed-arrays/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "uint8array-base64/01-decode.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+      "expected": "72,105",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-base64/02-encode.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+      "expected": "SGk=",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-base64/03-empty.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+      "expected": "0 0",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-base64/04-base64url.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+      "expected": "_w",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-base64/05-url-decode.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+      "expected": "255",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-base64/06-whitespace.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+      "expected": "72,105",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-base64/07-invalid.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+      "expected": "SyntaxError",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-base64/08-existing-destination.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+      "expected": "72,105 4 2",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-base64/09-omit-padding.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+      "expected": "SA",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-base64/10-real-world-example.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+      "expected": "0,127,255",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-hex/01-decode.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+      "expected": "0,255,16",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-hex/02-encode.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+      "expected": "00ff10",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-hex/03-uppercase-input.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+      "expected": "255",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-hex/04-empty.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+      "expected": "0",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-hex/05-odd-length.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+      "expected": "SyntaxError",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-hex/06-invalid-digit.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+      "expected": "SyntaxError",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-hex/07-existing-destination.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+      "expected": "0,255 4 2",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-hex/08-bounded-destination.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+      "expected": "0 2 1",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-hex/09-leading-zero.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+      "expected": "0102",
+      "stderr": ""
+    },
+    {
+      "file": "uint8array-hex/10-real-world-example.js",
+      "status": "skipped",
+      "actual": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+      "expected": "18,52,255",
+      "stderr": ""
+    },
+    {
+      "file": "unicode-strings/01-code-point.js",
+      "status": "passed"
+    },
+    {
+      "file": "unicode-strings/02-from-code-point.js",
+      "status": "passed"
+    },
+    {
+      "file": "unicode-strings/03-length-vs-iteration.js",
+      "status": "passed"
+    },
+    {
+      "file": "unicode-strings/04-escape.js",
+      "status": "passed"
+    },
+    {
+      "file": "unicode-strings/05-normalization.js",
+      "status": "passed"
+    },
+    {
+      "file": "unicode-strings/06-decomposition.js",
+      "status": "passed"
+    },
+    {
+      "file": "unicode-strings/07-compatibility.js",
+      "status": "passed"
+    },
+    {
+      "file": "unicode-strings/08-invalid-form.js",
+      "status": "passed"
+    },
+    {
+      "file": "unicode-strings/09-code-unit-contrast.js",
+      "status": "passed"
+    },
+    {
+      "file": "unicode-strings/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "uri-encoding/01-space.js",
+      "status": "passed"
+    },
+    {
+      "file": "uri-encoding/02-reserved.js",
+      "status": "passed"
+    },
+    {
+      "file": "uri-encoding/03-whole-uri.js",
+      "status": "passed"
+    },
+    {
+      "file": "uri-encoding/04-decode-component.js",
+      "status": "passed"
+    },
+    {
+      "file": "uri-encoding/05-decode-uri.js",
+      "status": "passed"
+    },
+    {
+      "file": "uri-encoding/06-decode-difference.js",
+      "status": "passed"
+    },
+    {
+      "file": "uri-encoding/07-unicode.js",
+      "status": "passed"
+    },
+    {
+      "file": "uri-encoding/08-malformed.js",
+      "status": "passed"
+    },
+    {
+      "file": "uri-encoding/09-plus-retained.js",
+      "status": "passed"
+    },
+    {
+      "file": "uri-encoding/10-real-world-example.js",
+      "status": "passed"
+    },
+    {
+      "file": "weakmap-get-or-insert/01-insert-default.js",
+      "status": "skipped",
+      "actual": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+      "expected": "7 7",
+      "stderr": ""
+    },
+    {
+      "file": "weakmap-get-or-insert/02-retain-existing.js",
+      "status": "skipped",
+      "actual": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+      "expected": "1",
+      "stderr": ""
+    },
+    {
+      "file": "weakmap-get-or-insert/03-undefined-is-existing.js",
+      "status": "skipped",
+      "actual": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+      "expected": "undefined true",
+      "stderr": ""
+    },
+    {
+      "file": "weakmap-get-or-insert/04-computed-default.js",
+      "status": "skipped",
+      "actual": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+      "expected": "9",
+      "stderr": ""
+    },
+    {
+      "file": "weakmap-get-or-insert/05-lazy-callback.js",
+      "status": "skipped",
+      "actual": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+      "expected": "1 0",
+      "stderr": ""
+    },
+    {
+      "file": "weakmap-get-or-insert/06-key-argument.js",
+      "status": "skipped",
+      "actual": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+      "expected": "true",
+      "stderr": ""
+    },
+    {
+      "file": "weakmap-get-or-insert/07-separate-keys.js",
+      "status": "skipped",
+      "actual": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+      "expected": "2 1",
+      "stderr": ""
+    },
+    {
+      "file": "weakmap-get-or-insert/08-callback-throw.js",
+      "status": "skipped",
+      "actual": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+      "expected": "bad false",
+      "stderr": ""
+    },
+    {
+      "file": "weakmap-get-or-insert/09-invalid-callback.js",
+      "status": "skipped",
+      "actual": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+      "expected": "TypeError",
+      "stderr": ""
+    },
+    {
+      "file": "weakmap-get-or-insert/10-real-world-example.js",
+      "status": "skipped",
+      "actual": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+      "expected": "A,B",
+      "stderr": ""
+    },
+    {
+      "file": "well-formed-strings/01-ascii.js",
+      "status": "passed"
+    },
+    {
+      "file": "well-formed-strings/02-valid-emoji.js",
+      "status": "passed"
+    },
+    {
+      "file": "well-formed-strings/03-lone-high.js",
+      "status": "passed"
+    },
+    {
+      "file": "well-formed-strings/04-lone-low.js",
+      "status": "passed"
+    },
+    {
+      "file": "well-formed-strings/05-repair-high.js",
+      "status": "passed"
+    },
+    {
+      "file": "well-formed-strings/06-repair-middle.js",
+      "status": "passed"
+    },
+    {
+      "file": "well-formed-strings/07-unchanged-valid.js",
+      "status": "passed"
+    },
+    {
+      "file": "well-formed-strings/08-empty.js",
+      "status": "passed"
+    },
+    {
+      "file": "well-formed-strings/09-original-unchanged.js",
+      "status": "passed"
+    },
+    {
+      "file": "well-formed-strings/10-real-world-example.js",
+      "status": "passed"
+    }
+  ]
+}

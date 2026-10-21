@@ -1,0 +1,306 @@
+[
+  {
+    "section": "20.1.3.5",
+    "api": "Object.prototype.toLocaleString"
+  },
+  {
+    "section": "20.1.3.7",
+    "api": "Object.prototype.valueOf"
+  },
+  {
+    "section": "20.1.3.9.1",
+    "api": "Object.prototype.__defineGetter__"
+  },
+  {
+    "section": "20.1.3.9.2",
+    "api": "Object.prototype.__defineSetter__"
+  },
+  {
+    "section": "20.1.3.9.3",
+    "api": "Object.prototype.__lookupGetter__"
+  },
+  {
+    "section": "20.1.3.9.4",
+    "api": "Object.prototype.__lookupSetter__"
+  },
+  {
+    "section": "20.3.3.2",
+    "api": "Boolean.prototype.toString"
+  },
+  {
+    "section": "20.3.3.3",
+    "api": "Boolean.prototype.valueOf"
+  },
+  {
+    "section": "20.4.3.4",
+    "api": "Symbol.prototype.valueOf"
+  },
+  {
+    "section": "21.1.3.4",
+    "api": "Number.prototype.toLocaleString"
+  },
+  {
+    "section": "21.1.3.7",
+    "api": "Number.prototype.valueOf"
+  },
+  {
+    "section": "21.2.2.1",
+    "api": "BigInt.asIntN"
+  },
+  {
+    "section": "21.2.2.2",
+    "api": "BigInt.asUintN"
+  },
+  {
+    "section": "21.2.3.2",
+    "api": "BigInt.prototype.toLocaleString"
+  },
+  {
+    "section": "21.2.3.4",
+    "api": "BigInt.prototype.valueOf"
+  },
+  {
+    "section": "21.4.4.2",
+    "api": "Date.prototype.getDate"
+  },
+  {
+    "section": "21.4.4.3",
+    "api": "Date.prototype.getDay"
+  },
+  {
+    "section": "21.4.4.4",
+    "api": "Date.prototype.getFullYear"
+  },
+  {
+    "section": "21.4.4.6",
+    "api": "Date.prototype.getMilliseconds"
+  },
+  {
+    "section": "21.4.4.7",
+    "api": "Date.prototype.getMinutes"
+  },
+  {
+    "section": "21.4.4.8",
+    "api": "Date.prototype.getMonth"
+  },
+  {
+    "section": "21.4.4.9",
+    "api": "Date.prototype.getSeconds"
+  },
+  {
+    "section": "21.4.4.11",
+    "api": "Date.prototype.getTimezoneOffset"
+  },
+  {
+    "section": "21.4.4.13",
+    "api": "Date.prototype.getUTCDay"
+  },
+  {
+    "section": "21.4.4.16",
+    "api": "Date.prototype.getUTCMilliseconds"
+  },
+  {
+    "section": "21.4.4.17",
+    "api": "Date.prototype.getUTCMinutes"
+  },
+  {
+    "section": "21.4.4.19",
+    "api": "Date.prototype.getUTCSeconds"
+  },
+  {
+    "section": "21.4.4.20",
+    "api": "Date.prototype.setDate"
+  },
+  {
+    "section": "21.4.4.21",
+    "api": "Date.prototype.setFullYear"
+  },
+  {
+    "section": "21.4.4.22",
+    "api": "Date.prototype.setHours"
+  },
+  {
+    "section": "21.4.4.23",
+    "api": "Date.prototype.setMilliseconds"
+  },
+  {
+    "section": "21.4.4.24",
+    "api": "Date.prototype.setMinutes"
+  },
+  {
+    "section": "21.4.4.25",
+    "api": "Date.prototype.setMonth"
+  },
+  {
+    "section": "21.4.4.26",
+    "api": "Date.prototype.setSeconds"
+  },
+  {
+    "section": "21.4.4.27",
+    "api": "Date.prototype.setTime"
+  },
+  {
+    "section": "21.4.4.29",
+    "api": "Date.prototype.setUTCFullYear"
+  },
+  {
+    "section": "21.4.4.30",
+    "api": "Date.prototype.setUTCHours"
+  },
+  {
+    "section": "21.4.4.31",
+    "api": "Date.prototype.setUTCMilliseconds"
+  },
+  {
+    "section": "21.4.4.32",
+    "api": "Date.prototype.setUTCMinutes"
+  },
+  {
+    "section": "21.4.4.33",
+    "api": "Date.prototype.setUTCMonth"
+  },
+  {
+    "section": "21.4.4.34",
+    "api": "Date.prototype.setUTCSeconds"
+  },
+  {
+    "section": "21.4.4.35",
+    "api": "Date.prototype.toDateString"
+  },
+  {
+    "section": "21.4.4.38",
+    "api": "Date.prototype.toLocaleDateString"
+  },
+  {
+    "section": "21.4.4.40",
+    "api": "Date.prototype.toLocaleTimeString"
+  },
+  {
+    "section": "21.4.4.41",
+    "api": "Date.prototype.toString"
+  },
+  {
+    "section": "21.4.4.42",
+    "api": "Date.prototype.toTimeString"
+  },
+  {
+    "section": "21.4.4.43",
+    "api": "Date.prototype.toUTCString"
+  },
+  {
+    "section": "21.4.4.44",
+    "api": "Date.prototype.valueOf"
+  },
+  {
+    "section": "22.1.3.27",
+    "api": "String.prototype.toLocaleUpperCase"
+  },
+  {
+    "section": "22.1.3.29",
+    "api": "String.prototype.toString"
+  },
+  {
+    "section": "22.1.3.35",
+    "api": "String.prototype.valueOf"
+  },
+  {
+    "section": "22.2.6.17",
+    "api": "RegExp.prototype.toString"
+  },
+  {
+    "section": "23.1.3.32",
+    "api": "Array.prototype.toLocaleString"
+  },
+  {
+    "section": "23.1.3.36",
+    "api": "Array.prototype.toString"
+  },
+  {
+    "section": "23.2.2.1",
+    "api": "%TypedArray%.from"
+  },
+  {
+    "section": "23.2.2.2",
+    "api": "%TypedArray%.of"
+  },
+  {
+    "section": "23.2.3.6",
+    "api": "%TypedArray%.prototype.copyWithin"
+  },
+  {
+    "section": "23.2.3.7",
+    "api": "%TypedArray%.prototype.entries"
+  },
+  {
+    "section": "23.2.3.8",
+    "api": "%TypedArray%.prototype.every"
+  },
+  {
+    "section": "23.2.3.9",
+    "api": "%TypedArray%.prototype.fill"
+  },
+  {
+    "section": "23.2.3.10",
+    "api": "%TypedArray%.prototype.filter"
+  },
+  {
+    "section": "23.2.3.11",
+    "api": "%TypedArray%.prototype.find"
+  },
+  {
+    "section": "23.2.3.12",
+    "api": "%TypedArray%.prototype.findIndex"
+  },
+  {
+    "section": "23.2.3.15",
+    "api": "%TypedArray%.prototype.forEach"
+  },
+  {
+    "section": "23.2.3.16",
+    "api": "%TypedArray%.prototype.includes"
+  },
+  {
+    "section": "23.2.3.17",
+    "api": "%TypedArray%.prototype.indexOf"
+  },
+  {
+    "section": "23.2.3.19",
+    "api": "%TypedArray%.prototype.keys"
+  },
+  {
+    "section": "23.2.3.20",
+    "api": "%TypedArray%.prototype.lastIndexOf"
+  },
+  {
+    "section": "23.2.3.22",
+    "api": "%TypedArray%.prototype.map"
+  },
+  {
+    "section": "23.2.3.24",
+    "api": "%TypedArray%.prototype.reduceRight"
+  },
+  {
+    "section": "23.2.3.25",
+    "api": "%TypedArray%.prototype.reverse"
+  },
+  {
+    "section": "23.2.3.28",
+    "api": "%TypedArray%.prototype.some"
+  },
+  {
+    "section": "23.2.3.29",
+    "api": "%TypedArray%.prototype.sort"
+  },
+  {
+    "section": "23.2.3.31",
+    "api": "%TypedArray%.prototype.toLocaleString"
+  },
+  {
+    "section": "23.2.3.34",
+    "api": "%TypedArray%.prototype.toString"
+  },
+  {
+    "section": "23.2.3.35",
+    "api": "%TypedArray%.prototype.values"
+  }
+]

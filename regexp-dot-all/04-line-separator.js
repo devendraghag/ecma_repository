@@ -1,0 +1,17 @@
+/*
+Program: 04 - line separator
+Difficulty: Medium
+Feature: RegExp dotAll
+Edition: ES2018
+Concept: line separator
+What you will learn:
+Allow dot to match line terminators with the s flag. Focus: line separator.
+*/
+
+const pattern = new RegExp("a.b", "s");
+console.log(pattern.test("a b"));
+/*
+Expected Output:
+
+true
+*/

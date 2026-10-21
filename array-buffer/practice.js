@@ -1,0 +1,151 @@
+/* Practice problems for ArrayBuffer. Solutions are intentionally omitted. */
+
+/*
+Practice 1 - Easy
+
+Task:
+Demonstrate byte length using your own data. byte length. Predict the result before running it.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 2 - Easy
+
+Task:
+Demonstrate zero initialized using your own data. zero initialized. Predict the result before running it.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 3 - Easy
+
+Task:
+Demonstrate shared views using your own data. shared views. Predict the result before running it.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 4 - Easy
+
+Task:
+Demonstrate view predicate using your own data. view predicate. Predict the result before running it.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 5 - Easy
+
+Task:
+Demonstrate slice copy using your own data. slice copy. Predict the result before running it.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 6 - Medium
+
+Task:
+Demonstrate offset view using your own data. offset view. Predict the result before running it.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 7 - Medium
+
+Task:
+Demonstrate buffer identity using your own data. buffer identity. Predict the result before running it.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 8 - Medium
+
+Task:
+Demonstrate alignment failure using your own data. alignment failure. Predict the result before running it.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 9 - Medium
+
+Task:
+Demonstrate empty using your own data. empty. Predict the result before running it.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 10 - Medium
+
+Task:
+Demonstrate packet bytes using your own data. packet bytes. Predict the result before running it.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 11 - Difficult
+
+Task:
+Combine byte length with view predicate using different sample input. Explain the intermediate values.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 12 - Difficult
+
+Task:
+Build a helper using ArrayBuffer; validate its inputs and demonstrate both a successful call and an invalid call.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 13 - Difficult
+
+Task:
+Adapt buffer identity to an empty or missing-input case. Explain whether the result is a value or an error.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 14 - Difficult
+
+Task:
+Compare ArrayBuffer with a manual alternative. Show the return values and whether existing data changes.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
+
+/*
+Practice 15 - Difficult
+
+Task:
+Extend packet bytes into a workflow with two valid inputs and one failure or boundary case.
+Print deterministic output or verify a deterministic invariant.
+*/
+
+// Write your solution below:
