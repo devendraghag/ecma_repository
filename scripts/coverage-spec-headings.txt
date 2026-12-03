@@ -1,0 +1,644 @@
+19.2 Function Properties of the Global Object
+19.3.1 AggregateError ( . . . )
+19.3.2 Array ( . . . )
+19.3.3 ArrayBuffer ( . . . )
+19.3.4 BigInt ( . . . )
+19.3.7 Boolean ( . . . )
+19.3.8 DataView ( . . . )
+19.3.9 Date ( . . . )
+19.3.10 Error ( . . . )
+19.3.12 FinalizationRegistry ( . . . )
+19.3.16 Function ( . . . )
+19.3.20 Iterator ( . . . )
+19.3.21 Map ( . . . )
+19.3.22 Number ( . . . )
+19.3.23 Object ( . . . )
+19.3.24 Promise ( . . . )
+19.3.25 Proxy ( . . . )
+19.3.28 RegExp ( . . . )
+19.3.29 Set ( . . . )
+19.3.30 SharedArrayBuffer ( . . . )
+19.3.31 String ( . . . )
+19.3.32 Symbol ( . . . )
+19.3.35 Uint8Array ( . . . )
+19.3.40 WeakMap ( . . . )
+19.3.41 WeakRef ( . . . )
+19.3.42 WeakSet ( . . . )
+20.1 Object Objects
+20.1.1.1 Object ( `value` )
+20.1.2.1 Object.assign ( `target`, ...`sources` )
+20.1.2.2 Object.create ( `O`, `Properties` )
+20.1.2.3 Object.defineProperties ( `O`, `Properties` )
+20.1.2.4 Object.defineProperty ( `O`, `P`, `Attributes` )
+20.1.2.5 Object.entries ( `O` )
+20.1.2.6 Object.freeze ( `O` )
+20.1.2.7 Object.fromEntries ( `iterable` )
+20.1.2.8 Object.getOwnPropertyDescriptor ( `O`, `P` )
+20.1.2.9 Object.getOwnPropertyDescriptors ( `O` )
+20.1.2.10 Object.getOwnPropertyNames ( `O` )
+20.1.2.11 Object.getOwnPropertySymbols ( `O` )
+20.1.2.12 Object.getPrototypeOf ( `O` )
+20.1.2.13 Object.groupBy ( `items`, `callback` )
+20.1.2.14 Object.hasOwn ( `O`, `P` )
+20.1.2.15 Object.is ( `value1`, `value2` )
+20.1.2.16 Object.isExtensible ( `O` )
+20.1.2.17 Object.isFrozen ( `O` )
+20.1.2.18 Object.isSealed ( `O` )
+20.1.2.19 Object.keys ( `O` )
+20.1.2.20 Object.preventExtensions ( `O` )
+20.1.2.21 Object.prototype
+20.1.2.22 Object.seal ( `O` )
+20.1.2.23 Object.setPrototypeOf ( `O`, `proto` )
+20.1.2.24 Object.values ( `O` )
+20.1.3.1 Object.prototype.constructor
+20.1.3.2 Object.prototype.hasOwnProperty ( `V` )
+20.1.3.3 Object.prototype.isPrototypeOf ( `V` )
+20.1.3.4 Object.prototype.propertyIsEnumerable ( `V` )
+20.1.3.5 Object.prototype.toLocaleString ( [ `reserved1` [ , `reserved2` ] ] )
+20.1.3.6 Object.prototype.toString ( )
+20.1.3.7 Object.prototype.valueOf ( )
+20.1.3.8 Object.prototype.__proto__
+20.1.3.8.1 get Object.prototype.__proto__
+20.1.3.8.2 set Object.prototype.__proto__
+20.1.3.9.1 Object.prototype.__defineGetter__ ( `P`, `getter` )
+20.1.3.9.2 Object.prototype.__defineSetter__ ( `P`, `setter` )
+20.1.3.9.3 Object.prototype.__lookupGetter__ ( `P` )
+20.1.3.9.4 Object.prototype.__lookupSetter__ ( `P` )
+20.2 Function Objects
+20.2.1.1 Function ( ...`parameterArgs`, `bodyArg` )
+20.2.2.1 Function.prototype
+20.2.3.1 Function.prototype.apply ( `thisArg`, `argArray` )
+20.2.3.2 Function.prototype.bind ( `thisArg`, ...`args` )
+20.2.3.3 Function.prototype.call ( `thisArg`, ...`args` )
+20.2.3.4 Function.prototype.constructor
+20.2.3.5 Function.prototype.toString ( )
+20.2.3.6 Function.prototype [ %Symbol.hasInstance% ] ( `V` )
+20.2.4 Function Instances
+20.3 Boolean Objects
+20.3.1.1 Boolean ( `value` )
+20.3.2.1 Boolean.prototype
+20.3.3.1 Boolean.prototype.constructor
+20.3.3.2 Boolean.prototype.toString ( )
+20.3.3.3 Boolean.prototype.valueOf ( )
+20.4 Symbol Objects
+20.4.1.1 Symbol ( [ `description` ] )
+20.4.2.1 Symbol.asyncIterator
+20.4.2.2 Symbol.for ( `key` )
+20.4.2.3 Symbol.hasInstance
+20.4.2.4 Symbol.isConcatSpreadable
+20.4.2.5 Symbol.iterator
+20.4.2.6 Symbol.keyFor ( `sym` )
+20.4.2.7 Symbol.match
+20.4.2.8 Symbol.matchAll
+20.4.2.9 Symbol.prototype
+20.4.2.10 Symbol.replace
+20.4.2.11 Symbol.search
+20.4.2.12 Symbol.species
+20.4.2.13 Symbol.split
+20.4.2.14 Symbol.toPrimitive
+20.4.2.15 Symbol.toStringTag
+20.4.2.16 Symbol.unscopables
+20.4.3.1 Symbol.prototype.constructor
+20.4.3.2 get Symbol.prototype.description
+20.4.3.3 Symbol.prototype.toString ( )
+20.4.3.4 Symbol.prototype.valueOf ( )
+20.4.3.5 Symbol.prototype [ %Symbol.toPrimitive% ] ( `hint` )
+20.4.3.6 Symbol.prototype [ %Symbol.toStringTag% ]
+20.5 Error Objects
+20.5.1.1 Error ( `message` [ , `options` ] )
+20.5.2.1 Error.isError ( `arg` )
+20.5.2.2 Error.prototype
+20.5.3.1 Error.prototype.constructor
+20.5.3.2 Error.prototype.message
+20.5.3.3 Error.prototype.name
+20.5.3.4 Error.prototype.toString ( )
+20.5.7 AggregateError Objects
+20.5.7.1.1 AggregateError ( `errors`, `message` [ , `options` ] )
+20.5.7.2.1 AggregateError.prototype
+20.5.7.3.1 AggregateError.prototype.constructor
+20.5.7.3.2 AggregateError.prototype.message
+20.5.7.3.3 AggregateError.prototype.name
+21.1 Number Objects
+21.1.1.1 Number ( `value` )
+21.1.2.1 Number.EPSILON
+21.1.2.2 Number.isFinite ( `number` )
+21.1.2.3 Number.isInteger ( `number` )
+21.1.2.4 Number.isNaN ( `number` )
+21.1.2.5 Number.isSafeInteger ( `number` )
+21.1.2.6 Number.MAX_SAFE_INTEGER
+21.1.2.7 Number.MAX_VALUE
+21.1.2.8 Number.MIN_SAFE_INTEGER
+21.1.2.9 Number.MIN_VALUE
+21.1.2.10 Number.NaN
+21.1.2.11 Number.NEGATIVE_INFINITY
+21.1.2.12 Number.parseFloat ( `string` )
+21.1.2.13 Number.parseInt ( `string`, `radix` )
+21.1.2.14 Number.POSITIVE_INFINITY
+21.1.2.15 Number.prototype
+21.1.3.1 Number.prototype.constructor
+21.1.3.2 Number.prototype.toExponential ( `fractionDigits` )
+21.1.3.3 Number.prototype.toFixed ( `fractionDigits` )
+21.1.3.4 Number.prototype.toLocaleString ( [ `reserved1` [ , `reserved2` ] ] )
+21.1.3.5 Number.prototype.toPrecision ( `precision` )
+21.1.3.6 Number.prototype.toString ( [ `radix` ] )
+21.1.3.7 Number.prototype.valueOf ( )
+21.2 BigInt Objects
+21.2.1.1 BigInt ( `value` )
+21.2.2.1 BigInt.asIntN ( `bits`, `bigint` )
+21.2.2.2 BigInt.asUintN ( `bits`, `bigint` )
+21.2.2.3 BigInt.prototype
+21.2.3.1 BigInt.prototype.constructor
+21.2.3.2 BigInt.prototype.toLocaleString ( [ `reserved1` [ , `reserved2` ] ] )
+21.2.3.3 BigInt.prototype.toString ( [ `radix` ] )
+21.2.3.4 BigInt.prototype.valueOf ( )
+21.2.3.5 BigInt.prototype [ %Symbol.toStringTag% ]
+21.3.1.1 Math.E
+21.3.1.2 Math.LN10
+21.3.1.3 Math.LN2
+21.3.1.4 Math.LOG10E
+21.3.1.5 Math.LOG2E
+21.3.1.6 Math.PI
+21.3.1.7 Math.SQRT1_2
+21.3.1.8 Math.SQRT2
+21.3.1.9 Math [ %Symbol.toStringTag% ]
+21.3.2 Function Properties of the Math Object
+21.3.2.1 Math.abs ( `x` )
+21.3.2.2 Math.acos ( `x` )
+21.3.2.3 Math.acosh ( `x` )
+21.3.2.4 Math.asin ( `x` )
+21.3.2.5 Math.asinh ( `x` )
+21.3.2.6 Math.atan ( `x` )
+21.3.2.7 Math.atanh ( `x` )
+21.3.2.8 Math.atan2 ( `y`, `x` )
+21.3.2.9 Math.cbrt ( `x` )
+21.3.2.10 Math.ceil ( `x` )
+21.3.2.11 Math.clz32 ( `x` )
+21.3.2.12 Math.cos ( `x` )
+21.3.2.13 Math.cosh ( `x` )
+21.3.2.14 Math.exp ( `x` )
+21.3.2.15 Math.expm1 ( `x` )
+21.3.2.16 Math.floor ( `x` )
+21.3.2.17 Math.fround ( `x` )
+21.3.2.18 Math.f16round ( `x` )
+21.3.2.19 Math.hypot ( ...`args` )
+21.3.2.20 Math.imul ( `x`, `y` )
+21.3.2.21 Math.log ( `x` )
+21.3.2.22 Math.log1p ( `x` )
+21.3.2.23 Math.log10 ( `x` )
+21.3.2.24 Math.log2 ( `x` )
+21.3.2.25 Math.max ( ...`args` )
+21.3.2.26 Math.min ( ...`args` )
+21.3.2.27 Math.pow ( `base`, `exponent` )
+21.3.2.28 Math.random ( )
+21.3.2.29 Math.round ( `x` )
+21.3.2.30 Math.sign ( `x` )
+21.3.2.31 Math.sin ( `x` )
+21.3.2.32 Math.sinh ( `x` )
+21.3.2.33 Math.sqrt ( `x` )
+21.3.2.34 Math.sumPrecise ( `items` )
+21.3.2.35 Math.tan ( `x` )
+21.3.2.36 Math.tanh ( `x` )
+21.3.2.37 Math.trunc ( `x` )
+21.4 Date Objects
+21.4.1.32 Date Time String Format
+21.4.2.1 Date ( ...`values` )
+21.4.3.1 Date.now ( )
+21.4.3.2 Date.parse ( `string` )
+21.4.3.3 Date.prototype
+21.4.3.4 Date.UTC ( `year` [ , `month` [ , `date` [ , `hours` [ , `minutes` [ , `seconds` [ , `ms` ] ] ] ] ] ] )
+21.4.4.1 Date.prototype.constructor
+21.4.4.2 Date.prototype.getDate ( )
+21.4.4.3 Date.prototype.getDay ( )
+21.4.4.4 Date.prototype.getFullYear ( )
+21.4.4.5 Date.prototype.getHours ( )
+21.4.4.6 Date.prototype.getMilliseconds ( )
+21.4.4.7 Date.prototype.getMinutes ( )
+21.4.4.8 Date.prototype.getMonth ( )
+21.4.4.9 Date.prototype.getSeconds ( )
+21.4.4.10 Date.prototype.getTime ( )
+21.4.4.11 Date.prototype.getTimezoneOffset ( )
+21.4.4.12 Date.prototype.getUTCDate ( )
+21.4.4.13 Date.prototype.getUTCDay ( )
+21.4.4.14 Date.prototype.getUTCFullYear ( )
+21.4.4.15 Date.prototype.getUTCHours ( )
+21.4.4.16 Date.prototype.getUTCMilliseconds ( )
+21.4.4.17 Date.prototype.getUTCMinutes ( )
+21.4.4.18 Date.prototype.getUTCMonth ( )
+21.4.4.19 Date.prototype.getUTCSeconds ( )
+21.4.4.20 Date.prototype.setDate ( `date` )
+21.4.4.21 Date.prototype.setFullYear ( `year` [ , `month` [ , `date` ] ] )
+21.4.4.22 Date.prototype.setHours ( `hour` [ , `min` [ , `sec` [ , `ms` ] ] ] )
+21.4.4.23 Date.prototype.setMilliseconds ( `ms` )
+21.4.4.24 Date.prototype.setMinutes ( `min` [ , `sec` [ , `ms` ] ] )
+21.4.4.25 Date.prototype.setMonth ( `month` [ , `date` ] )
+21.4.4.26 Date.prototype.setSeconds ( `sec` [ , `ms` ] )
+21.4.4.27 Date.prototype.setTime ( `time` )
+21.4.4.28 Date.prototype.setUTCDate ( `date` )
+21.4.4.29 Date.prototype.setUTCFullYear ( `year` [ , `month` [ , `date` ] ] )
+21.4.4.30 Date.prototype.setUTCHours ( `hour` [ , `min` [ , `sec` [ , `ms` ] ] ] )
+21.4.4.31 Date.prototype.setUTCMilliseconds ( `ms` )
+21.4.4.32 Date.prototype.setUTCMinutes ( `min` [ , `sec` [ , `ms` ] ] )
+21.4.4.33 Date.prototype.setUTCMonth ( `month` [ , `date` ] )
+21.4.4.34 Date.prototype.setUTCSeconds ( `sec` [ , `ms` ] )
+21.4.4.35 Date.prototype.toDateString ( )
+21.4.4.36 Date.prototype.toISOString ( )
+21.4.4.37 Date.prototype.toJSON ( `key` )
+21.4.4.38 Date.prototype.toLocaleDateString ( [ `reserved1` [ , `reserved2` ] ] )
+21.4.4.39 Date.prototype.toLocaleString ( [ `reserved1` [ , `reserved2` ] ] )
+21.4.4.40 Date.prototype.toLocaleTimeString ( [ `reserved1` [ , `reserved2` ] ] )
+21.4.4.41 Date.prototype.toString ( )
+21.4.4.42 Date.prototype.toTimeString ( )
+21.4.4.43 Date.prototype.toUTCString ( )
+21.4.4.44 Date.prototype.valueOf ( )
+21.4.4.45 Date.prototype [ %Symbol.toPrimitive% ] ( `hint` )
+22.1 String Objects
+22.1.1.1 String ( `value` )
+22.1.2.1 String.fromCharCode ( ...`codeUnits` )
+22.1.2.2 String.fromCodePoint ( ...`codePoints` )
+22.1.2.3 String.prototype
+22.1.2.4 String.raw ( `template`, ...`substitutions` )
+22.1.3.1 String.prototype.at ( `index` )
+22.1.3.2 String.prototype.charAt ( `pos` )
+22.1.3.3 String.prototype.charCodeAt ( `pos` )
+22.1.3.4 String.prototype.codePointAt ( `pos` )
+22.1.3.5 String.prototype.concat ( ...`args` )
+22.1.3.6 String.prototype.constructor
+22.1.3.7 String.prototype.endsWith ( `searchString` [ , `endPosition` ] )
+22.1.3.8 String.prototype.includes ( `searchString` [ , `position` ] )
+22.1.3.9 String.prototype.indexOf ( `searchString` [ , `position` ] )
+22.1.3.10 String.prototype.isWellFormed ( )
+22.1.3.11 String.prototype.lastIndexOf ( `searchString` [ , `position` ] )
+22.1.3.12 String.prototype.localeCompare ( `that` [ , `reserved1` [ , `reserved2` ] ] )
+22.1.3.13 String.prototype.match ( `regexp` )
+22.1.3.14 String.prototype.matchAll ( `regexp` )
+22.1.3.15 String.prototype.normalize ( [ `form` ] )
+22.1.3.16 String.prototype.padEnd ( `maxLength` [ , `fillString` ] )
+22.1.3.17 String.prototype.padStart ( `maxLength` [ , `fillString` ] )
+22.1.3.18 String.prototype.repeat ( `count` )
+22.1.3.19 String.prototype.replace ( `searchValue`, `replaceValue` )
+22.1.3.20 String.prototype.replaceAll ( `searchValue`, `replaceValue` )
+22.1.3.21 String.prototype.search ( `regexp` )
+22.1.3.22 String.prototype.slice ( `start`, `end` )
+22.1.3.23 String.prototype.split ( `separator`, `limit` )
+22.1.3.24 String.prototype.startsWith ( `searchString` [ , `position` ] )
+22.1.3.25 String.prototype.substring ( `start`, `end` )
+22.1.3.26 String.prototype.toLocaleLowerCase ( [ `reserved1` [ , `reserved2` ] ] )
+22.1.3.27 String.prototype.toLocaleUpperCase ( [ `reserved1` [ , `reserved2` ] ] )
+22.1.3.28 String.prototype.toLowerCase ( )
+22.1.3.29 String.prototype.toString ( )
+22.1.3.30 String.prototype.toUpperCase ( )
+22.1.3.31 String.prototype.toWellFormed ( )
+22.1.3.32 String.prototype.trim ( )
+22.1.3.33 String.prototype.trimEnd ( )
+22.1.3.34 String.prototype.trimStart ( )
+22.1.3.35 String.prototype.valueOf ( )
+22.1.3.36 String.prototype [ %Symbol.iterator% ] ( )
+22.1.5 String Iterator Objects
+22.2 RegExp (Regular Expression) Objects
+22.2.2.1.1 RegExp Records
+22.2.4.1 RegExp ( `pattern`, `flags` )
+22.2.5.1 RegExp.escape ( `S` )
+22.2.5.2 RegExp.prototype
+22.2.5.3 get RegExp [ %Symbol.species% ]
+22.2.6.1 RegExp.prototype.constructor
+22.2.6.2 RegExp.prototype.exec ( `string` )
+22.2.6.3 get RegExp.prototype.dotAll
+22.2.6.4 get RegExp.prototype.flags
+22.2.6.5 get RegExp.prototype.global
+22.2.6.6 get RegExp.prototype.hasIndices
+22.2.6.7 get RegExp.prototype.ignoreCase
+22.2.6.8 RegExp.prototype [ %Symbol.match% ] ( `string` )
+22.2.6.9 RegExp.prototype [ %Symbol.matchAll% ] ( `string` )
+22.2.6.10 get RegExp.prototype.multiline
+22.2.6.11 RegExp.prototype [ %Symbol.replace% ] ( `string`, `replaceValue` )
+22.2.6.12 RegExp.prototype [ %Symbol.search% ] ( `string` )
+22.2.6.13 get RegExp.prototype.source
+22.2.6.14 RegExp.prototype [ %Symbol.split% ] ( `string`, `limit` )
+22.2.6.15 get RegExp.prototype.sticky
+22.2.6.16 RegExp.prototype.test ( `S` )
+22.2.6.17 RegExp.prototype.toString ( )
+22.2.6.18 get RegExp.prototype.unicode
+22.2.6.19 get RegExp.prototype.unicodeSets
+22.2.9 RegExp String Iterator Objects
+23.1 Array Objects
+23.1.1.1 Array ( ...`values` )
+23.1.2.1 Array.from ( `items` [ , `mapper` [ , `thisArg` ] ] )
+23.1.2.2 Array.fromAsync ( `items` [ , `mapper` [ , `thisArg` ] ] )
+23.1.2.3 Array.isArray ( `arg` )
+23.1.2.4 Array.of ( ...`items` )
+23.1.2.5 Array.prototype
+23.1.2.6 get Array [ %Symbol.species% ]
+23.1.3.1 Array.prototype.at ( `index` )
+23.1.3.2 Array.prototype.concat ( ...`items` )
+23.1.3.3 Array.prototype.constructor
+23.1.3.4 Array.prototype.copyWithin ( `target`, `start` [ , `end` ] )
+23.1.3.5 Array.prototype.entries ( )
+23.1.3.6 Array.prototype.every ( `callback` [ , `thisArg` ] )
+23.1.3.7 Array.prototype.fill ( `value` [ , `start` [ , `end` ] ] )
+23.1.3.8 Array.prototype.filter ( `callback` [ , `thisArg` ] )
+23.1.3.9 Array.prototype.find ( `predicate` [ , `thisArg` ] )
+23.1.3.10 Array.prototype.findIndex ( `predicate` [ , `thisArg` ] )
+23.1.3.11 Array.prototype.findLast ( `predicate` [ , `thisArg` ] )
+23.1.3.12 Array.prototype.findLastIndex ( `predicate` [ , `thisArg` ] )
+23.1.3.13 Array.prototype.flat ( [ `depth` ] )
+23.1.3.14 Array.prototype.flatMap ( `mapperFunction` [ , `thisArg` ] )
+23.1.3.15 Array.prototype.forEach ( `callback` [ , `thisArg` ] )
+23.1.3.16 Array.prototype.includes ( `searchElement` [ , `fromIndex` ] )
+23.1.3.17 Array.prototype.indexOf ( `searchElement` [ , `fromIndex` ] )
+23.1.3.18 Array.prototype.join ( `separator` )
+23.1.3.19 Array.prototype.keys ( )
+23.1.3.20 Array.prototype.lastIndexOf ( `searchElement` [ , `fromIndex` ] )
+23.1.3.21 Array.prototype.map ( `callback` [ , `thisArg` ] )
+23.1.3.22 Array.prototype.pop ( )
+23.1.3.23 Array.prototype.push ( ...`items` )
+23.1.3.24 Array.prototype.reduce ( `callback` [ , `initialValue` ] )
+23.1.3.25 Array.prototype.reduceRight ( `callback` [ , `initialValue` ] )
+23.1.3.26 Array.prototype.reverse ( )
+23.1.3.27 Array.prototype.shift ( )
+23.1.3.28 Array.prototype.slice ( `start`, `end` )
+23.1.3.29 Array.prototype.some ( `callback` [ , `thisArg` ] )
+23.1.3.30 Array.prototype.sort ( `comparator` )
+23.1.3.31 Array.prototype.splice ( `start`, `deleteCount`, ...`items` )
+23.1.3.32 Array.prototype.toLocaleString ( [ `reserved1` [ , `reserved2` ] ] )
+23.1.3.33 Array.prototype.toReversed ( )
+23.1.3.34 Array.prototype.toSorted ( `comparator` )
+23.1.3.35 Array.prototype.toSpliced ( `start`, `skipCount`, ...`items` )
+23.1.3.36 Array.prototype.toString ( )
+23.1.3.37 Array.prototype.unshift ( ...`items` )
+23.1.3.38 Array.prototype.values ( )
+23.1.3.39 Array.prototype.with ( `index`, `value` )
+23.1.3.40 Array.prototype [ %Symbol.iterator% ] ( )
+23.1.3.41 Array.prototype [ %Symbol.unscopables% ]
+23.1.5 Array Iterator Objects
+23.2.1.1 %TypedArray% ( )
+23.2.2.1 %TypedArray%.from ( `source` [ , `mapper` [ , `thisArg` ] ] )
+23.2.2.2 %TypedArray%.of ( ...`items` )
+23.2.2.3 %TypedArray%.prototype
+23.2.2.4 get %TypedArray% [ %Symbol.species% ]
+23.2.3.1 %TypedArray%.prototype.at ( `index` )
+23.2.3.2 get %TypedArray%.prototype.buffer
+23.2.3.3 get %TypedArray%.prototype.byteLength
+23.2.3.4 get %TypedArray%.prototype.byteOffset
+23.2.3.5 %TypedArray%.prototype.constructor
+23.2.3.6 %TypedArray%.prototype.copyWithin ( `target`, `start` [ , `end` ] )
+23.2.3.7 %TypedArray%.prototype.entries ( )
+23.2.3.8 %TypedArray%.prototype.every ( `callback` [ , `thisArg` ] )
+23.2.3.9 %TypedArray%.prototype.fill ( `value` [ , `start` [ , `end` ] ] )
+23.2.3.10 %TypedArray%.prototype.filter ( `callback` [ , `thisArg` ] )
+23.2.3.11 %TypedArray%.prototype.find ( `predicate` [ , `thisArg` ] )
+23.2.3.12 %TypedArray%.prototype.findIndex ( `predicate` [ , `thisArg` ] )
+23.2.3.13 %TypedArray%.prototype.findLast ( `predicate` [ , `thisArg` ] )
+23.2.3.14 %TypedArray%.prototype.findLastIndex ( `predicate` [ , `thisArg` ] )
+23.2.3.15 %TypedArray%.prototype.forEach ( `callback` [ , `thisArg` ] )
+23.2.3.16 %TypedArray%.prototype.includes ( `searchElement` [ , `fromIndex` ] )
+23.2.3.17 %TypedArray%.prototype.indexOf ( `searchElement` [ , `fromIndex` ] )
+23.2.3.18 %TypedArray%.prototype.join ( `separator` )
+23.2.3.19 %TypedArray%.prototype.keys ( )
+23.2.3.20 %TypedArray%.prototype.lastIndexOf ( `searchElement` [ , `fromIndex` ] )
+23.2.3.21 get %TypedArray%.prototype.length
+23.2.3.22 %TypedArray%.prototype.map ( `callback` [ , `thisArg` ] )
+23.2.3.23 %TypedArray%.prototype.reduce ( `callback` [ , `initialValue` ] )
+23.2.3.24 %TypedArray%.prototype.reduceRight ( `callback` [ , `initialValue` ] )
+23.2.3.25 %TypedArray%.prototype.reverse ( )
+23.2.3.26 %TypedArray%.prototype.set ( `source` [ , `offset` ] )
+23.2.3.27 %TypedArray%.prototype.slice ( `start`, `end` )
+23.2.3.28 %TypedArray%.prototype.some ( `callback` [ , `thisArg` ] )
+23.2.3.29 %TypedArray%.prototype.sort ( `comparator` )
+23.2.3.30 %TypedArray%.prototype.subarray ( `start`, `end` )
+23.2.3.31 %TypedArray%.prototype.toLocaleString ( [ `reserved1` [ , `reserved2` ] ] )
+23.2.3.32 %TypedArray%.prototype.toReversed ( )
+23.2.3.33 %TypedArray%.prototype.toSorted ( `comparator` )
+23.2.3.34 %TypedArray%.prototype.toString ( )
+23.2.3.35 %TypedArray%.prototype.values ( )
+23.2.3.36 %TypedArray%.prototype.with ( `index`, `value` )
+23.2.3.37 %TypedArray%.prototype [ %Symbol.iterator% ] ( )
+23.2.3.38 get %TypedArray%.prototype [ %Symbol.toStringTag% ]
+23.2.5.1 `TypedArray` ( ...`args` )
+23.2.6.1 `TypedArray`.BYTES_PER_ELEMENT
+23.2.6.2 `TypedArray`.prototype
+23.2.7.1 `TypedArray`.prototype.BYTES_PER_ELEMENT
+23.2.7.2 `TypedArray`.prototype.constructor
+23.3 Uint8Array Objects
+23.3.1.1 Uint8Array.fromBase64 ( `string` [ , `options` ] )
+23.3.1.2 Uint8Array.fromHex ( `string` )
+23.3.2.1 Uint8Array.prototype.setFromBase64 ( `string` [ , `options` ] )
+23.3.2.2 Uint8Array.prototype.setFromHex ( `string` )
+23.3.2.3 Uint8Array.prototype.toBase64 ( [ `options` ] )
+23.3.2.4 Uint8Array.prototype.toHex ( )
+24.1 Map Objects
+24.1.1.1 Map ( [ `iterable` ] )
+24.1.2.1 Map.groupBy ( `items`, `callback` )
+24.1.2.2 Map.prototype
+24.1.2.3 get Map [ %Symbol.species% ]
+24.1.3.1 Map.prototype.clear ( )
+24.1.3.2 Map.prototype.constructor
+24.1.3.3 Map.prototype.delete ( `key` )
+24.1.3.4 Map.prototype.entries ( )
+24.1.3.5 Map.prototype.forEach ( `callback` [ , `thisArg` ] )
+24.1.3.6 Map.prototype.get ( `key` )
+24.1.3.7 Map.prototype.getOrInsert ( `key`, `value` )
+24.1.3.8 Map.prototype.getOrInsertComputed ( `key`, `callback` )
+24.1.3.9 Map.prototype.has ( `key` )
+24.1.3.10 Map.prototype.keys ( )
+24.1.3.11 Map.prototype.set ( `key`, `value` )
+24.1.3.12 get Map.prototype.size
+24.1.3.13 Map.prototype.values ( )
+24.1.3.14 Map.prototype [ %Symbol.iterator% ] ( )
+24.1.3.15 Map.prototype [ %Symbol.toStringTag% ]
+24.1.5 Map Iterator Objects
+24.2 Set Objects
+24.2.1.1 Set Records
+24.2.2.1 Set ( [ `iterable` ] )
+24.2.3.1 Set.prototype
+24.2.3.2 get Set [ %Symbol.species% ]
+24.2.4.1 Set.prototype.add ( `value` )
+24.2.4.2 Set.prototype.clear ( )
+24.2.4.3 Set.prototype.constructor
+24.2.4.4 Set.prototype.delete ( `value` )
+24.2.4.5 Set.prototype.difference ( `other` )
+24.2.4.6 Set.prototype.entries ( )
+24.2.4.7 Set.prototype.forEach ( `callback` [ , `thisArg` ] )
+24.2.4.8 Set.prototype.has ( `value` )
+24.2.4.9 Set.prototype.intersection ( `other` )
+24.2.4.10 Set.prototype.isDisjointFrom ( `other` )
+24.2.4.11 Set.prototype.isSubsetOf ( `other` )
+24.2.4.12 Set.prototype.isSupersetOf ( `other` )
+24.2.4.13 Set.prototype.keys ( )
+24.2.4.14 get Set.prototype.size
+24.2.4.15 Set.prototype.symmetricDifference ( `other` )
+24.2.4.16 Set.prototype.union ( `other` )
+24.2.4.17 Set.prototype.values ( )
+24.2.4.18 Set.prototype [ %Symbol.iterator% ] ( )
+24.2.4.19 Set.prototype [ %Symbol.toStringTag% ]
+24.2.6 Set Iterator Objects
+24.3 WeakMap Objects
+24.3.1.1 WeakMap ( [ `iterable` ] )
+24.3.2.1 WeakMap.prototype
+24.3.3.1 WeakMap.prototype.constructor
+24.3.3.2 WeakMap.prototype.delete ( `key` )
+24.3.3.3 WeakMap.prototype.get ( `key` )
+24.3.3.4 WeakMap.prototype.getOrInsert ( `key`, `value` )
+24.3.3.5 WeakMap.prototype.getOrInsertComputed ( `key`, `callback` )
+24.3.3.6 WeakMap.prototype.has ( `key` )
+24.3.3.7 WeakMap.prototype.set ( `key`, `value` )
+24.3.3.8 WeakMap.prototype [ %Symbol.toStringTag% ]
+24.4 WeakSet Objects
+24.4.1.1 WeakSet ( [ `iterable` ] )
+24.4.2.1 WeakSet.prototype
+24.4.3.1 WeakSet.prototype.add ( `value` )
+24.4.3.2 WeakSet.prototype.constructor
+24.4.3.3 WeakSet.prototype.delete ( `value` )
+24.4.3.4 WeakSet.prototype.has ( `value` )
+24.4.3.5 WeakSet.prototype [ %Symbol.toStringTag% ]
+25.1 ArrayBuffer Objects
+25.1.4.1 ArrayBuffer ( `length` [ , `options` ] )
+25.1.5.1 ArrayBuffer.isView ( `arg` )
+25.1.5.2 ArrayBuffer.prototype
+25.1.5.3 get ArrayBuffer [ %Symbol.species% ]
+25.1.6.1 get ArrayBuffer.prototype.byteLength
+25.1.6.2 ArrayBuffer.prototype.constructor
+25.1.6.3 get ArrayBuffer.prototype.detached
+25.1.6.4 get ArrayBuffer.prototype.maxByteLength
+25.1.6.5 get ArrayBuffer.prototype.resizable
+25.1.6.6 ArrayBuffer.prototype.resize ( `newLength` )
+25.1.6.7 ArrayBuffer.prototype.slice ( `start`, `end` )
+25.1.6.8 ArrayBuffer.prototype.transfer ( [ `newLength` ] )
+25.1.6.9 ArrayBuffer.prototype.transferToFixedLength ( [ `newLength` ] )
+25.1.6.10 ArrayBuffer.prototype [ %Symbol.toStringTag% ]
+25.2 SharedArrayBuffer Objects
+25.2.3.1 SharedArrayBuffer ( `length` [ , `options` ] )
+25.2.4.1 SharedArrayBuffer.prototype
+25.2.4.2 get SharedArrayBuffer [ %Symbol.species% ]
+25.2.5.1 get SharedArrayBuffer.prototype.byteLength
+25.2.5.2 SharedArrayBuffer.prototype.constructor
+25.2.5.3 SharedArrayBuffer.prototype.grow ( `newLength` )
+25.2.5.4 get SharedArrayBuffer.prototype.growable
+25.2.5.5 get SharedArrayBuffer.prototype.maxByteLength
+25.2.5.6 SharedArrayBuffer.prototype.slice ( `start`, `end` )
+25.2.5.7 SharedArrayBuffer.prototype [ %Symbol.toStringTag% ]
+25.3 DataView Objects
+25.3.1.1 DataView With Buffer Witness Records
+25.3.2.1 DataView ( `buffer` [ , `byteOffset` [ , `byteLength` ] ] )
+25.3.3.1 DataView.prototype
+25.3.4.1 get DataView.prototype.buffer
+25.3.4.2 get DataView.prototype.byteLength
+25.3.4.3 get DataView.prototype.byteOffset
+25.3.4.4 DataView.prototype.constructor
+25.3.4.5 DataView.prototype.getBigInt64 ( `byteOffset` [ , `littleEndian` ] )
+25.3.4.6 DataView.prototype.getBigUint64 ( `byteOffset` [ , `littleEndian` ] )
+25.3.4.7 DataView.prototype.getFloat16 ( `byteOffset` [ , `littleEndian` ] )
+25.3.4.8 DataView.prototype.getFloat32 ( `byteOffset` [ , `littleEndian` ] )
+25.3.4.9 DataView.prototype.getFloat64 ( `byteOffset` [ , `littleEndian` ] )
+25.3.4.10 DataView.prototype.getInt8 ( `byteOffset` )
+25.3.4.11 DataView.prototype.getInt16 ( `byteOffset` [ , `littleEndian` ] )
+25.3.4.12 DataView.prototype.getInt32 ( `byteOffset` [ , `littleEndian` ] )
+25.3.4.13 DataView.prototype.getUint8 ( `byteOffset` )
+25.3.4.14 DataView.prototype.getUint16 ( `byteOffset` [ , `littleEndian` ] )
+25.3.4.15 DataView.prototype.getUint32 ( `byteOffset` [ , `littleEndian` ] )
+25.3.4.16 DataView.prototype.setBigInt64 ( `byteOffset`, `value` [ , `littleEndian` ] )
+25.3.4.17 DataView.prototype.setBigUint64 ( `byteOffset`, `value` [ , `littleEndian` ] )
+25.3.4.18 DataView.prototype.setFloat16 ( `byteOffset`, `value` [ , `littleEndian` ] )
+25.3.4.19 DataView.prototype.setFloat32 ( `byteOffset`, `value` [ , `littleEndian` ] )
+25.3.4.20 DataView.prototype.setFloat64 ( `byteOffset`, `value` [ , `littleEndian` ] )
+25.3.4.21 DataView.prototype.setInt8 ( `byteOffset`, `value` )
+25.3.4.22 DataView.prototype.setInt16 ( `byteOffset`, `value` [ , `littleEndian` ] )
+25.3.4.23 DataView.prototype.setInt32 ( `byteOffset`, `value` [ , `littleEndian` ] )
+25.3.4.24 DataView.prototype.setUint8 ( `byteOffset`, `value` )
+25.3.4.25 DataView.prototype.setUint16 ( `byteOffset`, `value` [ , `littleEndian` ] )
+25.3.4.26 DataView.prototype.setUint32 ( `byteOffset`, `value` [ , `littleEndian` ] )
+25.3.4.27 DataView.prototype [ %Symbol.toStringTag% ]
+25.4.4 Atomics.add ( `typedArray`, `index`, `value` )
+25.4.5 Atomics.and ( `typedArray`, `index`, `value` )
+25.4.6 Atomics.compareExchange ( `typedArray`, `index`, `expectedValue`, `replacementValue` )
+25.4.7 Atomics.exchange ( `typedArray`, `index`, `value` )
+25.4.8 Atomics.isLockFree ( `size` )
+25.4.9 Atomics.load ( `typedArray`, `index` )
+25.4.10 Atomics.or ( `typedArray`, `index`, `value` )
+25.4.11 Atomics.store ( `typedArray`, `index`, `value` )
+25.4.12 Atomics.sub ( `typedArray`, `index`, `value` )
+25.4.13 Atomics.wait ( `typedArray`, `index`, `value`, `timeout` )
+25.4.14 Atomics.waitAsync ( `typedArray`, `index`, `value`, `timeout` )
+25.4.15 Atomics.notify ( `typedArray`, `index`, `count` )
+25.4.16 Atomics.xor ( `typedArray`, `index`, `value` )
+25.4.17 Atomics [ %Symbol.toStringTag% ]
+25.5.1 JSON.isRawJSON ( `O` )
+25.5.2 JSON.parse ( `text` [ , `reviver` ] )
+25.5.2.2 JSON Parse Record
+25.5.3 JSON.rawJSON ( `text` )
+25.5.4 JSON.stringify ( `value` [ , `replacer` [ , `space` ] ] )
+25.5.4.1 JSON Serialization Record
+25.5.5 JSON [ %Symbol.toStringTag% ]
+26.1 WeakRef Objects
+26.1.1.1 WeakRef ( `target` )
+26.1.2.1 WeakRef.prototype
+26.1.3.1 WeakRef.prototype.constructor
+26.1.3.2 WeakRef.prototype.deref ( )
+26.1.3.3 WeakRef.prototype [ %Symbol.toStringTag% ]
+26.1.4 WeakRef Abstract Operations
+26.2 FinalizationRegistry Objects
+26.2.1.1 FinalizationRegistry ( `cleanupCallback` )
+26.2.2.1 FinalizationRegistry.prototype
+26.2.3.1 FinalizationRegistry.prototype.constructor
+26.2.3.2 FinalizationRegistry.prototype.register ( `target`, `heldValue` [ , `unregisterToken` ] )
+26.2.3.3 FinalizationRegistry.prototype.unregister ( `unregisterToken` )
+26.2.3.4 FinalizationRegistry.prototype [ %Symbol.toStringTag% ]
+27.1.2 Iterator Helper Objects
+27.1.3 Iterator Objects
+27.1.3.1.1 Iterator ( )
+27.1.3.2.1 Iterator.concat ( ...`items` )
+27.1.3.2.2 Iterator.from ( `O` )
+27.1.3.2.3 Iterator.prototype
+27.1.3.3.1 Iterator.prototype.constructor
+27.1.3.3.1.1 get Iterator.prototype.constructor
+27.1.3.3.1.2 set Iterator.prototype.constructor
+27.1.3.3.2 Iterator.prototype.drop ( `limit` )
+27.1.3.3.3 Iterator.prototype.every ( `predicate` )
+27.1.3.3.4 Iterator.prototype.filter ( `predicate` )
+27.1.3.3.5 Iterator.prototype.find ( `predicate` )
+27.1.3.3.6 Iterator.prototype.flatMap ( `mapper` )
+27.1.3.3.7 Iterator.prototype.forEach ( `procedure` )
+27.1.3.3.8 Iterator.prototype.map ( `mapper` )
+27.1.3.3.9 Iterator.prototype.reduce ( `reducer` [ , `initialValue` ] )
+27.1.3.3.10 Iterator.prototype.some ( `predicate` )
+27.1.3.3.11 Iterator.prototype.take ( `limit` )
+27.1.3.3.12 Iterator.prototype.toArray ( )
+27.1.3.3.13 Iterator.prototype [ %Symbol.iterator% ] ( )
+27.1.3.3.14 Iterator.prototype [ %Symbol.toStringTag% ]
+27.1.3.3.14.1 get Iterator.prototype [ %Symbol.toStringTag% ]
+27.1.3.3.14.2 set Iterator.prototype [ %Symbol.toStringTag% ]
+27.2 Promise Objects
+27.2.1 Promise Abstract Operations
+27.2.2 Promise Jobs
+27.2.3.1 Promise ( `executor` )
+27.2.4.1 Promise.all ( `iterable` )
+27.2.4.2 Promise.allSettled ( `iterable` )
+27.2.4.3 Promise.any ( `iterable` )
+27.2.4.4 Promise.prototype
+27.2.4.5 Promise.race ( `iterable` )
+27.2.4.6 Promise.reject ( `r` )
+27.2.4.7 Promise.resolve ( `x` )
+27.2.4.8 Promise.try ( `callback`, ...`args` )
+27.2.4.9 Promise.withResolvers ( )
+27.2.4.10 get Promise [ %Symbol.species% ]
+27.2.5.1 Promise.prototype.catch ( `onRejected` )
+27.2.5.2 Promise.prototype.constructor
+27.2.5.3 Promise.prototype.finally ( `onFinally` )
+27.2.5.4 Promise.prototype.then ( `onFulfilled`, `onRejected` )
+27.2.5.5 Promise.prototype [ %Symbol.toStringTag% ]
+28.1.1 Reflect.apply ( `target`, `thisArgument`, `argumentsList` )
+28.1.2 Reflect.construct ( `target`, `argumentsList` [ , `newTarget` ] )
+28.1.3 Reflect.defineProperty ( `target`, `propertyKey`, `attributes` )
+28.1.4 Reflect.deleteProperty ( `target`, `propertyKey` )
+28.1.5 Reflect.get ( `target`, `propertyKey` [ , `receiver` ] )
+28.1.6 Reflect.getOwnPropertyDescriptor ( `target`, `propertyKey` )
+28.1.7 Reflect.getPrototypeOf ( `target` )
+28.1.8 Reflect.has ( `target`, `propertyKey` )
+28.1.9 Reflect.isExtensible ( `target` )
+28.1.10 Reflect.ownKeys ( `target` )
+28.1.11 Reflect.preventExtensions ( `target` )
+28.1.12 Reflect.set ( `target`, `propertyKey`, `V` [ , `receiver` ] )
+28.1.13 Reflect.setPrototypeOf ( `target`, `proto` )
+28.1.14 Reflect [ %Symbol.toStringTag% ]
+28.2 Proxy Objects
+28.2.1.1 Proxy ( `target`, `handler` )
+28.2.2.1 Proxy.revocable ( `target`, `handler` )

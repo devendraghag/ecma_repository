@@ -1,0 +1,7142 @@
+[
+  {
+    "file": "modules/01-named-import.js",
+    "expected": "5",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "modules/02-default-import.js",
+    "expected": "course",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "modules/03-namespace.js",
+    "expected": "function course",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "modules/04-alias.js",
+    "expected": "9",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "modules/05-live-binding.js",
+    "expected": "0\n1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "modules/06-reexport.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "modules/07-namespace-reexport.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "modules/08-dynamic-import.js",
+    "expected": "11",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "modules/09-module-context.js",
+    "expected": "true true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "modules/10-real-world-example.js",
+    "expected": "dependency:ready\nconsumer:prod",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "typed-arrays/01-creation.js",
+    "expected": "1,2,3",
+    "skip": null,
+    "edition": "ES2015–ES2025"
+  },
+  {
+    "file": "typed-arrays/02-width-coercion.js",
+    "expected": "1,255",
+    "skip": null,
+    "edition": "ES2015–ES2025"
+  },
+  {
+    "file": "typed-arrays/03-signed.js",
+    "expected": "-1",
+    "skip": null,
+    "edition": "ES2015–ES2025"
+  },
+  {
+    "file": "typed-arrays/04-clamped.js",
+    "expected": "0 255",
+    "skip": null,
+    "edition": "ES2015–ES2025"
+  },
+  {
+    "file": "typed-arrays/05-float.js",
+    "expected": "1.5",
+    "skip": null,
+    "edition": "ES2015–ES2025"
+  },
+  {
+    "file": "typed-arrays/06-bytes-per-element.js",
+    "expected": "2 6",
+    "skip": null,
+    "edition": "ES2015–ES2025"
+  },
+  {
+    "file": "typed-arrays/07-set.js",
+    "expected": "0,7,8",
+    "skip": null,
+    "edition": "ES2015–ES2025"
+  },
+  {
+    "file": "typed-arrays/08-subarray-shared.js",
+    "expected": "1,9,3",
+    "skip": null,
+    "edition": "ES2015–ES2025"
+  },
+  {
+    "file": "typed-arrays/09-slice-copied.js",
+    "expected": "1 9",
+    "skip": null,
+    "edition": "ES2015–ES2025"
+  },
+  {
+    "file": "typed-arrays/10-real-world-example.js",
+    "expected": "7 7 7 1.5",
+    "skip": null,
+    "edition": "ES2015–ES2025"
+  },
+  {
+    "file": "array-buffer/01-byte-length.js",
+    "expected": "8",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-buffer/02-zero-initialized.js",
+    "expected": "0,0,0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-buffer/03-shared-views.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-buffer/04-view-predicate.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-buffer/05-slice-copy.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-buffer/06-offset-view.js",
+    "expected": "1 2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-buffer/07-buffer-identity.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-buffer/08-alignment-failure.js",
+    "expected": "RangeError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-buffer/09-empty.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-buffer/10-real-world-example.js",
+    "expected": "1,2,255",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "data-view/01-uint8.js",
+    "expected": "255",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "data-view/02-int8.js",
+    "expected": "-1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "data-view/03-uint16-big-endian.js",
+    "expected": "18,52",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "data-view/04-little-endian.js",
+    "expected": "52,18",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "data-view/05-int16.js",
+    "expected": "-7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "data-view/06-int32-uint32.js",
+    "expected": "-1 4294967295",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "data-view/07-floats.js",
+    "expected": "1.5 2.5",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "data-view/08-unaligned-access.js",
+    "expected": "500",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "data-view/09-bounds.js",
+    "expected": "RangeError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "data-view/10-real-world-example.js",
+    "expected": "1 250",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "bigint-typed-arrays/01-signed.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "bigint-typed-arrays/02-unsigned.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "bigint-typed-arrays/03-negative.js",
+    "expected": "-7",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "bigint-typed-arrays/04-wrap-unsigned.js",
+    "expected": "18446744073709551615",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "bigint-typed-arrays/05-wrap-signed.js",
+    "expected": "-1",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "bigint-typed-arrays/06-number-rejected.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "bigint-typed-arrays/07-bytes.js",
+    "expected": "8",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "bigint-typed-arrays/08-dataview-signed.js",
+    "expected": "-9",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "bigint-typed-arrays/09-dataview-unsigned.js",
+    "expected": "9007199254740993",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "bigint-typed-arrays/10-real-world-example.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "classes/01-declaration.js",
+    "expected": "Asha",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "classes/02-method.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "classes/03-expression.js",
+    "expected": "USER",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "classes/04-named-expression.js",
+    "expected": "Product",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "classes/05-shared-method.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "classes/06-getter.js",
+    "expected": "6",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "classes/07-setter.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "classes/08-new-required.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "classes/09-strict-methods.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "classes/10-real-world-example.js",
+    "expected": "ORDER:250",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-inheritance/01-extends.js",
+    "expected": "sound",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-inheritance/02-super-constructor.js",
+    "expected": "Asha",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-inheritance/03-override.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-inheritance/04-super-method.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-inheritance/05-instanceof-chain.js",
+    "expected": "true true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-inheritance/06-inherited-static.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-inheritance/07-array-subclass.js",
+    "expected": "6",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-inheritance/08-error-subclass.js",
+    "expected": "ValidationError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-inheritance/09-super-before-this.js",
+    "expected": "ReferenceError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-inheritance/10-real-world-example.js",
+    "expected": "AUDIT:ORD-42",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-static-methods/01-static-call.js",
+    "expected": "5",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-static-methods/02-not-on-instance.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-static-methods/03-factory.js",
+    "expected": "Asha",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-static-methods/04-inheritance.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-static-methods/05-override.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-static-methods/06-static-getter.js",
+    "expected": "prod",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-static-methods/07-static-setter.js",
+    "expected": "test",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-static-methods/08-computed-static.js",
+    "expected": "done",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-static-methods/09-polymorphic-factory.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "class-static-methods/10-real-world-example.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "proxy/01-get.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "proxy/02-default-get.js",
+    "expected": "missing",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "proxy/03-set-validation.js",
+    "expected": "negative",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "proxy/04-has.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "proxy/05-delete.js",
+    "expected": "true 0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "proxy/06-ownkeys.js",
+    "expected": "b,a",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "proxy/07-apply-trap.js",
+    "expected": "10",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "proxy/08-construct-trap.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "proxy/09-revocable.js",
+    "expected": "1\nTypeError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "proxy/10-real-world-example.js",
+    "expected": "250 total",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "reflect/01-get.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "reflect/02-set.js",
+    "expected": "true 2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "reflect/03-has.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "reflect/04-delete.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "reflect/05-own-keys.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "reflect/06-descriptor.js",
+    "expected": "true 7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "reflect/07-prototype.js",
+    "expected": "true true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "reflect/08-extensibility.js",
+    "expected": "true false false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "reflect/09-apply.js",
+    "expected": "15",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "reflect/10-real-world-example.js",
+    "expected": "Asha",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "symbol-registry/01-unique.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "symbol-registry/02-registered.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "symbol-registry/03-key-lookup.js",
+    "expected": "id",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "symbol-registry/04-unregistered-key.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "symbol-registry/05-description-not-key.js",
+    "expected": "id undefined",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "symbol-registry/06-object-key.js",
+    "expected": "42",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "symbol-registry/07-different-keys.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "symbol-registry/08-conversion.js",
+    "expected": "Symbol(id)",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "symbol-registry/09-invalid-lookup.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "symbol-registry/10-real-world-example.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "symbol-hooks/01-toprimitive.js",
+    "expected": "7 item",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "symbol-hooks/02-hasinstance.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "symbol-hooks/03-tostringtag.js",
+    "expected": "[object Order]",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "symbol-hooks/04-concat-spreadable.js",
+    "expected": "A,B",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "symbol-hooks/05-species.js",
+    "expected": "false true",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "symbol-hooks/06-match.js",
+    "expected": "ABC",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "symbol-hooks/07-replace.js",
+    "expected": "X:abc",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "symbol-hooks/08-search-split.js",
+    "expected": "2 abc,tail",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "symbol-hooks/09-matchall.js",
+    "expected": "ABC",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "symbol-hooks/10-real-world-example.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "object-is/01-same-number.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-is/02-different-types.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-is/03-nan.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-is/04-negative-zero.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-is/05-null.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-is/06-undefined.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-is/07-same-object.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-is/08-different-objects.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-is/09-symbols.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-is/10-real-world-example.js",
+    "expected": "Changed: false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-get-own-property-symbols/01-one-symbol.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-get-own-property-symbols/02-no-symbols.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-get-own-property-symbols/03-key-identity.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-get-own-property-symbols/04-read-value.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-get-own-property-symbols/05-strings-excluded.js",
+    "expected": "1 1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-get-own-property-symbols/06-inherited-excluded.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-get-own-property-symbols/07-nonenumerable-included.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-get-own-property-symbols/08-description.js",
+    "expected": "id",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-get-own-property-symbols/09-reflect-comparison.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-get-own-property-symbols/10-real-world-example.js",
+    "expected": "private",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-set-prototype-of/01-set-prototype.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-set-prototype-of/02-return-target.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-set-prototype-of/03-null-prototype.js",
+    "expected": "null",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-set-prototype-of/04-own-shadow.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-set-prototype-of/05-inherited-update.js",
+    "expected": "9",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-set-prototype-of/06-cycle-rejected.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-set-prototype-of/07-nonextensible-rejected.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-set-prototype-of/08-same-allowed.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-set-prototype-of/09-reflect-return.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-set-prototype-of/10-real-world-example.js",
+    "expected": "ORDER:7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-literal-prototype/01-initializer.js",
+    "expected": "USER",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-literal-prototype/02-identity.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-literal-prototype/03-null.js",
+    "expected": "null",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-literal-prototype/04-not-own-property.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-literal-prototype/05-computed-data-key.js",
+    "expected": "true 7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-literal-prototype/06-primitive-ignored.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-literal-prototype/07-own-overrides.js",
+    "expected": "ADMIN",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-literal-prototype/08-json-distinction.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-literal-prototype/09-spread-distinction.js",
+    "expected": "true 7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "object-literal-prototype/10-real-world-example.js",
+    "expected": "1:250",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-fill/01-all.js",
+    "expected": "0,0,0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-fill/02-start.js",
+    "expected": "1,9,9",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-fill/03-exclusive-end.js",
+    "expected": "1,0,0,4",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-fill/04-negative-start.js",
+    "expected": "1,2,9",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-fill/05-empty-range.js",
+    "expected": "1,2,3",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-fill/06-same-array.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-fill/07-empty-array.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-fill/08-sparse.js",
+    "expected": "[1,1,1]",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-fill/09-shared-reference.js",
+    "expected": "9",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-fill/10-real-world-example.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-copy-within/01-copy-suffix.js",
+    "expected": "3,4,3,4",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-copy-within/02-end.js",
+    "expected": "2,3,3,4",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-copy-within/03-overlap.js",
+    "expected": "1,1,2,3",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-copy-within/04-negative-target.js",
+    "expected": "1,2,1,2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-copy-within/05-negative-source.js",
+    "expected": "3,4,3,4",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-copy-within/06-same-array.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-copy-within/07-length.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-copy-within/08-empty.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-copy-within/09-holes-copied.js",
+    "expected": "false 3",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-copy-within/10-real-world-example.js",
+    "expected": "30,40",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-iterators/01-keys.js",
+    "expected": "0,1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-iterators/02-values.js",
+    "expected": "A,B",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-iterators/03-entries.js",
+    "expected": "[[0,\"A\"],[1,\"B\"]]",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-iterators/04-next.js",
+    "expected": "7 true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-iterators/05-sparse-keys.js",
+    "expected": "0,1,2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-iterators/06-sparse-values.js",
+    "expected": "[null,null]",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-iterators/07-live-array.js",
+    "expected": "1,2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-iterators/08-iterator-itself.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-iterators/09-empty.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "array-iterators/10-real-world-example.js",
+    "expected": "0:Asha,1:Ravi",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "number-methods/01-isnan.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "number-methods/02-isfinite.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "number-methods/03-isinteger.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "number-methods/04-safe-integer.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "number-methods/05-parseint.js",
+    "expected": "255",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "number-methods/06-parsefloat.js",
+    "expected": "12.5",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "number-methods/07-epsilon.js",
+    "expected": "true true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "number-methods/08-limits.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "number-methods/09-nan-invalid-input.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "number-methods/10-real-world-example.js",
+    "expected": "true false false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "math-es2015/01-trunc-sign.js",
+    "expected": "-2 -1 0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "math-es2015/02-cbrt-hypot.js",
+    "expected": "3 5",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "math-es2015/03-imul.js",
+    "expected": "-5",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "math-es2015/04-clz32.js",
+    "expected": "31 32",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "math-es2015/05-fround.js",
+    "expected": "1.5 false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "math-es2015/06-logarithms.js",
+    "expected": "3 2 0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "math-es2015/07-expm1.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "math-es2015/08-hyperbolic.js",
+    "expected": "0 1 0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "math-es2015/09-inverse-hyperbolic.js",
+    "expected": "0 0 0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "math-es2015/10-real-world-example.js",
+    "expected": "10",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "unicode-strings/01-code-point.js",
+    "expected": "128512",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "unicode-strings/02-from-code-point.js",
+    "expected": "😀",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "unicode-strings/03-length-vs-iteration.js",
+    "expected": "2 1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "unicode-strings/04-escape.js",
+    "expected": "😀",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "unicode-strings/05-normalization.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "unicode-strings/06-decomposition.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "unicode-strings/07-compatibility.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "unicode-strings/08-invalid-form.js",
+    "expected": "RangeError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "unicode-strings/09-code-unit-contrast.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "unicode-strings/10-real-world-example.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "string-raw/01-raw-newline.js",
+    "expected": "line\\nnext",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "string-raw/02-cooked-newline.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "string-raw/03-path.js",
+    "expected": "C:\\temp\\file.txt",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "string-raw/04-substitution.js",
+    "expected": "Hi Asha",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "string-raw/05-unicode-escape.js",
+    "expected": "\\u0041",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "string-raw/06-raw-object.js",
+    "expected": "A7B",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "string-raw/07-multiple-substitutions.js",
+    "expected": "A1B2C",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "string-raw/08-missing-substitution.js",
+    "expected": "AB",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "string-raw/09-substitution-not-escaped.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "string-raw/10-real-world-example.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "regexp-unicode-sticky/01-unicode-code-point.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "regexp-unicode-sticky/02-code-unit-contrast.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "regexp-unicode-sticky/03-unicode-escape.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "regexp-unicode-sticky/04-sticky-start.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "regexp-unicode-sticky/05-sticky-position.js",
+    "expected": "true 2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "regexp-unicode-sticky/06-sticky-failure-reset.js",
+    "expected": "false 0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "regexp-unicode-sticky/07-flags.js",
+    "expected": "giy",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "regexp-unicode-sticky/08-boolean-properties.js",
+    "expected": "true true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "regexp-unicode-sticky/09-constructor-copy.js",
+    "expected": "i true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "regexp-unicode-sticky/10-real-world-example.js",
+    "expected": "42",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "new-target/01-ordinary-call.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "new-target/02-construction.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "new-target/03-require-new.js",
+    "expected": "Use new",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "new-target/04-derived-target.js",
+    "expected": "B",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "new-target/05-arrow-capture.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "new-target/06-reflect-target.js",
+    "expected": "B",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "new-target/07-abstract-base.js",
+    "expected": "abstract",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "new-target/08-factory-fallback.js",
+    "expected": "Asha",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "new-target/09-bound-constructor.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "new-target/10-real-world-example.js",
+    "expected": "Order",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "generator-interaction/01-send-value.js",
+    "expected": "ready 10",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "generator-interaction/02-first-argument-ignored.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "generator-interaction/03-return-closes.js",
+    "expected": "{\"value\":9,\"done\":true} true",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "generator-interaction/04-throw-caught.js",
+    "expected": "bad",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "generator-interaction/05-throw-uncaught.js",
+    "expected": "bad",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "generator-interaction/06-delegate-array.js",
+    "expected": "1,2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "generator-interaction/07-delegate-return.js",
+    "expected": "1,7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "generator-interaction/08-finally-cleanup.js",
+    "expected": "cleanup",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "generator-interaction/09-break-cleanup.js",
+    "expected": "1\nclosed",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "generator-interaction/10-real-world-example.js",
+    "expected": "A,B,C",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "temporal-dead-zone/01-let-before-init.js",
+    "expected": "ReferenceError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "temporal-dead-zone/02-const-before-init.js",
+    "expected": "ReferenceError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "temporal-dead-zone/03-typeof-tdz.js",
+    "expected": "ReferenceError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "temporal-dead-zone/04-typeof-absent.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "temporal-dead-zone/05-shadow-outer.js",
+    "expected": "ReferenceError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "temporal-dead-zone/06-after-initialization.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "temporal-dead-zone/07-closure-called-later.js",
+    "expected": "9",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "temporal-dead-zone/08-closure-too-early.js",
+    "expected": "ReferenceError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "temporal-dead-zone/09-parameter-tdz.js",
+    "expected": "ReferenceError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "temporal-dead-zone/10-real-world-example.js",
+    "expected": "ReferenceError",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "collection-iteration/01-map-keys.js",
+    "expected": "a,b",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "collection-iteration/02-map-values.js",
+    "expected": "1,2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "collection-iteration/03-map-entries.js",
+    "expected": "[[\"a\",1]]",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "collection-iteration/04-map-foreach.js",
+    "expected": "a 1",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "collection-iteration/05-map-clear.js",
+    "expected": "undefined 0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "collection-iteration/06-set-keys-values.js",
+    "expected": "1,2 1,2",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "collection-iteration/07-set-entries.js",
+    "expected": "[[1,1],[2,2]]",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "collection-iteration/08-set-foreach.js",
+    "expected": "7 7",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "collection-iteration/09-set-clear.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "collection-iteration/10-real-world-example.js",
+    "expected": "B,A",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "tail-calls/01-tail-return.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "tail-calls/02-non-tail-addition.js",
+    "expected": "4",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "tail-calls/03-tail-accumulator.js",
+    "expected": "15",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "tail-calls/04-non-tail-recursion.js",
+    "expected": "15",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "tail-calls/05-iterative-equivalent.js",
+    "expected": "15",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "tail-calls/06-base-case.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "tail-calls/07-tail-conditional.js",
+    "expected": "yes",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "tail-calls/08-small-factorial-accumulator.js",
+    "expected": "120",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "tail-calls/09-trampoline.js",
+    "expected": "50005000",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "tail-calls/10-real-world-example.js",
+    "expected": "10000",
+    "skip": null,
+    "edition": "ES2015"
+  },
+  {
+    "file": "shared-array-buffer/01-allocation.js",
+    "expected": "8",
+    "skip": "SKIP: SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "shared-array-buffer/02-zeroes.js",
+    "expected": "0,0",
+    "skip": "SKIP: SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "shared-array-buffer/03-shared-views.js",
+    "expected": "7",
+    "skip": "SKIP: SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "shared-array-buffer/04-identity.js",
+    "expected": "true",
+    "skip": "SKIP: SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "shared-array-buffer/05-copy-slice.js",
+    "expected": "7",
+    "skip": "SKIP: SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "shared-array-buffer/06-typed-view.js",
+    "expected": "true",
+    "skip": "SKIP: SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "shared-array-buffer/07-distinct-from-arraybuffer.js",
+    "expected": "false",
+    "skip": "SKIP: SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "shared-array-buffer/08-dataview.js",
+    "expected": "500",
+    "skip": "SKIP: SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "shared-array-buffer/09-atomic-store-load.js",
+    "expected": "42",
+    "skip": "SKIP: SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "shared-array-buffer/10-real-world-example.js",
+    "expected": "2",
+    "skip": "SKIP: SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "atomics/01-store-load.js",
+    "expected": "7 7",
+    "skip": "SKIP: Atomics is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "atomics/02-add-old-value.js",
+    "expected": "5 7",
+    "skip": "SKIP: Atomics is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "atomics/03-subtract.js",
+    "expected": "5 3",
+    "skip": "SKIP: Atomics is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "atomics/04-exchange.js",
+    "expected": "0 9",
+    "skip": "SKIP: Atomics is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "atomics/05-compare-exchange.js",
+    "expected": "0 7",
+    "skip": "SKIP: Atomics is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "atomics/06-failed-compare.js",
+    "expected": "1 1",
+    "skip": "SKIP: Atomics is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "atomics/07-bitwise.js",
+    "expected": "4",
+    "skip": "SKIP: Atomics is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "atomics/08-wait-not-equal.js",
+    "expected": "not-equal",
+    "skip": "SKIP: Atomics is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "atomics/09-wait-timeout.js",
+    "expected": "timed-out",
+    "skip": "SKIP: Atomics is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "atomics/10-real-world-example.js",
+    "expected": "0 boolean",
+    "skip": "SKIP: Atomics is not supported by this runtime",
+    "edition": "ES2017"
+  },
+  {
+    "file": "trailing-commas/01-one-parameter.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2017"
+  },
+  {
+    "file": "trailing-commas/02-two-parameters.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES2017"
+  },
+  {
+    "file": "trailing-commas/03-arrow.js",
+    "expected": "6",
+    "skip": null,
+    "edition": "ES2017"
+  },
+  {
+    "file": "trailing-commas/04-argument-count.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2017"
+  },
+  {
+    "file": "trailing-commas/05-default.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2017"
+  },
+  {
+    "file": "trailing-commas/06-method.js",
+    "expected": "5",
+    "skip": null,
+    "edition": "ES2017"
+  },
+  {
+    "file": "trailing-commas/07-destructured.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2017"
+  },
+  {
+    "file": "trailing-commas/08-length.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2017"
+  },
+  {
+    "file": "trailing-commas/09-rest-comma-invalid.js",
+    "expected": "SyntaxError",
+    "skip": null,
+    "edition": "ES2017"
+  },
+  {
+    "file": "trailing-commas/10-real-world-example.js",
+    "expected": "localhost:8080",
+    "skip": null,
+    "edition": "ES2017"
+  },
+  {
+    "file": "regexp-dot-all/01-newline.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-dot-all/02-without-flag.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-dot-all/03-carriage-return.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-dot-all/04-line-separator.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-dot-all/05-paragraph-separator.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-dot-all/06-ordinary-character.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-dot-all/07-missing-character.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-dot-all/08-multiple-lines.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-dot-all/09-unicode-combined.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-dot-all/10-real-world-example.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-named-groups/01-named-value.js",
+    "expected": "42",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-named-groups/02-multiple-groups.js",
+    "expected": "ORD 42",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-named-groups/03-backreference.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-named-groups/04-different-repeated-word.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-named-groups/05-replace-token.js",
+    "expected": "Ghag, Asha",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-named-groups/06-optional-capture.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-named-groups/07-null-prototype-groups.js",
+    "expected": "null",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-named-groups/08-numeric-access-still-works.js",
+    "expected": "a a",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-named-groups/09-no-match.js",
+    "expected": "null",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-named-groups/10-real-world-example.js",
+    "expected": "2026:42",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-lookbehind/01-positive.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-lookbehind/02-missing-prefix.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-lookbehind/03-negative.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-lookbehind/04-negative-excluded.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-lookbehind/05-word-prefix.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-lookbehind/06-anchor-context.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-lookbehind/07-case-insensitive.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-lookbehind/08-alternate-prefix.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-lookbehind/09-capture-preceding-digit.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-lookbehind/10-real-world-example.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-unicode-properties/01-letter.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-unicode-properties/02-number.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-unicode-properties/03-nonletter.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-unicode-properties/04-script.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-unicode-properties/05-emoji.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-unicode-properties/06-ascii.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-unicode-properties/07-nonascii.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-unicode-properties/08-mark.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-unicode-properties/09-separator.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "regexp-unicode-properties/10-real-world-example.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "tagged-template-escapes/01-invalid-unicode.js",
+    "expected": "true \\unicode",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "tagged-template-escapes/02-invalid-hex.js",
+    "expected": "true \\xZ",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "tagged-template-escapes/03-valid-escape.js",
+    "expected": "true \\u0041",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "tagged-template-escapes/04-raw-newline.js",
+    "expected": "1 2",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "tagged-template-escapes/05-substitutions-retained.js",
+    "expected": "true 7",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "tagged-template-escapes/06-frozen-template.js",
+    "expected": "true true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "tagged-template-escapes/07-template-caching.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "tagged-template-escapes/08-tag-result-arbitrary.js",
+    "expected": "\\unicode",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "tagged-template-escapes/09-ordinary-literal-rejected.js",
+    "expected": "SyntaxError",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "tagged-template-escapes/10-real-world-example.js",
+    "expected": "\\xZ",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "optional-catch-binding/01-basic-catch.js",
+    "expected": "handled",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "optional-catch-binding/02-parse-fallback.js",
+    "expected": "{}",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "optional-catch-binding/03-success.js",
+    "expected": "ok",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "optional-catch-binding/04-finally.js",
+    "expected": "caught\ncleanup",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "optional-catch-binding/05-outer-binding.js",
+    "expected": "outer",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "optional-catch-binding/06-return-fallback.js",
+    "expected": "null",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "optional-catch-binding/07-nested.js",
+    "expected": "outer",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "optional-catch-binding/08-no-local-parameter.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "optional-catch-binding/09-valid-json.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "optional-catch-binding/10-real-world-example.js",
+    "expected": "dev",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "symbol-description/01-label.js",
+    "expected": "id",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "symbol-description/02-no-label.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "symbol-description/03-empty-label.js",
+    "expected": "\"\"",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "symbol-description/04-registered-label.js",
+    "expected": "id",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "symbol-description/05-same-label-distinct.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "symbol-description/06-numeric-label.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "symbol-description/07-null-label.js",
+    "expected": "null",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "symbol-description/08-undefined-label.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "symbol-description/09-tostring-comparison.js",
+    "expected": "id Symbol(id)",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "symbol-description/10-real-world-example.js",
+    "expected": "trace,audit",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "function-to-string/01-declaration-source.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "function-to-string/02-arrow-source.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "function-to-string/03-comments-preserved.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "function-to-string/04-native-placeholder.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "function-to-string/05-bound-placeholder.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "function-to-string/06-method-source.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "function-to-string/07-class-source.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "function-to-string/08-async-source.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "function-to-string/09-generator-source.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "function-to-string/10-real-world-example.js",
+    "expected": "string 5",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "stable-sort/01-equal-keys.js",
+    "expected": "A,B",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "stable-sort/02-mixed-keys.js",
+    "expected": "B,A,C",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "stable-sort/03-zero-comparator.js",
+    "expected": "3,1,2",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "stable-sort/04-descending-ties.js",
+    "expected": "B,A,C",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "stable-sort/05-mutation.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "stable-sort/06-copy-sorting.js",
+    "expected": "2,1 1,2",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "stable-sort/07-tosorted-stable.js",
+    "expected": "A,B",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "stable-sort/08-secondary-key.js",
+    "expected": "1,2",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "stable-sort/09-empty.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "stable-sort/10-real-world-example.js",
+    "expected": "A,C,B",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "json-unicode-semantics/01-lone-high-surrogate.js",
+    "expected": "\"\\ud800\"",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "json-unicode-semantics/02-lone-low-surrogate.js",
+    "expected": "\"\\udfff\"",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "json-unicode-semantics/03-valid-pair.js",
+    "expected": "\"😀\"",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "json-unicode-semantics/04-roundtrip.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "json-unicode-semantics/05-ordinary-string.js",
+    "expected": "\"A\"",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "json-unicode-semantics/06-line-separator-source.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "json-unicode-semantics/07-paragraph-separator-source.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "json-unicode-semantics/08-line-separator-json.js",
+    "expected": "8232",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "json-unicode-semantics/09-surrogate-record.js",
+    "expected": "{\"value\":\"\\ud800\"}",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "json-unicode-semantics/10-real-world-example.js",
+    "expected": "3 true",
+    "skip": null,
+    "edition": "ES2019"
+  },
+  {
+    "file": "dynamic-import/01-load.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "dynamic-import/02-default.js",
+    "expected": "module",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "dynamic-import/03-computed-path.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "dynamic-import/04-promise.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "dynamic-import/05-namespace.js",
+    "expected": "function",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "dynamic-import/06-cache-identity.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "dynamic-import/07-live-state.js",
+    "expected": "0\n1",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "dynamic-import/08-missing-module.js",
+    "expected": "ERR_MODULE_NOT_FOUND",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "dynamic-import/09-parallel-loading.js",
+    "expected": "14",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "dynamic-import/10-real-world-example.js",
+    "expected": "READY:7",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "import-meta/01-url-string.js",
+    "expected": "string",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "import-meta/02-file-scheme.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "import-meta/03-own-url.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "import-meta/04-null-prototype.js",
+    "expected": "null",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "import-meta/05-same-object.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "import-meta/06-module-this.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "import-meta/07-relative-url.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "import-meta/08-custom-field.js",
+    "expected": "learning",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "import-meta/09-per-module-identity.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "import-meta/10-real-world-example.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "global-this/01-exists.js",
+    "expected": "object",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "global-this/02-self.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "global-this/03-standard-global.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "global-this/04-property.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "global-this/05-local-distinct.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "global-this/06-function-access.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "global-this/07-computed-property.js",
+    "expected": "42",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "global-this/08-cleanup.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "global-this/09-strict-compatible.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "global-this/10-real-world-example.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "string-match-all/01-all-matches.js",
+    "expected": "1,2",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "string-match-all/02-captures.js",
+    "expected": "A:1,B:2",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "string-match-all/03-indexes.js",
+    "expected": "0,2",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "string-match-all/04-no-match.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "string-match-all/05-global-required.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "string-match-all/06-string-pattern.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "string-match-all/07-named-capture.js",
+    "expected": "42",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "string-match-all/08-original-state.js",
+    "expected": "2 1",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "string-match-all/09-single-use-iterator.js",
+    "expected": "2 0",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "string-match-all/10-real-world-example.js",
+    "expected": "46",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "for-in-order/01-integer-keys.js",
+    "expected": "1,2,10",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "for-in-order/02-string-insertion.js",
+    "expected": "b,a",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "for-in-order/03-mixed.js",
+    "expected": "1,2,b,a",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "for-in-order/04-prototype-after-own.js",
+    "expected": "own,parent",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "for-in-order/05-shadow-duplicate.js",
+    "expected": "a",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "for-in-order/06-symbols-excluded.js",
+    "expected": "a",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "for-in-order/07-nonenumerable-shadows.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "for-in-order/08-delete-reinsert.js",
+    "expected": "b,a",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "for-in-order/09-numeric-looking-strings.js",
+    "expected": "1,01",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "for-in-order/10-real-world-example.js",
+    "expected": "host=localhost;port=8080",
+    "skip": null,
+    "edition": "ES2020"
+  },
+  {
+    "file": "string-replace-all/01-string-pattern.js",
+    "expected": "X-X-X",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "string-replace-all/02-no-match.js",
+    "expected": "abc",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "string-replace-all/03-case-sensitive.js",
+    "expected": "AxA",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "string-replace-all/04-global-regex.js",
+    "expected": "a# b#",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "string-replace-all/05-nonglobal-error.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "string-replace-all/06-callback.js",
+    "expected": "a2 b4",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "string-replace-all/07-empty-pattern.js",
+    "expected": "-a-b-",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "string-replace-all/08-literal-dollar.js",
+    "expected": "$&",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "string-replace-all/09-immutability.js",
+    "expected": "bb aa",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "string-replace-all/10-real-world-example.js",
+    "expected": "token=***; token=***",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "finalization-registry/01-construct.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "finalization-registry/02-register-return.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "finalization-registry/03-unregister-token.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "finalization-registry/04-unknown-token.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "finalization-registry/05-one-shot-unregister.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "finalization-registry/06-multiple-registrations-token.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "finalization-registry/07-primitive-invalid.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "finalization-registry/08-same-target-holdings-invalid.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "finalization-registry/09-callback-not-synchronously-forced.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "finalization-registry/10-real-world-example.js",
+    "expected": "Released:true",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "aggregate-error/01-construct.js",
+    "expected": "batch failed 2",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "aggregate-error/02-name.js",
+    "expected": "AggregateError",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "aggregate-error/03-error-subclass.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "aggregate-error/04-messages.js",
+    "expected": "A,B",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "aggregate-error/05-arbitrary-errors.js",
+    "expected": "A,42",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "aggregate-error/06-empty.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "aggregate-error/07-iterable-input.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "aggregate-error/08-cause.js",
+    "expected": "root",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "aggregate-error/09-catch.js",
+    "expected": "true bad",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "aggregate-error/10-real-world-example.js",
+    "expected": "name,age",
+    "skip": null,
+    "edition": "ES2021"
+  },
+  {
+    "file": "class-fields/01-public-field.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "class-fields/02-static-field.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "class-fields/03-private-field.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "class-fields/04-private-static.js",
+    "expected": "9",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "class-fields/05-private-method.js",
+    "expected": "8",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "class-fields/06-private-accessors.js",
+    "expected": "5",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "class-fields/07-static-block.js",
+    "expected": "prod",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "class-fields/08-brand-check.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "class-fields/09-private-static-method-accessor.js",
+    "expected": "6",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "class-fields/10-real-world-example.js",
+    "expected": "ORD-42",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "regexp-match-indices/01-whole-match.js",
+    "expected": "[1,2]",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "regexp-match-indices/02-capture.js",
+    "expected": "[1,3]",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "regexp-match-indices/03-named-group.js",
+    "expected": "[2,4]",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "regexp-match-indices/04-flag-property.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "regexp-match-indices/05-without-flag.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "regexp-match-indices/06-missing-capture.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "regexp-match-indices/07-zero-length.js",
+    "expected": "[0,0]",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "regexp-match-indices/08-utf16-offsets.js",
+    "expected": "[1,3]",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "regexp-match-indices/09-all-offsets.js",
+    "expected": "[[0,1],[2,3]]",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "regexp-match-indices/10-real-world-example.js",
+    "expected": "42",
+    "skip": null,
+    "edition": "ES2022"
+  },
+  {
+    "file": "typed-array-modern-methods/01-at.js",
+    "expected": "30",
+    "skip": null,
+    "edition": "ES2022–ES2023"
+  },
+  {
+    "file": "typed-array-modern-methods/02-out-of-range.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES2022–ES2023"
+  },
+  {
+    "file": "typed-array-modern-methods/03-findlast.js",
+    "expected": "6",
+    "skip": null,
+    "edition": "ES2022–ES2023"
+  },
+  {
+    "file": "typed-array-modern-methods/04-findlastindex.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES2022–ES2023"
+  },
+  {
+    "file": "typed-array-modern-methods/05-tosorted.js",
+    "expected": "1,2,10",
+    "skip": null,
+    "edition": "ES2022–ES2023"
+  },
+  {
+    "file": "typed-array-modern-methods/06-toreversed.js",
+    "expected": "3,2,1",
+    "skip": null,
+    "edition": "ES2022–ES2023"
+  },
+  {
+    "file": "typed-array-modern-methods/07-with.js",
+    "expected": "1,2,9",
+    "skip": null,
+    "edition": "ES2022–ES2023"
+  },
+  {
+    "file": "typed-array-modern-methods/08-unchanged.js",
+    "expected": "3,1,2",
+    "skip": null,
+    "edition": "ES2022–ES2023"
+  },
+  {
+    "file": "typed-array-modern-methods/09-range-error.js",
+    "expected": "RangeError",
+    "skip": null,
+    "edition": "ES2022–ES2023"
+  },
+  {
+    "file": "typed-array-modern-methods/10-real-world-example.js",
+    "expected": "1,2",
+    "skip": null,
+    "edition": "ES2022–ES2023"
+  },
+  {
+    "file": "symbols-in-weak-collections/01-weakmap-key.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "symbols-in-weak-collections/02-weakset-member.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "symbols-in-weak-collections/03-weakref-symbol.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "symbols-in-weak-collections/04-registered-key-rejected.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "symbols-in-weak-collections/05-registered-set-rejected.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "symbols-in-weak-collections/06-registered-ref-rejected.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "symbols-in-weak-collections/07-symbol-identity.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "symbols-in-weak-collections/08-delete.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "symbols-in-weak-collections/09-registry-target.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "symbols-in-weak-collections/10-real-world-example.js",
+    "expected": "ADMIN",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "object-group-by/01-parity.js",
+    "expected": "{\"odd\":[1,3],\"even\":[2]}",
+    "skip": "SKIP: Object groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "object-group-by/02-strings.js",
+    "expected": "{\"1\":[\"a\",\"c\"],\"2\":[\"bb\"]}",
+    "skip": "SKIP: Object groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "object-group-by/03-empty.js",
+    "expected": "0",
+    "skip": "SKIP: Object groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "object-group-by/04-null-prototype.js",
+    "expected": "null",
+    "skip": "SKIP: Object groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "object-group-by/05-identity-retained.js",
+    "expected": "true",
+    "skip": "SKIP: Object groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "object-group-by/06-iterable.js",
+    "expected": "{\"all\":[1,2]}",
+    "skip": "SKIP: Object groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "object-group-by/07-index-callback.js",
+    "expected": "{\"0\":[\"a\",\"c\"],\"1\":[\"b\"]}",
+    "skip": "SKIP: Object groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "object-group-by/08-symbol-key.js",
+    "expected": "2",
+    "skip": "SKIP: Object groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "object-group-by/09-prototype-like-key.js",
+    "expected": "1",
+    "skip": "SKIP: Object groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "object-group-by/10-real-world-example.js",
+    "expected": "1,3",
+    "skip": "SKIP: Object groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "map-group-by/01-parity.js",
+    "expected": "1,3",
+    "skip": "SKIP: Map groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "map-group-by/02-object-key.js",
+    "expected": "2",
+    "skip": "SKIP: Map groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "map-group-by/03-identity.js",
+    "expected": "2",
+    "skip": "SKIP: Map groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "map-group-by/04-empty.js",
+    "expected": "0",
+    "skip": "SKIP: Map groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "map-group-by/05-number-key.js",
+    "expected": "true false",
+    "skip": "SKIP: Map groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "map-group-by/06-nan.js",
+    "expected": "2",
+    "skip": "SKIP: Map groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "map-group-by/07-iterable.js",
+    "expected": "2",
+    "skip": "SKIP: Map groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "map-group-by/08-callback-index.js",
+    "expected": "a,c",
+    "skip": "SKIP: Map groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "map-group-by/09-insertion-order.js",
+    "expected": "1,0",
+    "skip": "SKIP: Map groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "map-group-by/10-real-world-example.js",
+    "expected": "1,2",
+    "skip": "SKIP: Map groupBy is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "promise-with-resolvers/01-resolve.js",
+    "expected": "7",
+    "skip": "SKIP: Promise withResolvers is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "promise-with-resolvers/02-reject.js",
+    "expected": "bad",
+    "skip": "SKIP: Promise withResolvers is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "promise-with-resolvers/03-shape.js",
+    "expected": "true function function",
+    "skip": "SKIP: Promise withResolvers is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "promise-with-resolvers/04-first-settlement.js",
+    "expected": "1",
+    "skip": "SKIP: Promise withResolvers is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "promise-with-resolvers/05-adopt-promise.js",
+    "expected": "9",
+    "skip": "SKIP: Promise withResolvers is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "promise-with-resolvers/06-thenable.js",
+    "expected": "5",
+    "skip": "SKIP: Promise withResolvers is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "promise-with-resolvers/07-async-callback.js",
+    "expected": "ready",
+    "skip": "SKIP: Promise withResolvers is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "promise-with-resolvers/08-multiple-consumers.js",
+    "expected": "6,4",
+    "skip": "SKIP: Promise withResolvers is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "promise-with-resolvers/09-subclass.js",
+    "expected": "true",
+    "skip": "SKIP: Promise withResolvers is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "promise-with-resolvers/10-real-world-example.js",
+    "expected": "DONE",
+    "skip": "SKIP: Promise withResolvers is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "resizable-array-buffer/01-create.js",
+    "expected": "true 4 8",
+    "skip": "SKIP: Resizable ArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "resizable-array-buffer/02-grow.js",
+    "expected": "8",
+    "skip": "SKIP: Resizable ArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "resizable-array-buffer/03-zero-new-bytes.js",
+    "expected": "7,8,0,0",
+    "skip": "SKIP: Resizable ArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "resizable-array-buffer/04-shrink.js",
+    "expected": "2",
+    "skip": "SKIP: Resizable ArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "resizable-array-buffer/05-tracking.js",
+    "expected": "8",
+    "skip": "SKIP: Resizable ArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "resizable-array-buffer/06-fixed-view.js",
+    "expected": "2",
+    "skip": "SKIP: Resizable ArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "resizable-array-buffer/07-out-of-bounds-view.js",
+    "expected": "0",
+    "skip": "SKIP: Resizable ArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "resizable-array-buffer/08-maximum-exceeded.js",
+    "expected": "RangeError",
+    "skip": "SKIP: Resizable ArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "resizable-array-buffer/09-fixed-buffer.js",
+    "expected": "false\nTypeError",
+    "skip": "SKIP: Resizable ArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "resizable-array-buffer/10-real-world-example.js",
+    "expected": "1,2,3,4",
+    "skip": "SKIP: Resizable ArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "growable-shared-array-buffer/01-create.js",
+    "expected": "true 8",
+    "skip": "SKIP: Growable SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "growable-shared-array-buffer/02-grow.js",
+    "expected": "8",
+    "skip": "SKIP: Growable SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "growable-shared-array-buffer/03-tracking.js",
+    "expected": "8",
+    "skip": "SKIP: Growable SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "growable-shared-array-buffer/04-fixed-view.js",
+    "expected": "2",
+    "skip": "SKIP: Growable SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "growable-shared-array-buffer/05-new-bytes-zero.js",
+    "expected": "1,2,0,0",
+    "skip": "SKIP: Growable SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "growable-shared-array-buffer/06-no-shrink.js",
+    "expected": "RangeError",
+    "skip": "SKIP: Growable SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "growable-shared-array-buffer/07-maximum.js",
+    "expected": "RangeError",
+    "skip": "SKIP: Growable SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "growable-shared-array-buffer/08-same-size.js",
+    "expected": "4",
+    "skip": "SKIP: Growable SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "growable-shared-array-buffer/09-fixed-buffer.js",
+    "expected": "false",
+    "skip": "SKIP: Growable SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "growable-shared-array-buffer/10-real-world-example.js",
+    "expected": "7",
+    "skip": "SKIP: Growable SharedArrayBuffer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "array-buffer-transfer/01-transfer-bytes.js",
+    "expected": "1,2",
+    "skip": "SKIP: ArrayBuffer Transfer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "array-buffer-transfer/02-source-detached.js",
+    "expected": "true 0",
+    "skip": "SKIP: ArrayBuffer Transfer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "array-buffer-transfer/03-new-length.js",
+    "expected": "4",
+    "skip": "SKIP: ArrayBuffer Transfer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "array-buffer-transfer/04-zero-extension.js",
+    "expected": "7,0,0",
+    "skip": "SKIP: ArrayBuffer Transfer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "array-buffer-transfer/05-truncate.js",
+    "expected": "1",
+    "skip": "SKIP: ArrayBuffer Transfer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "array-buffer-transfer/06-old-view.js",
+    "expected": "0",
+    "skip": "SKIP: ArrayBuffer Transfer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "array-buffer-transfer/07-fixed-destination.js",
+    "expected": "false true",
+    "skip": "SKIP: ArrayBuffer Transfer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "array-buffer-transfer/08-retain-resizing.js",
+    "expected": "true 8",
+    "skip": "SKIP: ArrayBuffer Transfer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "array-buffer-transfer/09-second-transfer.js",
+    "expected": "TypeError",
+    "skip": "SKIP: ArrayBuffer Transfer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "array-buffer-transfer/10-real-world-example.js",
+    "expected": "true 2 8",
+    "skip": "SKIP: ArrayBuffer Transfer is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "atomics-wait-async/01-not-equal.js",
+    "expected": "false not-equal",
+    "skip": "SKIP: Atomics waitAsync is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "atomics-wait-async/02-zero-timeout.js",
+    "expected": "false timed-out",
+    "skip": "SKIP: Atomics waitAsync is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "atomics-wait-async/03-not-equal-priority.js",
+    "expected": "not-equal",
+    "skip": "SKIP: Atomics waitAsync is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "atomics-wait-async/04-promise-wait.js",
+    "expected": "true true\nok",
+    "skip": "SKIP: Atomics waitAsync is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "atomics-wait-async/05-notify-count.js",
+    "expected": "1\nok",
+    "skip": "SKIP: Atomics waitAsync is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "atomics-wait-async/06-store-notify.js",
+    "expected": "ok 7",
+    "skip": "SKIP: Atomics waitAsync is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "atomics-wait-async/07-index-bounds.js",
+    "expected": "RangeError",
+    "skip": "SKIP: Atomics waitAsync is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "atomics-wait-async/08-wrong-view.js",
+    "expected": "TypeError",
+    "skip": "SKIP: Atomics waitAsync is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "atomics-wait-async/09-bigint-view.js",
+    "expected": "not-equal",
+    "skip": "SKIP: Atomics waitAsync is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "atomics-wait-async/10-real-world-example.js",
+    "expected": "READY:1",
+    "skip": "SKIP: Atomics waitAsync is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "well-formed-strings/01-ascii.js",
+    "expected": "true",
+    "skip": "SKIP: Well Formed Unicode Strings is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "well-formed-strings/02-valid-emoji.js",
+    "expected": "true",
+    "skip": "SKIP: Well Formed Unicode Strings is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "well-formed-strings/03-lone-high.js",
+    "expected": "false",
+    "skip": "SKIP: Well Formed Unicode Strings is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "well-formed-strings/04-lone-low.js",
+    "expected": "false",
+    "skip": "SKIP: Well Formed Unicode Strings is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "well-formed-strings/05-repair-high.js",
+    "expected": "�",
+    "skip": "SKIP: Well Formed Unicode Strings is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "well-formed-strings/06-repair-middle.js",
+    "expected": "A�B",
+    "skip": "SKIP: Well Formed Unicode Strings is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "well-formed-strings/07-unchanged-valid.js",
+    "expected": "true",
+    "skip": "SKIP: Well Formed Unicode Strings is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "well-formed-strings/08-empty.js",
+    "expected": "true 0",
+    "skip": "SKIP: Well Formed Unicode Strings is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "well-formed-strings/09-original-unchanged.js",
+    "expected": "false",
+    "skip": "SKIP: Well Formed Unicode Strings is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "well-formed-strings/10-real-world-example.js",
+    "expected": "%EF%BF%BD",
+    "skip": "SKIP: Well Formed Unicode Strings is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "regexp-unicode-sets/01-intersection.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp Unicode Sets is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "regexp-unicode-sets/02-intersection-excludes.js",
+    "expected": "false",
+    "skip": "SKIP: RegExp Unicode Sets is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "regexp-unicode-sets/03-subtraction.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp Unicode Sets is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "regexp-unicode-sets/04-vowel-excluded.js",
+    "expected": "false",
+    "skip": "SKIP: RegExp Unicode Sets is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "regexp-unicode-sets/05-string-disjunction.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp Unicode Sets is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "regexp-unicode-sets/06-string-miss.js",
+    "expected": "false",
+    "skip": "SKIP: RegExp Unicode Sets is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "regexp-unicode-sets/07-emoji-sequence.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp Unicode Sets is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "regexp-unicode-sets/08-flag-property.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp Unicode Sets is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "regexp-unicode-sets/09-u-v-exclusive.js",
+    "expected": "SyntaxError",
+    "skip": "SKIP: RegExp Unicode Sets is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "regexp-unicode-sets/10-real-world-example.js",
+    "expected": "true false",
+    "skip": "SKIP: RegExp Unicode Sets is not supported by this runtime",
+    "edition": "ES2024"
+  },
+  {
+    "file": "iterator-helpers/01-from-map.js",
+    "expected": "2,4,6",
+    "skip": "SKIP: Iterator Helpers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "iterator-helpers/02-filter.js",
+    "expected": "2,4",
+    "skip": "SKIP: Iterator Helpers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "iterator-helpers/03-take.js",
+    "expected": "1,2",
+    "skip": "SKIP: Iterator Helpers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "iterator-helpers/04-drop.js",
+    "expected": "2,3",
+    "skip": "SKIP: Iterator Helpers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "iterator-helpers/05-flatmap.js",
+    "expected": "1,10,2,20",
+    "skip": "SKIP: Iterator Helpers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "iterator-helpers/06-reduce.js",
+    "expected": "6",
+    "skip": "SKIP: Iterator Helpers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "iterator-helpers/07-foreach.js",
+    "expected": "0:1,1:2",
+    "skip": "SKIP: Iterator Helpers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "iterator-helpers/08-some-every-find.js",
+    "expected": "true true 2",
+    "skip": "SKIP: Iterator Helpers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "iterator-helpers/09-lazy-consumption.js",
+    "expected": "0\n2 1",
+    "skip": "SKIP: Iterator Helpers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "iterator-helpers/10-real-world-example.js",
+    "expected": "50",
+    "skip": "SKIP: Iterator Helpers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "set-methods/01-union.js",
+    "expected": "1,2,3",
+    "skip": "SKIP: Native Set Operations is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "set-methods/02-intersection.js",
+    "expected": "2,3",
+    "skip": "SKIP: Native Set Operations is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "set-methods/03-difference.js",
+    "expected": "1,3",
+    "skip": "SKIP: Native Set Operations is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "set-methods/04-symmetric-difference.js",
+    "expected": "1,3",
+    "skip": "SKIP: Native Set Operations is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "set-methods/05-subset.js",
+    "expected": "true",
+    "skip": "SKIP: Native Set Operations is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "set-methods/06-superset.js",
+    "expected": "true",
+    "skip": "SKIP: Native Set Operations is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "set-methods/07-disjoint.js",
+    "expected": "true",
+    "skip": "SKIP: Native Set Operations is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "set-methods/08-original-unchanged.js",
+    "expected": "1 2 false",
+    "skip": "SKIP: Native Set Operations is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "set-methods/09-map-set-like.js",
+    "expected": "2",
+    "skip": "SKIP: Native Set Operations is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "set-methods/10-real-world-example.js",
+    "expected": "WRITE",
+    "skip": "SKIP: Native Set Operations is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "json-modules/01-static-import.js",
+    "expected": "prod",
+    "skip": null,
+    "edition": "ES2025"
+  },
+  {
+    "file": "json-modules/02-dynamic-import.js",
+    "expected": "prod",
+    "skip": null,
+    "edition": "ES2025"
+  },
+  {
+    "file": "json-modules/03-array-data.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES2025"
+  },
+  {
+    "file": "json-modules/04-nested-data.js",
+    "expected": "8080",
+    "skip": null,
+    "edition": "ES2025"
+  },
+  {
+    "file": "json-modules/05-default-binding.js",
+    "expected": "object",
+    "skip": null,
+    "edition": "ES2025"
+  },
+  {
+    "file": "json-modules/06-namespace-shape.js",
+    "expected": "default",
+    "skip": null,
+    "edition": "ES2025"
+  },
+  {
+    "file": "json-modules/07-cache-identity.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2025"
+  },
+  {
+    "file": "json-modules/08-data-mutable.js",
+    "expected": "test",
+    "skip": null,
+    "edition": "ES2025"
+  },
+  {
+    "file": "json-modules/09-record-extraction.js",
+    "expected": "1,2",
+    "skip": null,
+    "edition": "ES2025"
+  },
+  {
+    "file": "json-modules/10-real-world-example.js",
+    "expected": "localhost:8080",
+    "skip": null,
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-escape/01-dot-literal.js",
+    "expected": "true false",
+    "skip": "SKIP: RegExp escape is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-escape/02-plus-literal.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp escape is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-escape/03-parentheses.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp escape is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-escape/04-brackets.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp escape is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-escape/05-hyphen.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp escape is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-escape/06-slash.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp escape is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-escape/07-leading-letter.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp escape is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-escape/08-empty.js",
+    "expected": "0",
+    "skip": "SKIP: RegExp escape is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-escape/09-backslash.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp escape is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-escape/10-real-world-example.js",
+    "expected": "true false",
+    "skip": "SKIP: RegExp escape is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-modifiers/01-scoped-ignore-case.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp Scoped Modifiers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-modifiers/02-outside-case-sensitive.js",
+    "expected": "false",
+    "skip": "SKIP: RegExp Scoped Modifiers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-modifiers/03-disable-ignore-case.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp Scoped Modifiers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-modifiers/04-disabled-mismatch.js",
+    "expected": "false",
+    "skip": "SKIP: RegExp Scoped Modifiers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-modifiers/05-scoped-dotall.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp Scoped Modifiers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-modifiers/06-outside-dotall.js",
+    "expected": "false",
+    "skip": "SKIP: RegExp Scoped Modifiers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-modifiers/07-scoped-multiline.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp Scoped Modifiers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-modifiers/08-combined-flags.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp Scoped Modifiers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-modifiers/09-nested-modifier.js",
+    "expected": "true",
+    "skip": "SKIP: RegExp Scoped Modifiers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-modifiers/10-real-world-example.js",
+    "expected": "true false",
+    "skip": "SKIP: RegExp Scoped Modifiers is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-duplicate-names/01-first-alternative.js",
+    "expected": "a",
+    "skip": "SKIP: RegExp Duplicate Named Groups is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-duplicate-names/02-second-alternative.js",
+    "expected": "b",
+    "skip": "SKIP: RegExp Duplicate Named Groups is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-duplicate-names/03-no-match.js",
+    "expected": "null",
+    "skip": "SKIP: RegExp Duplicate Named Groups is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-duplicate-names/04-global-alternatives.js",
+    "expected": "a,b",
+    "skip": "SKIP: RegExp Duplicate Named Groups is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-duplicate-names/05-replacement.js",
+    "expected": "[a][b]",
+    "skip": "SKIP: RegExp Duplicate Named Groups is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-duplicate-names/06-indices.js",
+    "expected": "[0,1]",
+    "skip": "SKIP: RegExp Duplicate Named Groups is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-duplicate-names/07-numeric-captures.js",
+    "expected": "undefined b",
+    "skip": "SKIP: RegExp Duplicate Named Groups is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-duplicate-names/08-same-branch-invalid.js",
+    "expected": "SyntaxError",
+    "skip": "SKIP: RegExp Duplicate Named Groups is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-duplicate-names/09-case-flag.js",
+    "expected": "B",
+    "skip": "SKIP: RegExp Duplicate Named Groups is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "regexp-duplicate-names/10-real-world-example.js",
+    "expected": "42",
+    "skip": "SKIP: RegExp Duplicate Named Groups is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "promise-try/01-plain-return.js",
+    "expected": "7",
+    "skip": "SKIP: Promise try is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "promise-try/02-sync-throw.js",
+    "expected": "bad",
+    "skip": "SKIP: Promise try is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "promise-try/03-promise-return.js",
+    "expected": "9",
+    "skip": "SKIP: Promise try is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "promise-try/04-arguments.js",
+    "expected": "5",
+    "skip": "SKIP: Promise try is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "promise-try/05-synchronous-invocation.js",
+    "expected": "call,after",
+    "skip": "SKIP: Promise try is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "promise-try/06-async-result.js",
+    "expected": "ready",
+    "skip": "SKIP: Promise try is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "promise-try/07-thenable.js",
+    "expected": "5",
+    "skip": "SKIP: Promise try is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "promise-try/08-chaining.js",
+    "expected": "6",
+    "skip": "SKIP: Promise try is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "promise-try/09-cleanup.js",
+    "expected": "7 false",
+    "skip": "SKIP: Promise try is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "promise-try/10-real-world-example.js",
+    "expected": "42\ninvalid",
+    "skip": "SKIP: Promise try is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "float16/01-create.js",
+    "expected": "1.5",
+    "skip": "SKIP: Float16 Numeric APIs is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "float16/02-bytes.js",
+    "expected": "2 6",
+    "skip": "SKIP: Float16 Numeric APIs is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "float16/03-round.js",
+    "expected": "1.5",
+    "skip": "SKIP: Float16 Numeric APIs is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "float16/04-precision.js",
+    "expected": "false",
+    "skip": "SKIP: Float16 Numeric APIs is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "float16/05-overflow.js",
+    "expected": "Infinity",
+    "skip": "SKIP: Float16 Numeric APIs is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "float16/06-nan.js",
+    "expected": "true",
+    "skip": "SKIP: Float16 Numeric APIs is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "float16/07-negative-zero.js",
+    "expected": "true",
+    "skip": "SKIP: Float16 Numeric APIs is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "float16/08-dataview.js",
+    "expected": "1.5",
+    "skip": "SKIP: Float16 Numeric APIs is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "float16/09-little-endian.js",
+    "expected": "0,62",
+    "skip": "SKIP: Float16 Numeric APIs is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "float16/10-real-world-example.js",
+    "expected": "7.5",
+    "skip": "SKIP: Float16 Numeric APIs is not supported by this runtime",
+    "edition": "ES2025"
+  },
+  {
+    "file": "array-from-async/01-async-generator.js",
+    "expected": "1,2",
+    "skip": "SKIP: Array fromAsync is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "array-from-async/02-promises.js",
+    "expected": "1,2",
+    "skip": "SKIP: Array fromAsync is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "array-from-async/03-sync-iterable.js",
+    "expected": "1,2",
+    "skip": "SKIP: Array fromAsync is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "array-from-async/04-string.js",
+    "expected": "A,B,C",
+    "skip": "SKIP: Array fromAsync is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "array-from-async/05-array-like.js",
+    "expected": "A,B",
+    "skip": "SKIP: Array fromAsync is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "array-from-async/06-async-mapper.js",
+    "expected": "2,4",
+    "skip": "SKIP: Array fromAsync is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "array-from-async/07-mapper-index.js",
+    "expected": "10,21",
+    "skip": "SKIP: Array fromAsync is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "array-from-async/08-empty.js",
+    "expected": "0",
+    "skip": "SKIP: Array fromAsync is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "array-from-async/09-source-error.js",
+    "expected": "bad",
+    "skip": "SKIP: Array fromAsync is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "array-from-async/10-real-world-example.js",
+    "expected": "1,2",
+    "skip": "SKIP: Array fromAsync is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "iterator-concat/01-two-arrays.js",
+    "expected": "1,2,3",
+    "skip": "SKIP: Iterator concat is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "iterator-concat/02-empty-source.js",
+    "expected": "1",
+    "skip": "SKIP: Iterator concat is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "iterator-concat/03-zero-sources.js",
+    "expected": "0",
+    "skip": "SKIP: Iterator concat is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "iterator-concat/04-set-source.js",
+    "expected": "1,2,3",
+    "skip": "SKIP: Iterator concat is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "iterator-concat/05-generator-source.js",
+    "expected": "1,2,3",
+    "skip": "SKIP: Iterator concat is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "iterator-concat/06-lazy-body.js",
+    "expected": "false\n1 true",
+    "skip": "SKIP: Iterator concat is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "iterator-concat/07-bounded.js",
+    "expected": "1,2,3",
+    "skip": "SKIP: Iterator concat is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "iterator-concat/08-invalid-source.js",
+    "expected": "TypeError",
+    "skip": "SKIP: Iterator concat is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "iterator-concat/09-cleanup.js",
+    "expected": "1\nclosed",
+    "skip": "SKIP: Iterator concat is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "iterator-concat/10-real-world-example.js",
+    "expected": "1,2,3",
+    "skip": "SKIP: Iterator concat is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "math-sum-precise/01-basic.js",
+    "expected": "6",
+    "skip": "SKIP: Math sumPrecise is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "math-sum-precise/02-cancellation.js",
+    "expected": "1",
+    "skip": "SKIP: Math sumPrecise is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "math-sum-precise/03-iterable.js",
+    "expected": "6",
+    "skip": "SKIP: Math sumPrecise is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "math-sum-precise/04-empty-negative-zero.js",
+    "expected": "true",
+    "skip": "SKIP: Math sumPrecise is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "math-sum-precise/05-positive-zero.js",
+    "expected": "true",
+    "skip": "SKIP: Math sumPrecise is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "math-sum-precise/06-negative-zero.js",
+    "expected": "true",
+    "skip": "SKIP: Math sumPrecise is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "math-sum-precise/07-nan.js",
+    "expected": "true",
+    "skip": "SKIP: Math sumPrecise is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "math-sum-precise/08-opposite-infinity.js",
+    "expected": "true",
+    "skip": "SKIP: Math sumPrecise is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "math-sum-precise/09-nonnumber-rejected.js",
+    "expected": "TypeError",
+    "skip": "SKIP: Math sumPrecise is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "math-sum-precise/10-real-world-example.js",
+    "expected": "30",
+    "skip": "SKIP: Math sumPrecise is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "error-is-error/01-error.js",
+    "expected": "true",
+    "skip": "SKIP: Error isError is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "error-is-error/02-typeerror.js",
+    "expected": "true",
+    "skip": "SKIP: Error isError is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "error-is-error/03-aggregateerror.js",
+    "expected": "true",
+    "skip": "SKIP: Error isError is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "error-is-error/04-plain-object.js",
+    "expected": "false",
+    "skip": "SKIP: Error isError is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "error-is-error/05-prototype-imitation.js",
+    "expected": "false",
+    "skip": "SKIP: Error isError is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "error-is-error/06-null.js",
+    "expected": "false",
+    "skip": "SKIP: Error isError is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "error-is-error/07-string.js",
+    "expected": "false",
+    "skip": "SKIP: Error isError is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "error-is-error/08-subclass.js",
+    "expected": "true",
+    "skip": "SKIP: Error isError is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "error-is-error/09-proxy.js",
+    "expected": "false",
+    "skip": "SKIP: Error isError is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "error-is-error/10-real-world-example.js",
+    "expected": "offline",
+    "skip": "SKIP: Error isError is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "map-get-or-insert/01-insert-default.js",
+    "expected": "7 7",
+    "skip": "SKIP: Map getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "map-get-or-insert/02-retain-existing.js",
+    "expected": "1",
+    "skip": "SKIP: Map getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "map-get-or-insert/03-undefined-is-existing.js",
+    "expected": "undefined true",
+    "skip": "SKIP: Map getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "map-get-or-insert/04-computed-default.js",
+    "expected": "9",
+    "skip": "SKIP: Map getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "map-get-or-insert/05-lazy-callback.js",
+    "expected": "1 0",
+    "skip": "SKIP: Map getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "map-get-or-insert/06-key-argument.js",
+    "expected": "true",
+    "skip": "SKIP: Map getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "map-get-or-insert/07-separate-keys.js",
+    "expected": "2 1",
+    "skip": "SKIP: Map getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "map-get-or-insert/08-callback-throw.js",
+    "expected": "bad false",
+    "skip": "SKIP: Map getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "map-get-or-insert/09-invalid-callback.js",
+    "expected": "TypeError",
+    "skip": "SKIP: Map getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "map-get-or-insert/10-real-world-example.js",
+    "expected": "A,B",
+    "skip": "SKIP: Map getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "weakmap-get-or-insert/01-insert-default.js",
+    "expected": "7 7",
+    "skip": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "weakmap-get-or-insert/02-retain-existing.js",
+    "expected": "1",
+    "skip": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "weakmap-get-or-insert/03-undefined-is-existing.js",
+    "expected": "undefined true",
+    "skip": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "weakmap-get-or-insert/04-computed-default.js",
+    "expected": "9",
+    "skip": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "weakmap-get-or-insert/05-lazy-callback.js",
+    "expected": "1 0",
+    "skip": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "weakmap-get-or-insert/06-key-argument.js",
+    "expected": "true",
+    "skip": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "weakmap-get-or-insert/07-separate-keys.js",
+    "expected": "2 1",
+    "skip": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "weakmap-get-or-insert/08-callback-throw.js",
+    "expected": "bad false",
+    "skip": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "weakmap-get-or-insert/09-invalid-callback.js",
+    "expected": "TypeError",
+    "skip": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "weakmap-get-or-insert/10-real-world-example.js",
+    "expected": "A,B",
+    "skip": "SKIP: WeakMap getOrInsert is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-base64/01-decode.js",
+    "expected": "72,105",
+    "skip": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-base64/02-encode.js",
+    "expected": "SGk=",
+    "skip": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-base64/03-empty.js",
+    "expected": "0 0",
+    "skip": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-base64/04-base64url.js",
+    "expected": "_w",
+    "skip": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-base64/05-url-decode.js",
+    "expected": "255",
+    "skip": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-base64/06-whitespace.js",
+    "expected": "72,105",
+    "skip": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-base64/07-invalid.js",
+    "expected": "SyntaxError",
+    "skip": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-base64/08-existing-destination.js",
+    "expected": "72,105 4 2",
+    "skip": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-base64/09-omit-padding.js",
+    "expected": "SA",
+    "skip": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-base64/10-real-world-example.js",
+    "expected": "0,127,255",
+    "skip": "SKIP: Uint8Array Base64 Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-hex/01-decode.js",
+    "expected": "0,255,16",
+    "skip": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-hex/02-encode.js",
+    "expected": "00ff10",
+    "skip": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-hex/03-uppercase-input.js",
+    "expected": "255",
+    "skip": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-hex/04-empty.js",
+    "expected": "0",
+    "skip": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-hex/05-odd-length.js",
+    "expected": "SyntaxError",
+    "skip": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-hex/06-invalid-digit.js",
+    "expected": "SyntaxError",
+    "skip": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-hex/07-existing-destination.js",
+    "expected": "0,255 4 2",
+    "skip": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-hex/08-bounded-destination.js",
+    "expected": "0 2 1",
+    "skip": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-hex/09-leading-zero.js",
+    "expected": "0102",
+    "skip": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "uint8array-hex/10-real-world-example.js",
+    "expected": "18,52,255",
+    "skip": "SKIP: Uint8Array Hex Conversion is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-parse-source/01-number-source.js",
+    "expected": "42",
+    "skip": "SKIP: JSON parse Source Access is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-parse-source/02-string-source.js",
+    "expected": "\"hello\"",
+    "skip": "SKIP: JSON parse Source Access is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-parse-source/03-boolean-source.js",
+    "expected": "true",
+    "skip": "SKIP: JSON parse Source Access is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-parse-source/04-null-source.js",
+    "expected": "null",
+    "skip": "SKIP: JSON parse Source Access is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-parse-source/05-scientific-notation.js",
+    "expected": "1000 1e3",
+    "skip": "SKIP: JSON parse Source Access is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-parse-source/06-large-integer.js",
+    "expected": "9007199254740993",
+    "skip": "SKIP: JSON parse Source Access is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-parse-source/07-object-no-source.js",
+    "expected": "undefined",
+    "skip": "SKIP: JSON parse Source Access is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-parse-source/08-array-primitives.js",
+    "expected": "1,2",
+    "skip": "SKIP: JSON parse Source Access is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-parse-source/09-whitespace-excluded.js",
+    "expected": "42",
+    "skip": "SKIP: JSON parse Source Access is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-parse-source/10-real-world-example.js",
+    "expected": "9007199254740993",
+    "skip": "SKIP: JSON parse Source Access is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-raw/01-raw-number.js",
+    "expected": "{\"n\":9007199254740993}",
+    "skip": "SKIP: Raw JSON is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-raw/02-raw-predicate.js",
+    "expected": "true",
+    "skip": "SKIP: Raw JSON is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-raw/03-plain-predicate.js",
+    "expected": "false",
+    "skip": "SKIP: Raw JSON is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-raw/04-boolean.js",
+    "expected": "true",
+    "skip": "SKIP: Raw JSON is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-raw/05-null.js",
+    "expected": "null",
+    "skip": "SKIP: Raw JSON is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-raw/06-string.js",
+    "expected": "\"hello\"",
+    "skip": "SKIP: Raw JSON is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-raw/07-array-disallowed.js",
+    "expected": "SyntaxError",
+    "skip": "SKIP: Raw JSON is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-raw/08-object-disallowed.js",
+    "expected": "SyntaxError",
+    "skip": "SKIP: Raw JSON is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-raw/09-frozen-wrapper.js",
+    "expected": "true",
+    "skip": "SKIP: Raw JSON is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "json-raw/10-real-world-example.js",
+    "expected": "{\"id\":9007199254740993}",
+    "skip": "SKIP: Raw JSON is not supported by this runtime",
+    "edition": "ES2026"
+  },
+  {
+    "file": "data-types/01-string.js",
+    "expected": "string",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "data-types/02-number.js",
+    "expected": "number",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "data-types/03-boolean.js",
+    "expected": "boolean",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "data-types/04-undefined.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "data-types/05-null-quirk.js",
+    "expected": "object true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "data-types/06-symbol.js",
+    "expected": "symbol",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "data-types/07-bigint.js",
+    "expected": "bigint",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "data-types/08-arrays.js",
+    "expected": "object true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "data-types/09-function.js",
+    "expected": "function",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "data-types/10-real-world-example.js",
+    "expected": "string object",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "type-conversion/01-number.js",
+    "expected": "42",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "type-conversion/02-invalid.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "type-conversion/03-empty.js",
+    "expected": "0 0",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "type-conversion/04-nullish.js",
+    "expected": "0 true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "type-conversion/05-boolean.js",
+    "expected": "false true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "type-conversion/06-string.js",
+    "expected": "null undefined",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "type-conversion/07-addition.js",
+    "expected": "52 7",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "type-conversion/08-subtraction.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "type-conversion/09-object-conversion.js",
+    "expected": "10",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "type-conversion/10-real-world-example.js",
+    "expected": "500",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "equality-comparison/01-loose.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "equality-comparison/02-strict.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "equality-comparison/03-nullish.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "equality-comparison/04-boolean.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "equality-comparison/05-identity.js",
+    "expected": "false true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "equality-comparison/06-arrays.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "equality-comparison/07-nan.js",
+    "expected": "false true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "equality-comparison/08-zero.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "equality-comparison/09-ordering.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "equality-comparison/10-real-world-example.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-behavior/01-precision.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-behavior/02-tolerance.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-behavior/03-nan.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-behavior/04-infinity.js",
+    "expected": "Infinity",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-behavior/05-negative-infinity.js",
+    "expected": "-Infinity",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-behavior/06-negative-zero.js",
+    "expected": "false -Infinity",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-behavior/07-safe-bounds.js",
+    "expected": "9007199254740991 -9007199254740991",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-behavior/08-unsafe-arithmetic.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-behavior/09-finite.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-behavior/10-real-world-example.js",
+    "expected": "0.3",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operators/01-delete.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operators/02-in.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operators/03-void.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operators/04-unary.js",
+    "expected": "12 -12",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operators/05-bitwise-not.js",
+    "expected": "-6",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operators/06-signed-shift.js",
+    "expected": "-4",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operators/07-unsigned-shift.js",
+    "expected": "4294967295",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operators/08-decrement.js",
+    "expected": "3 2",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operators/09-compound.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operators/10-real-world-example.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operator-precedence/01-multiplication.js",
+    "expected": "14",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operator-precedence/02-grouping.js",
+    "expected": "20",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operator-precedence/03-left-associative.js",
+    "expected": "50",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operator-precedence/04-right-associative-power.js",
+    "expected": "512",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operator-precedence/05-negative-base.js",
+    "expected": "4 -4",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operator-precedence/06-logical.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operator-precedence/07-grouped-logical.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operator-precedence/08-comparison.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operator-precedence/09-nullish-grouping.js",
+    "expected": "5",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "operator-precedence/10-real-world-example.js",
+    "expected": "210",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "switch/01-match.js",
+    "expected": "SHIP",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "switch/02-default.js",
+    "expected": "WAIT",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "switch/03-strict-matching.js",
+    "expected": "OTHER",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "switch/04-group-cases.js",
+    "expected": "WEEKEND",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "switch/05-fallthrough.js",
+    "expected": "1,2",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "switch/06-block-locals.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "switch/07-return.js",
+    "expected": "OK",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "switch/08-expression.js",
+    "expected": "three",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "switch/09-boolean-dispatch.js",
+    "expected": "B",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "switch/10-real-world-example.js",
+    "expected": "PACK",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "do-while/01-counter.js",
+    "expected": "0\n1\n2",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "do-while/02-guaranteed-run.js",
+    "expected": "once",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "do-while/03-sum.js",
+    "expected": "10",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "do-while/04-countdown.js",
+    "expected": "3\n2\n1",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "do-while/05-break.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "do-while/06-continue.js",
+    "expected": "2\n4",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "do-while/07-array.js",
+    "expected": "30",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "do-while/08-while-comparison.js",
+    "expected": "0 1",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "do-while/09-retry.js",
+    "expected": "3 true",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "do-while/10-real-world-example.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "labelled-statements/01-block-exit.js",
+    "expected": "start",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "labelled-statements/02-outer-break.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "labelled-statements/03-search.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "labelled-statements/04-outer-continue.js",
+    "expected": "1\n3",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "labelled-statements/05-skip-row.js",
+    "expected": "2,1",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "labelled-statements/06-local-break.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "labelled-statements/07-nested-block.js",
+    "expected": "new",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "labelled-statements/08-pair-search.js",
+    "expected": "2:5",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "labelled-statements/09-validation.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "labelled-statements/10-real-world-example.js",
+    "expected": "FOUND:B",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "try-catch-finally/01-catch.js",
+    "expected": "failed",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "try-catch-finally/02-success-cleanup.js",
+    "expected": "work\ncleanup",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "try-catch-finally/03-error-cleanup.js",
+    "expected": "failed\ncleanup",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "try-catch-finally/04-return-cleanup.js",
+    "expected": "cleanup\n7",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "try-catch-finally/05-rethrow.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "try-catch-finally/06-thrown-primitive.js",
+    "expected": "message",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "try-catch-finally/07-typed-error.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "try-catch-finally/08-return-override.js",
+    "expected": "replacement",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "try-catch-finally/09-cleanup-failure.js",
+    "expected": "cleanup",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "try-catch-finally/10-real-world-example.js",
+    "expected": "processing\nfalse",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-call/01-receiver.js",
+    "expected": "Asha",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-call/02-arguments.js",
+    "expected": "15",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-call/03-borrowing.js",
+    "expected": "8",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-call/04-strict-null.js",
+    "expected": "null",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-call/05-strict-primitive.js",
+    "expected": "number",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-call/06-arrow-receiver.js",
+    "expected": "5",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-call/07-array-like-join.js",
+    "expected": "A-B",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-call/08-object-tag.js",
+    "expected": "[object Array]",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-call/09-safe-ownership.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-call/10-real-world-example.js",
+    "expected": "ORDER:42",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-apply/01-array-arguments.js",
+    "expected": "5",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-apply/02-receiver.js",
+    "expected": "15",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-apply/03-maximum.js",
+    "expected": "9",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-apply/04-array-like.js",
+    "expected": "AB",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-apply/05-empty.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-apply/06-null-list.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-apply/07-append.js",
+    "expected": "1,2,3",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-apply/08-strict-receiver.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-apply/09-spread-comparison.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-apply/10-real-world-example.js",
+    "expected": "128",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "function-bind/01-receiver.js",
+    "expected": "Asha",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "function-bind/02-partial-arguments.js",
+    "expected": "15",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "function-bind/03-detached-method.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "function-bind/04-second-bind.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "function-bind/05-live-object.js",
+    "expected": "9",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "function-bind/06-name.js",
+    "expected": "bound greet",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "function-bind/07-length.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "function-bind/08-constructor.js",
+    "expected": "Asha true",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "function-bind/09-arrow-unchanged.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "function-bind/10-real-world-example.js",
+    "expected": "ORD-1,ORD-2",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "arguments-object/01-count.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "arguments-object/02-index.js",
+    "expected": "A",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "arguments-object/03-not-array.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "arguments-object/04-convert.js",
+    "expected": "6",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "arguments-object/05-spread.js",
+    "expected": "A,B",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "arguments-object/06-strict-unmapped.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "arguments-object/07-sloppy-mapped.js",
+    "expected": "9",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "arguments-object/08-default-unmapped.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "arguments-object/09-arrow-lexical-access.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "arguments-object/10-real-world-example.js",
+    "expected": "3 2 true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "function-constructor/01-basic.js",
+    "expected": "5",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "function-constructor/02-without-new.js",
+    "expected": "8",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "function-constructor/03-length.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "function-constructor/04-name.js",
+    "expected": "anonymous",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "function-constructor/05-no-local-capture.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "function-constructor/06-strict-body.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "function-constructor/07-parse-error.js",
+    "expected": "SyntaxError",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "function-constructor/08-explicit-inputs.js",
+    "expected": "300",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "function-constructor/09-ordinary-alternative.js",
+    "expected": "25",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "function-constructor/10-real-world-example.js",
+    "expected": "118",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "eval/01-expression.js",
+    "expected": "5",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "eval/02-direct-local.js",
+    "expected": "14",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "eval/03-indirect-global.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "eval/04-strict-isolation.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "eval/05-parse-error.js",
+    "expected": "SyntaxError",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "eval/06-json-alternative.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "eval/07-completion.js",
+    "expected": "5",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "eval/08-global-var-redeclaration.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "eval/09-lexical-isolation.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "eval/10-real-world-example.js",
+    "expected": "6",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "regular-expressions/01-literal.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "regular-expressions/02-constructor.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "regular-expressions/03-ignore-case.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "regular-expressions/04-digits.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "regular-expressions/05-quantifier.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "regular-expressions/06-capture.js",
+    "expected": "ORD 42",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "regular-expressions/07-lookahead.js",
+    "expected": "20",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "regular-expressions/08-global-state.js",
+    "expected": "true 1\ntrue 2",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "regular-expressions/09-replacement.js",
+    "expected": "Ghag, Asha",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "regular-expressions/10-real-world-example.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "date/01-iso.js",
+    "expected": "2026-01-02T03:04:05.000Z",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "date/02-epoch.js",
+    "expected": "1970-01-01T00:00:00.000Z",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "date/03-utc-factory.js",
+    "expected": "2026-01-01T00:00:00.000Z",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "date/04-utc-fields.js",
+    "expected": "2026 0 2 3",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "date/05-parse.js",
+    "expected": "1000",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "date/06-invalid.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "date/07-elapsed.js",
+    "expected": "86400000",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "date/08-update.js",
+    "expected": "2026-01-03T00:00:00.000Z",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "date/09-json.js",
+    "expected": "2026-01-01T00:00:00.000Z",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "date/10-real-world-example.js",
+    "expected": "true true string",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-parsing/01-decimal.js",
+    "expected": "42",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-parsing/02-radix.js",
+    "expected": "255",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-parsing/03-prefix.js",
+    "expected": "42 true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-parsing/04-float.js",
+    "expected": "12.5",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-parsing/05-scientific.js",
+    "expected": "150",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-parsing/06-invalid.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-parsing/07-isnan-coercion.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-parsing/08-isfinite-coercion.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-parsing/09-callback-radix.js",
+    "expected": "10,10,10",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "number-parsing/10-real-world-example.js",
+    "expected": "25",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "uri-encoding/01-space.js",
+    "expected": "hello%20world",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "uri-encoding/02-reserved.js",
+    "expected": "a%26b%3Dc",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "uri-encoding/03-whole-uri.js",
+    "expected": "https://example.com/a%20b?q=x",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "uri-encoding/04-decode-component.js",
+    "expected": "hello world",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "uri-encoding/05-decode-uri.js",
+    "expected": "https://example.com/a b",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "uri-encoding/06-decode-difference.js",
+    "expected": "%3F ?",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "uri-encoding/07-unicode.js",
+    "expected": "Mumbai ✓",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "uri-encoding/08-malformed.js",
+    "expected": "URIError",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "uri-encoding/09-plus-retained.js",
+    "expected": "a+b",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "uri-encoding/10-real-world-example.js",
+    "expected": "/search?q=a%26b",
+    "skip": null,
+    "edition": "ES3"
+  },
+  {
+    "file": "array-basics/01-push-pop.js",
+    "expected": "2 2 1",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "array-basics/02-shift-unshift.js",
+    "expected": "3 1 2,3",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "array-basics/03-slice.js",
+    "expected": "2,3 1,2,3",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "array-basics/04-negative-slice.js",
+    "expected": "3,4",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "array-basics/05-splice-removed.js",
+    "expected": "2 1,9,3",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "array-basics/06-numeric-sort.js",
+    "expected": "1,2,10",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "array-basics/07-sparse-slots.js",
+    "expected": "3 false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "array-basics/08-truncate.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "array-basics/09-shallow-slice.js",
+    "expected": "9",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "array-basics/10-real-world-example.js",
+    "expected": "A B,C",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "string-basics/01-char.js",
+    "expected": "a",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "string-basics/02-code-unit.js",
+    "expected": "65 A",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "string-basics/03-substring.js",
+    "expected": "Java",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "string-basics/04-slice.js",
+    "expected": "Script",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "string-basics/05-indexes.js",
+    "expected": "1 5",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "string-basics/06-missing.js",
+    "expected": "-1",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "string-basics/07-case.js",
+    "expected": "java java",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "string-basics/08-split-concat.js",
+    "expected": "a|b Hi Asha",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "string-basics/09-immutability.js",
+    "expected": "hello Hello",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "string-basics/10-real-world-example.js",
+    "expected": "true\n12.35 1.23e+3 1.0e+3",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "math-basics/01-round.js",
+    "expected": "2 3 3",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "math-basics/02-abs-min.js",
+    "expected": "7 2",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "math-basics/03-power-root.js",
+    "expected": "8 9",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "math-basics/04-log-exp.js",
+    "expected": "0 1",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "math-basics/05-trigonometry.js",
+    "expected": "0 1 0",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "math-basics/06-inverse-trig.js",
+    "expected": "0 0 0 0",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "math-basics/07-constants.js",
+    "expected": "true true true true true true true true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "math-basics/08-empty-extrema.js",
+    "expected": "Infinity -Infinity",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "math-basics/09-random-range.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "math-basics/10-real-world-example.js",
+    "expected": "125.68",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "object-prototypes/01-inherit.js",
+    "expected": "USER",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "object-prototypes/02-own-keys.js",
+    "expected": "own",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "object-prototypes/03-prototype.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "object-prototypes/04-predicate.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "object-prototypes/05-shadow.js",
+    "expected": "2 1",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "object-prototypes/06-delete-shadow.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "object-prototypes/07-enumerable.js",
+    "expected": "true false",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "object-prototypes/08-null-prototype.js",
+    "expected": "null true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "object-prototypes/09-constructor-prototype.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "object-prototypes/10-real-world-example.js",
+    "expected": "stored null",
+    "skip": null,
+    "edition": "ES1+"
+  },
+  {
+    "file": "strict-mode/01-this.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "strict-mode/02-undeclared.js",
+    "expected": "ReferenceError",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "strict-mode/03-frozen-write.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "strict-mode/04-delete-fixed.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "strict-mode/05-arguments.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "strict-mode/06-eval-local.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "strict-mode/07-duplicate-parameters.js",
+    "expected": "SyntaxError",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "strict-mode/08-primitive-write.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "strict-mode/09-callee-restricted.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "strict-mode/10-real-world-example.js",
+    "expected": "42",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-accessors/01-getter.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-accessors/02-setter.js",
+    "expected": "5",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-accessors/03-computed.js",
+    "expected": "300",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-accessors/04-live.js",
+    "expected": "36",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-accessors/05-validation.js",
+    "expected": "negative",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-accessors/06-getter-only.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-accessors/07-descriptor.js",
+    "expected": "function undefined",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-accessors/08-define-accessor.js",
+    "expected": "42",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-accessors/09-inherited-receiver.js",
+    "expected": "Asha",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-accessors/10-real-world-example.js",
+    "expected": "12.34",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "property-descriptors/01-define.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "property-descriptors/02-defaults.js",
+    "expected": "false false false",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "property-descriptors/03-writable.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "property-descriptors/04-enumerable.js",
+    "expected": "id",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "property-descriptors/05-configurable.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "property-descriptors/06-multiple.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "property-descriptors/07-accessor.js",
+    "expected": "42",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "property-descriptors/08-mixed-invalid.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "property-descriptors/09-fixed-redefinition.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "property-descriptors/10-real-world-example.js",
+    "expected": "42 function",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-inspection/01-own-names.js",
+    "expected": "a,hidden",
+    "skip": null,
+    "edition": "ES3–ES2017"
+  },
+  {
+    "file": "object-inspection/02-keys-vs-names.js",
+    "expected": "1 2",
+    "skip": null,
+    "edition": "ES3–ES2017"
+  },
+  {
+    "file": "object-inspection/03-descriptor.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES3–ES2017"
+  },
+  {
+    "file": "object-inspection/04-missing.js",
+    "expected": "undefined",
+    "skip": null,
+    "edition": "ES3–ES2017"
+  },
+  {
+    "file": "object-inspection/05-descriptors.js",
+    "expected": "1 function",
+    "skip": null,
+    "edition": "ES3–ES2017"
+  },
+  {
+    "file": "object-inspection/06-prototype.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES3–ES2017"
+  },
+  {
+    "file": "object-inspection/07-ownership.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES3–ES2017"
+  },
+  {
+    "file": "object-inspection/08-enumerability.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES3–ES2017"
+  },
+  {
+    "file": "object-inspection/09-prototype-predicate.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES3–ES2017"
+  },
+  {
+    "file": "object-inspection/10-real-world-example.js",
+    "expected": "7 1",
+    "skip": null,
+    "edition": "ES3–ES2017"
+  },
+  {
+    "file": "object-integrity/01-prevent-extensions.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-integrity/02-existing-write.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-integrity/03-seal.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-integrity/04-sealed-write.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-integrity/05-freeze.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-integrity/06-strict-write-failure.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-integrity/07-shallow.js",
+    "expected": "9",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-integrity/08-implications.js",
+    "expected": "false true true",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-integrity/09-empty-object.js",
+    "expected": "true true",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "object-integrity/10-real-world-example.js",
+    "expected": "localhost:8080",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-is-array/01-array.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-is-array/02-empty.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-is-array/03-object.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-is-array/04-array-like.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-is-array/05-null.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-is-array/06-typed-array.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-is-array/07-array-prototype.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-is-array/08-fake-prototype.js",
+    "expected": "false",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-is-array/09-proxy.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-is-array/10-real-world-example.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-index-of/01-first.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-index-of/02-last.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-index-of/03-missing.js",
+    "expected": "-1",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-index-of/04-start.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-index-of/05-negative-start.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-index-of/06-backward-start.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-index-of/07-types.js",
+    "expected": "-1",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-index-of/08-nan.js",
+    "expected": "-1 true",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-index-of/09-identity.js",
+    "expected": "0 -1",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-index-of/10-real-world-example.js",
+    "expected": "A,B",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-reduce-right/01-sum.js",
+    "expected": "6",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-reduce-right/02-direction.js",
+    "expected": "CBA",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-reduce-right/03-subtract.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-reduce-right/04-initial.js",
+    "expected": "13",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-reduce-right/05-empty-initial.js",
+    "expected": "0",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-reduce-right/06-empty-error.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-reduce-right/07-indexes.js",
+    "expected": "2,1,0",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-reduce-right/08-holes.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-reduce-right/09-groups.js",
+    "expected": "[3,4,1,2]",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "array-reduce-right/10-real-world-example.js",
+    "expected": "8",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-parse/01-object.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-parse/02-array.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-parse/03-primitives.js",
+    "expected": "true null",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-parse/04-syntax-error.js",
+    "expected": "SyntaxError",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-parse/05-transform.js",
+    "expected": "200",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-parse/06-delete.js",
+    "expected": "{\"id\":1}",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-parse/07-root.js",
+    "expected": "6",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-parse/08-date.js",
+    "expected": "2026-01-01T00:00:00.000Z",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-parse/09-prototype-key.js",
+    "expected": "true true",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-parse/10-real-world-example.js",
+    "expected": "2",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-stringify-options/01-replacer.js",
+    "expected": "{\"id\":1}",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-stringify-options/02-whitelist.js",
+    "expected": "{\"id\":1,\"name\":\"A\"}",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-stringify-options/03-indent.js",
+    "expected": "{\n  \"id\": 1\n}",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-stringify-options/04-tojson.js",
+    "expected": "{\"id\":1}",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-stringify-options/05-undefined-object.js",
+    "expected": "{\"b\":1}",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-stringify-options/06-unsupported-array.js",
+    "expected": "[null,null,null]",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-stringify-options/07-nonfinite.js",
+    "expected": "[null,null,null]",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-stringify-options/08-cycle.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-stringify-options/09-bigint.js",
+    "expected": "{\"id\":\"9007199254740993\"}",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "json-stringify-options/10-real-world-example.js",
+    "expected": "{\"id\":1}",
+    "skip": null,
+    "edition": "ES5"
+  },
+  {
+    "file": "hashbang/01-first-line.js",
+    "expected": "Hello from a hashbang script",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "hashbang/02-node-runtime.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "hashbang/03-main-script.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "hashbang/04-script-path.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "hashbang/05-argument-array.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "hashbang/06-explicit-exit-status.js",
+    "expected": "OK",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "hashbang/07-standard-output.js",
+    "expected": "ready",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "hashbang/08-working-directory.js",
+    "expected": "string",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "hashbang/09-script-location.js",
+    "expected": "true",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "hashbang/10-real-world-example.js",
+    "expected": "TOTAL:60",
+    "skip": null,
+    "edition": "ES2023"
+  },
+  {
+    "file": "function-metadata/01-inferred-variable-name.js",
+    "expected": "greet",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "function-metadata/02-arrow-name.js",
+    "expected": "square",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "function-metadata/03-explicit-expression-name.js",
+    "expected": "internal",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "function-metadata/04-method-name.js",
+    "expected": "read",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "function-metadata/05-accessor-names.js",
+    "expected": "get value set value",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "function-metadata/06-length.js",
+    "expected": "3",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "function-metadata/07-default-affects-length.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "function-metadata/08-rest-excluded.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "function-metadata/09-arrow-no-prototype.js",
+    "expected": "false true",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "function-metadata/10-real-world-example.js",
+    "expected": "bound format 1",
+    "skip": null,
+    "edition": "ES2015+"
+  },
+  {
+    "file": "async-generator-interaction/01-next-promise.js",
+    "expected": "true 1",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "async-generator-interaction/02-send.js",
+    "expected": "ready 10",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "async-generator-interaction/03-return.js",
+    "expected": "{\"value\":9,\"done\":true}",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "async-generator-interaction/04-throw-caught.js",
+    "expected": "bad",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "async-generator-interaction/05-delegate-sync.js",
+    "expected": "1,2",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "async-generator-interaction/06-delegate-async.js",
+    "expected": "1,2",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "async-generator-interaction/07-await-yielded-promise.js",
+    "expected": "7",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "async-generator-interaction/08-finally.js",
+    "expected": "closed",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "async-generator-interaction/09-break-closes.js",
+    "expected": "1\ncleanup",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "async-generator-interaction/10-real-world-example.js",
+    "expected": "1,2,3",
+    "skip": null,
+    "edition": "ES2018"
+  },
+  {
+    "file": "error-types/01-error.js",
+    "expected": "failed",
+    "skip": null,
+    "edition": "ES3+"
+  },
+  {
+    "file": "error-types/02-typeerror.js",
+    "expected": "TypeError",
+    "skip": null,
+    "edition": "ES3+"
+  },
+  {
+    "file": "error-types/03-referenceerror.js",
+    "expected": "ReferenceError",
+    "skip": null,
+    "edition": "ES3+"
+  },
+  {
+    "file": "error-types/04-rangeerror.js",
+    "expected": "RangeError",
+    "skip": null,
+    "edition": "ES3+"
+  },
+  {
+    "file": "error-types/05-syntaxerror.js",
+    "expected": "SyntaxError",
+    "skip": null,
+    "edition": "ES3+"
+  },
+  {
+    "file": "error-types/06-urierror.js",
+    "expected": "URIError",
+    "skip": null,
+    "edition": "ES3+"
+  },
+  {
+    "file": "error-types/07-legacy-evalerror.js",
+    "expected": "EvalError true",
+    "skip": null,
+    "edition": "ES3+"
+  },
+  {
+    "file": "error-types/08-aggregate.js",
+    "expected": "1",
+    "skip": null,
+    "edition": "ES3+"
+  },
+  {
+    "file": "error-types/09-custom-error.js",
+    "expected": "ValidationError: invalid",
+    "skip": null,
+    "edition": "ES3+"
+  },
+  {
+    "file": "error-types/10-real-world-example.js",
+    "expected": "service <- database",
+    "skip": null,
+    "edition": "ES3+"
+  }
+]

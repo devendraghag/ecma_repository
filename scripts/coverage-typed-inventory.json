@@ -1,0 +1,4751 @@
+{
+  "calls": {
+    "Array.prototype.push": [
+      "aggregate-error\\10-real-world-example.js",
+      "array-basics\\01-push-pop.js",
+      "array-basics\\10-real-world-example.js",
+      "array-iterators\\07-live-array.js",
+      "array-iterators\\10-real-world-example.js",
+      "array-reduce-right\\07-indexes.js",
+      "async-generator-interaction\\05-delegate-sync.js",
+      "async-generator-interaction\\06-delegate-async.js",
+      "async-generator-interaction\\10-real-world-example.js",
+      "const\\04-array-mutation.js",
+      "ecmascript-learning\\for-await-of\\10-real-world-example.js",
+      "ecmascript-learning\\modern-closures\\07-loop-let.js",
+      "for-in\\08-compare-object-keys.js",
+      "for-in-order\\01-integer-keys.js",
+      "for-in-order\\02-string-insertion.js",
+      "for-in-order\\03-mixed.js",
+      "for-in-order\\04-prototype-after-own.js",
+      "for-in-order\\05-shadow-duplicate.js",
+      "for-in-order\\06-symbols-excluded.js",
+      "for-in-order\\07-nonenumerable-shadows.js",
+      "for-in-order\\08-delete-reinsert.js",
+      "for-in-order\\09-numeric-looking-strings.js",
+      "for-in-order\\10-real-world-example.js",
+      "iterator-helpers\\07-foreach.js",
+      "json-parse-source\\08-array-primitives.js",
+      "labelled-statements\\05-skip-row.js",
+      "promise-try\\05-synchronous-invocation.js",
+      "proxy\\10-real-world-example.js",
+      "switch\\05-fallthrough.js"
+    ],
+    "ArrayBuffer.prototype.transfer": [
+      "array-buffer-transfer\\09-second-transfer.js",
+      "array-buffer-transfer\\01-transfer-bytes.js",
+      "array-buffer-transfer\\02-source-detached.js",
+      "array-buffer-transfer\\03-new-length.js",
+      "array-buffer-transfer\\04-zero-extension.js",
+      "array-buffer-transfer\\05-truncate.js",
+      "array-buffer-transfer\\06-old-view.js",
+      "array-buffer-transfer\\08-retain-resizing.js"
+    ],
+    "Array.prototype.find": [
+      "array-find\\08-date-like-sequence.js",
+      "array-find\\01-number.js",
+      "array-find\\02-no-match.js",
+      "array-find\\03-object.js",
+      "array-find\\04-string.js",
+      "array-find\\05-complex-predicate.js",
+      "array-find\\06-first-match.js",
+      "array-find\\07-destructure-callback.js",
+      "array-find\\09-validation.js",
+      "array-find\\10-real-world-example.js"
+    ],
+    "Array.prototype.reduceRight": [
+      "array-reduce-right\\06-empty-error.js",
+      "array-reduce-right\\01-sum.js",
+      "array-reduce-right\\02-direction.js",
+      "array-reduce-right\\03-subtract.js",
+      "array-reduce-right\\04-initial.js",
+      "array-reduce-right\\05-empty-initial.js",
+      "array-reduce-right\\07-indexes.js",
+      "array-reduce-right\\08-holes.js",
+      "array-reduce-right\\09-groups.js",
+      "array-reduce-right\\10-real-world-example.js"
+    ],
+    "DataView.prototype.getUint16": [
+      "data-view\\09-bounds.js",
+      "data-view\\08-unaligned-access.js",
+      "shared-array-buffer\\08-dataview.js"
+    ],
+    "Array.prototype.findLast": [
+      "ecmascript-learning\\array-find-last\\10-real-world-example.js",
+      "ecmascript-learning\\array-find-last\\01-number.js",
+      "ecmascript-learning\\array-find-last\\02-no-match.js",
+      "ecmascript-learning\\array-find-last\\03-object.js",
+      "ecmascript-learning\\array-find-last\\04-duplicates.js",
+      "ecmascript-learning\\array-find-last\\05-log.js",
+      "ecmascript-learning\\array-find-last\\06-transaction.js",
+      "ecmascript-learning\\array-find-last\\07-callback-index.js",
+      "ecmascript-learning\\array-find-last\\08-filter-difference.js",
+      "ecmascript-learning\\array-find-last\\09-status.js"
+    ],
+    "Array.prototype.with": [
+      "ecmascript-learning\\array-with\\09-out-of-range.js",
+      "ecmascript-learning\\array-with\\01-basic.js",
+      "ecmascript-learning\\array-with\\02-negative-index.js",
+      "ecmascript-learning\\array-with\\03-first.js",
+      "ecmascript-learning\\array-with\\04-original-unchanged.js",
+      "ecmascript-learning\\array-with\\05-new-array.js",
+      "ecmascript-learning\\array-with\\06-object-record.js",
+      "ecmascript-learning\\array-with\\07-dynamic-index.js",
+      "ecmascript-learning\\array-with\\08-chain.js",
+      "ecmascript-learning\\array-with\\10-real-world-example.js"
+    ],
+    "Object.prototype.next": [
+      "ecmascript-learning\\async-iterators\\07-error.js",
+      "ecmascript-learning\\async-iterators\\01-basic.js",
+      "ecmascript-learning\\async-iterators\\02-done.js",
+      "ecmascript-learning\\async-iterators\\05-consume-manually.js",
+      "iterators\\04-manual-iterator.js"
+    ],
+    "FinalizationRegistry.prototype.register": [
+      "finalization-registry\\07-primitive-invalid.js",
+      "finalization-registry\\08-same-target-holdings-invalid.js",
+      "ecmascript-learning\\weak-references\\09-supporting-finalization-concept.js",
+      "finalization-registry\\02-register-return.js",
+      "finalization-registry\\03-unregister-token.js",
+      "finalization-registry\\05-one-shot-unregister.js",
+      "finalization-registry\\06-multiple-registrations-token.js",
+      "finalization-registry\\09-callback-not-synchronously-forced.js",
+      "finalization-registry\\10-real-world-example.js",
+      "symbols-in-weak-collections\\09-registry-target.js"
+    ],
+    "SharedArrayBuffer.prototype.grow": [
+      "growable-shared-array-buffer\\06-no-shrink.js",
+      "growable-shared-array-buffer\\07-maximum.js",
+      "growable-shared-array-buffer\\02-grow.js",
+      "growable-shared-array-buffer\\03-tracking.js",
+      "growable-shared-array-buffer\\04-fixed-view.js",
+      "growable-shared-array-buffer\\05-new-bytes-zero.js",
+      "growable-shared-array-buffer\\08-same-size.js",
+      "growable-shared-array-buffer\\10-real-world-example.js"
+    ],
+    "Map.prototype.getOrInsertComputed": [
+      "map-get-or-insert\\08-callback-throw.js",
+      "map-get-or-insert\\09-invalid-callback.js",
+      "map-get-or-insert\\04-computed-default.js",
+      "map-get-or-insert\\05-lazy-callback.js",
+      "map-get-or-insert\\06-key-argument.js",
+      "map-get-or-insert\\10-real-world-example.js"
+    ],
+    "Map.prototype.has": [
+      "map-get-or-insert\\08-callback-throw.js",
+      "ecmascript-learning\\modern-closures\\08-memoization.js",
+      "map\\02-has.js",
+      "map\\09-cache.js",
+      "map-get-or-insert\\03-undefined-is-existing.js"
+    ],
+    "ArrayBuffer.prototype.resize": [
+      "resizable-array-buffer\\08-maximum-exceeded.js",
+      "resizable-array-buffer\\09-fixed-buffer.js",
+      "resizable-array-buffer\\02-grow.js",
+      "resizable-array-buffer\\03-zero-new-bytes.js",
+      "resizable-array-buffer\\04-shrink.js",
+      "resizable-array-buffer\\05-tracking.js",
+      "resizable-array-buffer\\06-fixed-view.js",
+      "resizable-array-buffer\\07-out-of-bounds-view.js",
+      "resizable-array-buffer\\10-real-world-example.js"
+    ],
+    "String.prototype.matchAll": [
+      "string-match-all\\05-global-required.js",
+      "regexp-duplicate-names\\04-global-alternatives.js",
+      "regexp-match-indices\\09-all-offsets.js",
+      "string-match-all\\01-all-matches.js",
+      "string-match-all\\02-captures.js",
+      "string-match-all\\03-indexes.js",
+      "string-match-all\\04-no-match.js",
+      "string-match-all\\06-string-pattern.js",
+      "string-match-all\\07-named-capture.js",
+      "string-match-all\\08-original-state.js",
+      "string-match-all\\09-single-use-iterator.js",
+      "string-match-all\\10-real-world-example.js",
+      "symbol-hooks\\09-matchall.js"
+    ],
+    "String.prototype.replaceAll": [
+      "string-replace-all\\05-nonglobal-error.js",
+      "string-replace-all\\01-string-pattern.js",
+      "string-replace-all\\02-no-match.js",
+      "string-replace-all\\03-case-sensitive.js",
+      "string-replace-all\\04-global-regex.js",
+      "string-replace-all\\06-callback.js",
+      "string-replace-all\\07-empty-pattern.js",
+      "string-replace-all\\08-literal-dollar.js",
+      "string-replace-all\\09-immutability.js",
+      "string-replace-all\\10-real-world-example.js"
+    ],
+    "Uint8Array.prototype.with": [
+      "typed-array-modern-methods\\09-range-error.js",
+      "typed-array-modern-methods\\07-with.js",
+      "typed-array-modern-methods\\10-real-world-example.js"
+    ],
+    "String.prototype.normalize": [
+      "unicode-strings\\08-invalid-form.js",
+      "unicode-strings\\05-normalization.js",
+      "unicode-strings\\06-decomposition.js",
+      "unicode-strings\\07-compatibility.js",
+      "unicode-strings\\10-real-world-example.js"
+    ],
+    "WeakMap.prototype.getOrInsertComputed": [
+      "weakmap-get-or-insert\\08-callback-throw.js",
+      "weakmap-get-or-insert\\09-invalid-callback.js",
+      "weakmap-get-or-insert\\04-computed-default.js",
+      "weakmap-get-or-insert\\05-lazy-callback.js",
+      "weakmap-get-or-insert\\06-key-argument.js",
+      "weakmap-get-or-insert\\10-real-world-example.js"
+    ],
+    "WeakMap.prototype.has": [
+      "weakmap-get-or-insert\\08-callback-throw.js",
+      "symbols-in-weak-collections\\07-symbol-identity.js",
+      "symbols-in-weak-collections\\08-delete.js",
+      "weakmap\\02-has.js",
+      "weakmap\\03-delete.js",
+      "weakmap-get-or-insert\\03-undefined-is-existing.js"
+    ],
+    "Array.prototype.join": [
+      "ecmascript-learning\\error-cause\\08-format-chain.js",
+      "arguments-object\\05-spread.js",
+      "array-basics\\01-push-pop.js",
+      "array-basics\\02-shift-unshift.js",
+      "array-basics\\03-slice.js",
+      "array-basics\\04-negative-slice.js",
+      "array-basics\\05-splice-removed.js",
+      "array-basics\\06-numeric-sort.js",
+      "array-basics\\08-truncate.js",
+      "array-basics\\10-real-world-example.js",
+      "array-buffer\\02-zero-initialized.js",
+      "array-copy-within\\01-copy-suffix.js",
+      "array-copy-within\\02-end.js",
+      "array-copy-within\\03-overlap.js",
+      "array-copy-within\\04-negative-target.js",
+      "array-copy-within\\05-negative-source.js",
+      "array-copy-within\\10-real-world-example.js",
+      "array-fill\\01-all.js",
+      "array-fill\\02-start.js",
+      "array-fill\\03-exclusive-end.js",
+      "array-fill\\04-negative-start.js",
+      "array-fill\\05-empty-range.js",
+      "array-find-index\\05-delete-record.js",
+      "array-from\\01-string.js",
+      "array-from\\02-set.js",
+      "array-from\\03-map-keys.js",
+      "array-from\\04-array-like.js",
+      "array-from\\05-mapping-callback.js",
+      "array-from\\06-sequence.js",
+      "array-from\\07-range.js",
+      "array-from\\08-deduplicate.js",
+      "array-from\\10-real-world-example.js",
+      "array-index-of\\10-real-world-example.js",
+      "array-iterators\\01-keys.js",
+      "array-iterators\\02-values.js",
+      "array-iterators\\05-sparse-keys.js",
+      "array-iterators\\07-live-array.js",
+      "array-iterators\\10-real-world-example.js",
+      "array-of\\02-multiple-values.js",
+      "array-reduce-right\\07-indexes.js",
+      "array-spread\\01-copy.js",
+      "array-spread\\02-merge.js",
+      "array-spread\\03-insert.js",
+      "array-spread\\05-string.js",
+      "array-spread\\06-set.js",
+      "array-spread\\09-conditional-composition.js",
+      "arrow-functions\\06-array-map.js",
+      "arrow-functions\\07-array-filter.js",
+      "async-generator-interaction\\05-delegate-sync.js",
+      "async-generator-interaction\\06-delegate-async.js",
+      "async-generator-interaction\\10-real-world-example.js",
+      "collection-iteration\\01-map-keys.js",
+      "collection-iteration\\02-map-values.js",
+      "collection-iteration\\06-set-keys-values.js",
+      "collection-iteration\\10-real-world-example.js",
+      "const\\04-array-mutation.js",
+      "data-view\\03-uint16-big-endian.js",
+      "data-view\\04-little-endian.js",
+      "ecmascript-learning\\array-find-last-index\\06-remove-last.js",
+      "ecmascript-learning\\array-to-reversed\\01-basic.js",
+      "ecmascript-learning\\array-to-reversed\\02-original-unchanged.js",
+      "ecmascript-learning\\array-to-reversed\\03-strings.js",
+      "ecmascript-learning\\array-to-reversed\\04-objects.js",
+      "ecmascript-learning\\array-to-reversed\\06-chain.js",
+      "ecmascript-learning\\array-to-reversed\\07-history.js",
+      "ecmascript-learning\\array-to-reversed\\08-compare-reverse.js",
+      "ecmascript-learning\\array-to-reversed\\10-real-world-example.js",
+      "ecmascript-learning\\array-to-sorted\\01-numbers.js",
+      "ecmascript-learning\\array-to-sorted\\02-original-unchanged.js",
+      "ecmascript-learning\\array-to-sorted\\03-descending.js",
+      "ecmascript-learning\\array-to-sorted\\04-strings.js",
+      "ecmascript-learning\\array-to-sorted\\05-objects.js",
+      "ecmascript-learning\\array-to-sorted\\07-multi-field.js",
+      "ecmascript-learning\\array-to-sorted\\08-chaining.js",
+      "ecmascript-learning\\array-to-sorted\\09-sort-vs-tosorted.js",
+      "ecmascript-learning\\array-to-sorted\\10-real-world-example.js",
+      "ecmascript-learning\\array-to-spliced\\06-original-unchanged.js",
+      "ecmascript-learning\\array-to-spliced\\09-compare-splice.js",
+      "ecmascript-learning\\array-to-spliced\\10-real-world-example.js",
+      "ecmascript-learning\\array-with\\01-basic.js",
+      "ecmascript-learning\\array-with\\02-negative-index.js",
+      "ecmascript-learning\\array-with\\03-first.js",
+      "ecmascript-learning\\array-with\\04-original-unchanged.js",
+      "ecmascript-learning\\array-with\\07-dynamic-index.js",
+      "ecmascript-learning\\array-with\\08-chain.js",
+      "ecmascript-learning\\callback-functions\\04-array-callback.js",
+      "ecmascript-learning\\for-await-of\\10-real-world-example.js",
+      "ecmascript-learning\\higher-order-functions\\03-map.js",
+      "ecmascript-learning\\higher-order-functions\\04-filter.js",
+      "ecmascript-learning\\higher-order-functions\\06-predicate-factory.js",
+      "ecmascript-learning\\modern-closures\\07-loop-let.js",
+      "ecmascript-learning\\ternary-operator\\08-array-map.js",
+      "float16\\09-little-endian.js",
+      "for-in\\08-compare-object-keys.js",
+      "for-in-order\\01-integer-keys.js",
+      "for-in-order\\02-string-insertion.js",
+      "for-in-order\\03-mixed.js",
+      "for-in-order\\04-prototype-after-own.js",
+      "for-in-order\\05-shadow-duplicate.js",
+      "for-in-order\\06-symbols-excluded.js",
+      "for-in-order\\08-delete-reinsert.js",
+      "for-in-order\\09-numeric-looking-strings.js",
+      "for-in-order\\10-real-world-example.js",
+      "function\\anonymous-function.js",
+      "function\\arrow-function.js",
+      "function-apply\\07-append.js",
+      "function-bind\\10-real-world-example.js",
+      "generator-interaction\\06-delegate-array.js",
+      "generator-interaction\\07-delegate-return.js",
+      "generator-interaction\\10-real-world-example.js",
+      "iterator-helpers\\07-foreach.js",
+      "iterators\\05-custom-iterable.js",
+      "iterators\\07-spread-integration.js",
+      "iterators\\09-resettable-iterable.js",
+      "json-parse-source\\08-array-primitives.js",
+      "labelled-statements\\05-skip-row.js",
+      "let\\07-array-reference.js",
+      "map\\07-map-to-array.js",
+      "map-group-by\\09-insertion-order.js",
+      "number-parsing\\09-callback-radix.js",
+      "object-assign\\08-array-target.js",
+      "parameter-destructuring\\08-callback.js",
+      "promise-try\\05-synchronous-invocation.js",
+      "proxy\\10-real-world-example.js",
+      "regexp-duplicate-names\\04-global-alternatives.js",
+      "set\\01-create.js",
+      "set\\04-delete.js",
+      "set\\05-array-dedup.js",
+      "set\\07-union.js",
+      "set\\08-intersection.js",
+      "set\\09-difference.js",
+      "set\\10-real-world-example.js",
+      "set-methods\\01-union.js",
+      "set-methods\\02-intersection.js",
+      "set-methods\\03-difference.js",
+      "set-methods\\04-symmetric-difference.js",
+      "set-methods\\09-map-set-like.js",
+      "set-methods\\10-real-world-example.js",
+      "spread-operator\\01-copy-array.js",
+      "spread-operator\\02-merge-arrays.js",
+      "spread-operator\\07-spread-string.js",
+      "spread-operator\\08-insert-array.js",
+      "stable-sort\\01-equal-keys.js",
+      "stable-sort\\02-mixed-keys.js",
+      "stable-sort\\03-zero-comparator.js",
+      "stable-sort\\04-descending-ties.js",
+      "stable-sort\\06-copy-sorting.js",
+      "stable-sort\\07-tosorted-stable.js",
+      "stable-sort\\08-secondary-key.js",
+      "stable-sort\\10-real-world-example.js",
+      "string-ends-with\\09-list-filter.js",
+      "string-includes\\08-search-filter.js",
+      "string-match-all\\01-all-matches.js",
+      "string-match-all\\02-captures.js",
+      "string-match-all\\03-indexes.js",
+      "switch\\05-fallthrough.js",
+      "symbol-hooks\\09-matchall.js",
+      "template-literals\\07-array-format.js",
+      "typed-arrays\\01-creation.js"
+    ],
+    "Array.prototype.map": [
+      "ecmascript-learning\\promise-all-settled\\09-retry-candidates.js",
+      "array-flat\\07-order-items.js",
+      "array-flat\\10-real-world-example.js",
+      "array-flat-map\\08-map-flat-equivalence.js",
+      "array-from\\10-real-world-example.js",
+      "arrow-functions\\06-array-map.js",
+      "arrow-functions\\10-real-world-example.js",
+      "ecmascript-learning\\array-to-reversed\\04-objects.js",
+      "ecmascript-learning\\array-to-reversed\\06-chain.js",
+      "ecmascript-learning\\array-to-sorted\\05-objects.js",
+      "ecmascript-learning\\array-to-sorted\\07-multi-field.js",
+      "ecmascript-learning\\array-to-sorted\\08-chaining.js",
+      "ecmascript-learning\\array-to-sorted\\10-real-world-example.js",
+      "ecmascript-learning\\callback-functions\\04-array-callback.js",
+      "ecmascript-learning\\higher-order-functions\\03-map.js",
+      "ecmascript-learning\\lexical-this\\09-bind-vs-arrow.js",
+      "ecmascript-learning\\modern-closures\\07-loop-let.js",
+      "ecmascript-learning\\promise-all\\08-map-to-promises.js",
+      "ecmascript-learning\\promise-all\\09-aggregate-total.js",
+      "ecmascript-learning\\ternary-operator\\08-array-map.js",
+      "function\\anonymous-function.js",
+      "function\\arrow-function.js",
+      "function-bind\\10-real-world-example.js",
+      "map\\10-real-world-example.js",
+      "number-parsing\\09-callback-radix.js",
+      "object-from-entries\\03-transform-values.js",
+      "object-from-entries\\05-rename-keys.js",
+      "object-property-shorthand\\09-array-map.js",
+      "parameter-destructuring\\08-callback.js",
+      "regexp-duplicate-names\\04-global-alternatives.js",
+      "regexp-match-indices\\09-all-offsets.js",
+      "stable-sort\\01-equal-keys.js",
+      "stable-sort\\02-mixed-keys.js",
+      "stable-sort\\04-descending-ties.js",
+      "stable-sort\\07-tosorted-stable.js",
+      "stable-sort\\08-secondary-key.js",
+      "stable-sort\\10-real-world-example.js",
+      "string-match-all\\01-all-matches.js",
+      "string-match-all\\02-captures.js",
+      "string-match-all\\03-indexes.js",
+      "string-match-all\\10-real-world-example.js"
+    ],
+    "ValidationError.prototype.toString": [
+      "error-types\\09-custom-error.js"
+    ],
+    "Array.prototype.reduce": [
+      "arguments-object\\04-convert.js",
+      "arrow-functions\\10-real-world-example.js",
+      "ecmascript-learning\\higher-order-functions\\05-reduce.js",
+      "ecmascript-learning\\modern-closures\\10-real-world-example.js",
+      "hashbang\\10-real-world-example.js",
+      "string-match-all\\10-real-world-example.js",
+      "template-literals\\09-nested-expression.js"
+    ],
+    "Array.prototype.at": [
+      "array-at\\01-positive-index.js",
+      "array-at\\02-negative-index.js",
+      "array-at\\03-second-last.js",
+      "array-at\\04-zero-index.js",
+      "array-at\\05-out-of-range.js",
+      "array-at\\06-empty-array.js",
+      "array-at\\08-dynamic-index.js",
+      "array-at\\09-readability.js",
+      "array-at\\10-real-world-example.js"
+    ],
+    "String.prototype.at": [
+      "array-at\\07-string-at.js"
+    ],
+    "Array.prototype.pop": [
+      "array-basics\\01-push-pop.js"
+    ],
+    "Array.prototype.unshift": [
+      "array-basics\\02-shift-unshift.js"
+    ],
+    "Array.prototype.shift": [
+      "array-basics\\02-shift-unshift.js",
+      "array-basics\\10-real-world-example.js"
+    ],
+    "Array.prototype.slice": [
+      "array-basics\\03-slice.js",
+      "array-basics\\04-negative-slice.js",
+      "array-basics\\09-shallow-slice.js",
+      "array-copy-within\\10-real-world-example.js",
+      "array-spread\\03-insert.js",
+      "spread-operator\\08-insert-array.js"
+    ],
+    "Array.prototype.splice": [
+      "array-basics\\05-splice-removed.js",
+      "array-find-index\\05-delete-record.js",
+      "array-index-of\\10-real-world-example.js",
+      "ecmascript-learning\\array-find-last-index\\06-remove-last.js",
+      "ecmascript-learning\\array-to-spliced\\09-compare-splice.js"
+    ],
+    "Array.prototype.sort": [
+      "array-basics\\06-numeric-sort.js",
+      "ecmascript-learning\\array-to-sorted\\09-sort-vs-tosorted.js",
+      "stable-sort\\01-equal-keys.js",
+      "stable-sort\\02-mixed-keys.js",
+      "stable-sort\\03-zero-comparator.js",
+      "stable-sort\\04-descending-ties.js",
+      "stable-sort\\05-mutation.js",
+      "stable-sort\\06-copy-sorting.js",
+      "stable-sort\\08-secondary-key.js",
+      "stable-sort\\09-empty.js",
+      "stable-sort\\10-real-world-example.js"
+    ],
+    "ArrayBuffer.prototype.slice": [
+      "array-buffer\\05-slice-copy.js"
+    ],
+    "Uint8Array.prototype.set": [
+      "array-buffer\\10-real-world-example.js",
+      "array-buffer-transfer\\01-transfer-bytes.js",
+      "array-buffer-transfer\\05-truncate.js",
+      "array-buffer-transfer\\10-real-world-example.js",
+      "growable-shared-array-buffer\\05-new-bytes-zero.js",
+      "resizable-array-buffer\\03-zero-new-bytes.js",
+      "resizable-array-buffer\\10-real-world-example.js",
+      "typed-arrays\\07-set.js"
+    ],
+    "Uint8Array.prototype.join": [
+      "array-buffer\\10-real-world-example.js",
+      "array-buffer-transfer\\01-transfer-bytes.js",
+      "array-buffer-transfer\\04-zero-extension.js",
+      "array-buffer-transfer\\05-truncate.js",
+      "growable-shared-array-buffer\\05-new-bytes-zero.js",
+      "resizable-array-buffer\\03-zero-new-bytes.js",
+      "resizable-array-buffer\\10-real-world-example.js",
+      "typed-array-modern-methods\\05-tosorted.js",
+      "typed-array-modern-methods\\06-toreversed.js",
+      "typed-array-modern-methods\\07-with.js",
+      "typed-array-modern-methods\\08-unchanged.js",
+      "typed-array-modern-methods\\10-real-world-example.js",
+      "typed-arrays\\02-width-coercion.js",
+      "typed-arrays\\07-set.js",
+      "typed-arrays\\08-subarray-shared.js",
+      "uint8array-base64\\01-decode.js",
+      "uint8array-base64\\06-whitespace.js",
+      "uint8array-base64\\08-existing-destination.js",
+      "uint8array-base64\\10-real-world-example.js",
+      "uint8array-hex\\01-decode.js",
+      "uint8array-hex\\07-existing-destination.js",
+      "uint8array-hex\\10-real-world-example.js"
+    ],
+    "ArrayBuffer.prototype.transferToFixedLength": [
+      "array-buffer-transfer\\07-fixed-destination.js",
+      "array-buffer-transfer\\10-real-world-example.js"
+    ],
+    "Array.prototype.copyWithin": [
+      "array-copy-within\\01-copy-suffix.js",
+      "array-copy-within\\02-end.js",
+      "array-copy-within\\03-overlap.js",
+      "array-copy-within\\04-negative-target.js",
+      "array-copy-within\\05-negative-source.js",
+      "array-copy-within\\06-same-array.js",
+      "array-copy-within\\07-length.js",
+      "array-copy-within\\08-empty.js",
+      "array-copy-within\\09-holes-copied.js",
+      "array-copy-within\\10-real-world-example.js"
+    ],
+    "Array.prototype.fill": [
+      "array-fill\\01-all.js",
+      "array-fill\\02-start.js",
+      "array-fill\\03-exclusive-end.js",
+      "array-fill\\04-negative-start.js",
+      "array-fill\\05-empty-range.js",
+      "array-fill\\06-same-array.js",
+      "array-fill\\07-empty-array.js",
+      "array-fill\\08-sparse.js",
+      "array-fill\\09-shared-reference.js"
+    ],
+    "Array.prototype.findIndex": [
+      "array-find-index\\01-number-index.js",
+      "array-find-index\\02-no-match.js",
+      "array-find-index\\03-object-index.js",
+      "array-find-index\\04-update-record.js",
+      "array-find-index\\05-delete-record.js",
+      "array-find-index\\06-complex-condition.js",
+      "array-find-index\\07-duplicate-values.js",
+      "array-find-index\\08-status-lookup.js",
+      "array-find-index\\09-safe-update.js",
+      "array-find-index\\10-real-world-example.js",
+      "ecmascript-learning\\array-find-last-index\\08-compare-find-index.js"
+    ],
+    "Array.prototype.flat": [
+      "array-flat\\01-default-depth.js",
+      "array-flat\\02-depth-two.js",
+      "array-flat\\03-infinity.js",
+      "array-flat\\04-no-nesting.js",
+      "array-flat\\05-empty-slots.js",
+      "array-flat\\06-grouped-values.js",
+      "array-flat\\07-order-items.js",
+      "array-flat\\08-depth-control.js",
+      "array-flat\\09-matrix-rows.js",
+      "array-flat\\10-real-world-example.js",
+      "array-flat-map\\08-map-flat-equivalence.js"
+    ],
+    "Array.prototype.flatMap": [
+      "array-flat-map\\01-basic-transform.js",
+      "array-flat-map\\02-return-single-values.js",
+      "array-flat-map\\03-filter-with-empty-array.js",
+      "array-flat-map\\04-split-sentences.js",
+      "array-flat-map\\05-one-level-only.js",
+      "array-flat-map\\06-expand-orders.js",
+      "array-flat-map\\07-normalize-tags.js",
+      "array-flat-map\\08-map-flat-equivalence.js",
+      "array-flat-map\\09-transform-records.js",
+      "array-flat-map\\10-real-world-example.js"
+    ],
+    "Map.prototype.keys": [
+      "array-from\\03-map-keys.js",
+      "collection-iteration\\01-map-keys.js",
+      "collection-iteration\\10-real-world-example.js",
+      "map\\07-map-to-array.js"
+    ],
+    "Array.prototype.includes": [
+      "array-includes\\01-basic.js",
+      "array-includes\\02-missing.js",
+      "array-includes\\03-start-index.js",
+      "array-includes\\04-negative-index.js",
+      "array-includes\\05-nan.js",
+      "array-includes\\06-string-values.js",
+      "array-includes\\07-validation.js",
+      "array-includes\\08-permission.js",
+      "array-includes\\09-object-reference.js",
+      "array-includes\\10-real-world-example.js",
+      "array-index-of\\08-nan.js"
+    ],
+    "Array.prototype.indexOf": [
+      "array-index-of\\01-first.js",
+      "array-index-of\\03-missing.js",
+      "array-index-of\\04-start.js",
+      "array-index-of\\05-negative-start.js",
+      "array-index-of\\07-types.js",
+      "array-index-of\\08-nan.js",
+      "array-index-of\\09-identity.js",
+      "array-index-of\\10-real-world-example.js"
+    ],
+    "Array.prototype.lastIndexOf": [
+      "array-index-of\\02-last.js",
+      "array-index-of\\06-backward-start.js"
+    ],
+    "Array.prototype.keys": [
+      "array-iterators\\01-keys.js",
+      "array-iterators\\05-sparse-keys.js"
+    ],
+    "Array.prototype.values": [
+      "array-iterators\\02-values.js",
+      "array-iterators\\04-next.js",
+      "array-iterators\\06-sparse-values.js",
+      "array-iterators\\07-live-array.js",
+      "array-iterators\\08-iterator-itself.js"
+    ],
+    "Array.prototype.entries": [
+      "array-iterators\\03-entries.js",
+      "array-iterators\\09-empty.js",
+      "array-iterators\\10-real-world-example.js",
+      "for-of\\06-array-entries.js"
+    ],
+    "Array.prototype.filter": [
+      "arrow-functions\\07-array-filter.js",
+      "arrow-functions\\10-real-world-example.js",
+      "ecmascript-learning\\array-find-last\\08-filter-difference.js",
+      "ecmascript-learning\\higher-order-functions\\04-filter.js",
+      "ecmascript-learning\\higher-order-functions\\06-predicate-factory.js",
+      "ecmascript-learning\\logical-operators\\08-falsy-values.js",
+      "set\\08-intersection.js",
+      "set\\09-difference.js",
+      "string-ends-with\\09-list-filter.js",
+      "string-includes\\08-search-filter.js"
+    ],
+    "Object.prototype.labels": [
+      "arrow-functions\\08-lexical-this.js",
+      "ecmascript-learning\\lexical-this\\03-map-callback.js"
+    ],
+    "Object.prototype.load": [
+      "async\\05-async-method.js",
+      "method-shorthand\\05-async-method.js"
+    ],
+    "BigInt.prototype.toString": [
+      "bigint\\08-safe-integer.js",
+      "numeric-separators\\05-bigint.js"
+    ],
+    "DataView.prototype.setBigInt64": [
+      "bigint-typed-arrays\\08-dataview-signed.js"
+    ],
+    "DataView.prototype.getBigInt64": [
+      "bigint-typed-arrays\\08-dataview-signed.js"
+    ],
+    "DataView.prototype.setBigUint64": [
+      "bigint-typed-arrays\\09-dataview-unsigned.js"
+    ],
+    "DataView.prototype.getBigUint64": [
+      "bigint-typed-arrays\\09-dataview-unsigned.js"
+    ],
+    "Counter.prototype.read": [
+      "class-fields\\03-private-field.js",
+      "class-fields\\05-private-method.js"
+    ],
+    "Counter.prototype.run": [
+      "class-fields\\06-private-accessors.js"
+    ],
+    "Dog.prototype.speak": [
+      "class-inheritance\\01-extends.js"
+    ],
+    "B.prototype.read": [
+      "class-inheritance\\03-override.js",
+      "class-inheritance\\04-super-method.js"
+    ],
+    "List.prototype.total": [
+      "class-inheritance\\07-array-subclass.js"
+    ],
+    "AuditService.prototype.format": [
+      "class-inheritance\\10-real-world-example.js"
+    ],
+    "Counter.prototype.inc": [
+      "classes\\02-method.js",
+      "weakmap\\06-class-private-data.js"
+    ],
+    "Order.prototype.summary": [
+      "classes\\10-real-world-example.js"
+    ],
+    "Map.prototype.values": [
+      "collection-iteration\\02-map-values.js"
+    ],
+    "Map.prototype.entries": [
+      "collection-iteration\\03-map-entries.js"
+    ],
+    "Map.prototype.forEach": [
+      "collection-iteration\\04-map-foreach.js"
+    ],
+    "Map.prototype.clear": [
+      "collection-iteration\\05-map-clear.js"
+    ],
+    "Set.prototype.keys": [
+      "collection-iteration\\06-set-keys-values.js"
+    ],
+    "Set.prototype.values": [
+      "collection-iteration\\06-set-keys-values.js"
+    ],
+    "Set.prototype.entries": [
+      "collection-iteration\\07-set-entries.js"
+    ],
+    "Set.prototype.forEach": [
+      "collection-iteration\\08-set-foreach.js"
+    ],
+    "Set.prototype.clear": [
+      "collection-iteration\\09-set-clear.js"
+    ],
+    "Map.prototype.delete": [
+      "collection-iteration\\10-real-world-example.js",
+      "map\\03-delete.js"
+    ],
+    "Map.prototype.set": [
+      "collection-iteration\\10-real-world-example.js",
+      "ecmascript-learning\\modern-closures\\08-memoization.js",
+      "ecmascript-learning\\weak-references\\07-cache-shape.js",
+      "ecmascript-learning\\weak-references\\08-weakmap-vs-map.js",
+      "ecmascript-learning\\weak-references\\10-real-world-example.js",
+      "map\\01-set-get.js",
+      "map\\08-frequency.js",
+      "map\\09-cache.js",
+      "map-get-or-insert\\02-retain-existing.js",
+      "map-get-or-insert\\03-undefined-is-existing.js",
+      "map-get-or-insert\\05-lazy-callback.js"
+    ],
+    "Array.prototype.forEach": [
+      "computed-property-names\\04-loop-build.js"
+    ],
+    "DataView.prototype.setUint8": [
+      "data-view\\01-uint8.js",
+      "data-view\\10-real-world-example.js"
+    ],
+    "DataView.prototype.getUint8": [
+      "data-view\\01-uint8.js",
+      "data-view\\10-real-world-example.js"
+    ],
+    "DataView.prototype.setInt8": [
+      "data-view\\02-int8.js"
+    ],
+    "DataView.prototype.getInt8": [
+      "data-view\\02-int8.js"
+    ],
+    "DataView.prototype.setUint16": [
+      "data-view\\03-uint16-big-endian.js",
+      "data-view\\04-little-endian.js",
+      "data-view\\08-unaligned-access.js",
+      "shared-array-buffer\\08-dataview.js"
+    ],
+    "DataView.prototype.setInt16": [
+      "data-view\\05-int16.js"
+    ],
+    "DataView.prototype.getInt16": [
+      "data-view\\05-int16.js"
+    ],
+    "DataView.prototype.setInt32": [
+      "data-view\\06-int32-uint32.js"
+    ],
+    "DataView.prototype.getInt32": [
+      "data-view\\06-int32-uint32.js"
+    ],
+    "DataView.prototype.getUint32": [
+      "data-view\\06-int32-uint32.js",
+      "data-view\\10-real-world-example.js"
+    ],
+    "DataView.prototype.setFloat32": [
+      "data-view\\07-floats.js"
+    ],
+    "DataView.prototype.setFloat64": [
+      "data-view\\07-floats.js"
+    ],
+    "DataView.prototype.getFloat32": [
+      "data-view\\07-floats.js"
+    ],
+    "DataView.prototype.getFloat64": [
+      "data-view\\07-floats.js"
+    ],
+    "DataView.prototype.setUint32": [
+      "data-view\\10-real-world-example.js"
+    ],
+    "Date.prototype.toISOString": [
+      "date\\01-iso.js",
+      "date\\02-epoch.js",
+      "date\\03-utc-factory.js",
+      "date\\08-update.js"
+    ],
+    "Date.prototype.getUTCFullYear": [
+      "date\\04-utc-fields.js"
+    ],
+    "Date.prototype.getUTCMonth": [
+      "date\\04-utc-fields.js"
+    ],
+    "Date.prototype.getUTCDate": [
+      "date\\04-utc-fields.js",
+      "date\\08-update.js"
+    ],
+    "Date.prototype.getUTCHours": [
+      "date\\04-utc-fields.js"
+    ],
+    "Date.prototype.getTime": [
+      "date\\06-invalid.js"
+    ],
+    "Date.prototype.setUTCDate": [
+      "date\\08-update.js"
+    ],
+    "Date.prototype.toJSON": [
+      "date\\09-json.js"
+    ],
+    "Date.prototype.getHours": [
+      "date\\10-real-world-example.js"
+    ],
+    "Date.prototype.toLocaleString": [
+      "date\\10-real-world-example.js"
+    ],
+    "Array.prototype.findLastIndex": [
+      "ecmascript-learning\\array-find-last-index\\01-number.js",
+      "ecmascript-learning\\array-find-last-index\\02-no-match.js",
+      "ecmascript-learning\\array-find-last-index\\03-object.js",
+      "ecmascript-learning\\array-find-last-index\\04-duplicates.js",
+      "ecmascript-learning\\array-find-last-index\\05-update-last.js",
+      "ecmascript-learning\\array-find-last-index\\06-remove-last.js",
+      "ecmascript-learning\\array-find-last-index\\07-index-callback.js",
+      "ecmascript-learning\\array-find-last-index\\08-compare-find-index.js",
+      "ecmascript-learning\\array-find-last-index\\09-history.js",
+      "ecmascript-learning\\array-find-last-index\\10-real-world-example.js"
+    ],
+    "Array.prototype.toReversed": [
+      "ecmascript-learning\\array-to-reversed\\01-basic.js",
+      "ecmascript-learning\\array-to-reversed\\02-original-unchanged.js",
+      "ecmascript-learning\\array-to-reversed\\03-strings.js",
+      "ecmascript-learning\\array-to-reversed\\04-objects.js",
+      "ecmascript-learning\\array-to-reversed\\05-new-array.js",
+      "ecmascript-learning\\array-to-reversed\\06-chain.js",
+      "ecmascript-learning\\array-to-reversed\\07-history.js",
+      "ecmascript-learning\\array-to-reversed\\08-compare-reverse.js",
+      "ecmascript-learning\\array-to-reversed\\09-empty.js",
+      "ecmascript-learning\\array-to-reversed\\10-real-world-example.js"
+    ],
+    "Array.prototype.reverse": [
+      "ecmascript-learning\\array-to-reversed\\08-compare-reverse.js"
+    ],
+    "Array.prototype.toSorted": [
+      "ecmascript-learning\\array-to-sorted\\01-numbers.js",
+      "ecmascript-learning\\array-to-sorted\\02-original-unchanged.js",
+      "ecmascript-learning\\array-to-sorted\\03-descending.js",
+      "ecmascript-learning\\array-to-sorted\\04-strings.js",
+      "ecmascript-learning\\array-to-sorted\\05-objects.js",
+      "ecmascript-learning\\array-to-sorted\\06-copy-semantics.js",
+      "ecmascript-learning\\array-to-sorted\\07-multi-field.js",
+      "ecmascript-learning\\array-to-sorted\\08-chaining.js",
+      "ecmascript-learning\\array-to-sorted\\09-sort-vs-tosorted.js",
+      "ecmascript-learning\\array-to-sorted\\10-real-world-example.js",
+      "stable-sort\\07-tosorted-stable.js"
+    ],
+    "Array.prototype.toSpliced": [
+      "ecmascript-learning\\array-to-spliced\\01-delete.js",
+      "ecmascript-learning\\array-to-spliced\\02-insert.js",
+      "ecmascript-learning\\array-to-spliced\\03-replace.js",
+      "ecmascript-learning\\array-to-spliced\\04-multiple-insert.js",
+      "ecmascript-learning\\array-to-spliced\\05-negative-start.js",
+      "ecmascript-learning\\array-to-spliced\\06-original-unchanged.js",
+      "ecmascript-learning\\array-to-spliced\\07-zero-delete.js",
+      "ecmascript-learning\\array-to-spliced\\08-object-records.js",
+      "ecmascript-learning\\array-to-spliced\\09-compare-splice.js",
+      "ecmascript-learning\\array-to-spliced\\10-real-world-example.js"
+    ],
+    "Object.prototype.read": [
+      "ecmascript-learning\\lexical-this\\01-arrow-captures-this.js",
+      "ecmascript-learning\\lexical-this\\02-normal-function-different.js",
+      "ecmascript-learning\\lexical-this\\07-object-method-needed.js",
+      "method-shorthand\\06-multiple-methods.js",
+      "method-shorthand\\08-method-vs-arrow.js"
+    ],
+    "Object.prototype.run": [
+      "ecmascript-learning\\lexical-this\\04-timer.js",
+      "ecmascript-learning\\lexical-this\\05-nested-arrow.js",
+      "ecmascript-learning\\lexical-this\\09-bind-vs-arrow.js",
+      "enhanced-object-literals\\06-dynamic-method-name.js",
+      "function-call\\06-arrow-receiver.js",
+      "method-shorthand\\04-computed-method.js"
+    ],
+    "OrderService.prototype.format": [
+      "ecmascript-learning\\lexical-this\\10-real-world-example.js"
+    ],
+    "Map.prototype.get": [
+      "ecmascript-learning\\modern-closures\\08-memoization.js",
+      "ecmascript-learning\\weak-ref\\05-cache-entry.js",
+      "ecmascript-learning\\weak-references\\07-cache-shape.js",
+      "ecmascript-learning\\weak-references\\08-weakmap-vs-map.js",
+      "ecmascript-learning\\weak-references\\10-real-world-example.js",
+      "map\\01-set-get.js",
+      "map\\04-object-key.js",
+      "map\\08-frequency.js",
+      "map\\09-cache.js",
+      "map\\10-real-world-example.js",
+      "map-get-or-insert\\01-insert-default.js",
+      "map-get-or-insert\\07-separate-keys.js",
+      "map-get-or-insert\\10-real-world-example.js",
+      "object-entries\\05-to-map.js"
+    ],
+    "WeakRef.prototype.deref": [
+      "ecmascript-learning\\weak-ref\\02-deref.js",
+      "ecmascript-learning\\weak-ref\\03-optional-deref.js",
+      "ecmascript-learning\\weak-ref\\04-multiple-refs.js",
+      "ecmascript-learning\\weak-ref\\06-strong-reference-still-present.js",
+      "ecmascript-learning\\weak-ref\\09-compare-weakmap.js",
+      "ecmascript-learning\\weak-references\\04-weakref-create.js",
+      "ecmascript-learning\\weak-references\\05-deref-while-strong.js",
+      "ecmascript-learning\\weak-references\\06-no-gc-assumption.js",
+      "symbols-in-weak-collections\\03-weakref-symbol.js"
+    ],
+    "WeakMap.prototype.get": [
+      "ecmascript-learning\\weak-ref\\09-compare-weakmap.js",
+      "ecmascript-learning\\weak-references\\02-weakmap-metadata.js",
+      "ecmascript-learning\\weak-references\\08-weakmap-vs-map.js",
+      "symbols-in-weak-collections\\01-weakmap-key.js",
+      "symbols-in-weak-collections\\10-real-world-example.js",
+      "weakmap\\01-set-get.js",
+      "weakmap\\04-private-metadata.js",
+      "weakmap\\05-multiple-objects.js",
+      "weakmap\\06-class-private-data.js",
+      "weakmap\\07-object-identity.js",
+      "weakmap\\09-metadata-helper.js",
+      "weakmap\\10-real-world-example.js",
+      "weakmap-get-or-insert\\01-insert-default.js",
+      "weakmap-get-or-insert\\07-separate-keys.js",
+      "weakmap-get-or-insert\\10-real-world-example.js"
+    ],
+    "WeakCache.prototype.set": [
+      "ecmascript-learning\\weak-ref\\10-real-world-example.js"
+    ],
+    "WeakCache.prototype.get": [
+      "ecmascript-learning\\weak-ref\\10-real-world-example.js"
+    ],
+    "WeakMap.prototype.set": [
+      "ecmascript-learning\\weak-references\\02-weakmap-metadata.js",
+      "ecmascript-learning\\weak-references\\08-weakmap-vs-map.js",
+      "weakmap\\01-set-get.js",
+      "weakmap\\02-has.js",
+      "weakmap\\03-delete.js",
+      "weakmap\\04-private-metadata.js",
+      "weakmap\\05-multiple-objects.js",
+      "weakmap\\06-class-private-data.js",
+      "weakmap\\07-object-identity.js",
+      "weakmap\\08-no-enumeration.js",
+      "weakmap\\09-metadata-helper.js",
+      "weakmap\\10-real-world-example.js",
+      "weakmap-get-or-insert\\02-retain-existing.js",
+      "weakmap-get-or-insert\\03-undefined-is-existing.js",
+      "weakmap-get-or-insert\\05-lazy-callback.js"
+    ],
+    "WeakSet.prototype.add": [
+      "ecmascript-learning\\weak-references\\03-weakset-marker.js",
+      "weakset\\01-add-has.js",
+      "weakset\\02-delete.js",
+      "weakset\\03-identity.js",
+      "weakset\\04-processed-marker.js",
+      "weakset\\05-multiple-objects.js",
+      "weakset\\06-no-size.js",
+      "weakset\\08-guard-duplicate.js",
+      "weakset\\09-tree-visited.js",
+      "weakset\\10-real-world-example.js"
+    ],
+    "WeakSet.prototype.has": [
+      "ecmascript-learning\\weak-references\\03-weakset-marker.js",
+      "symbols-in-weak-collections\\02-weakset-member.js",
+      "weakset\\01-add-has.js",
+      "weakset\\02-delete.js",
+      "weakset\\03-identity.js",
+      "weakset\\04-processed-marker.js",
+      "weakset\\05-multiple-objects.js",
+      "weakset\\08-guard-duplicate.js",
+      "weakset\\09-tree-visited.js",
+      "weakset\\10-real-world-example.js"
+    ],
+    "FinalizationRegistry.prototype.unregister": [
+      "ecmascript-learning\\weak-references\\09-supporting-finalization-concept.js",
+      "finalization-registry\\03-unregister-token.js",
+      "finalization-registry\\04-unknown-token.js",
+      "finalization-registry\\05-one-shot-unregister.js",
+      "finalization-registry\\06-multiple-registrations-token.js",
+      "finalization-registry\\10-real-world-example.js",
+      "symbols-in-weak-collections\\09-registry-target.js"
+    ],
+    "Object.prototype.add": [
+      "enhanced-object-literals\\02-method-shorthand.js",
+      "method-shorthand\\02-parameters.js",
+      "trailing-commas\\06-method.js"
+    ],
+    "Object.prototype.save": [
+      "enhanced-object-literals\\07-concise-service.js",
+      "method-shorthand\\07-service-object.js"
+    ],
+    "Object.prototype.find": [
+      "enhanced-object-literals\\07-concise-service.js",
+      "method-shorthand\\07-service-object.js"
+    ],
+    "Object.prototype.describe": [
+      "enhanced-object-literals\\09-combined-features.js"
+    ],
+    "Object.prototype.sum": [
+      "eval\\10-real-world-example.js"
+    ],
+    "DataView.prototype.setFloat16": [
+      "float16\\08-dataview.js",
+      "float16\\09-little-endian.js"
+    ],
+    "DataView.prototype.getFloat16": [
+      "float16\\08-dataview.js"
+    ],
+    "Float16Array.prototype.reduce": [
+      "float16\\10-real-world-example.js"
+    ],
+    "User.prototype.describe": [
+      "function\\constructor-function.js"
+    ],
+    "Object.prototype.make": [
+      "function-bind\\09-arrow-unchanged.js"
+    ],
+    "Iterator.prototype.toArray": [
+      "iterator-helpers\\01-from-map.js",
+      "iterator-helpers\\02-filter.js"
+    ],
+    "Iterator.prototype.map": [
+      "iterator-helpers\\01-from-map.js",
+      "iterator-helpers\\09-lazy-consumption.js"
+    ],
+    "Iterator.prototype.filter": [
+      "iterator-helpers\\02-filter.js",
+      "iterator-helpers\\10-real-world-example.js"
+    ],
+    "Iterator.prototype.take": [
+      "iterator-helpers\\03-take.js",
+      "iterator-helpers\\09-lazy-consumption.js",
+      "iterator-helpers\\10-real-world-example.js"
+    ],
+    "Iterator.prototype.drop": [
+      "iterator-helpers\\04-drop.js"
+    ],
+    "Iterator.prototype.flatMap": [
+      "iterator-helpers\\05-flatmap.js"
+    ],
+    "Iterator.prototype.reduce": [
+      "iterator-helpers\\06-reduce.js"
+    ],
+    "Iterator.prototype.forEach": [
+      "iterator-helpers\\07-foreach.js"
+    ],
+    "Iterator.prototype.some": [
+      "iterator-helpers\\08-some-every-find.js"
+    ],
+    "Iterator.prototype.every": [
+      "iterator-helpers\\08-some-every-find.js"
+    ],
+    "Iterator.prototype.find": [
+      "iterator-helpers\\08-some-every-find.js"
+    ],
+    "String.prototype.toUpperCase": [
+      "logical-and-assignment\\08-function-result.js"
+    ],
+    "Map.prototype.getOrInsert": [
+      "map-get-or-insert\\01-insert-default.js",
+      "map-get-or-insert\\02-retain-existing.js",
+      "map-get-or-insert\\03-undefined-is-existing.js",
+      "map-get-or-insert\\07-separate-keys.js"
+    ],
+    "Object.prototype.greet": [
+      "method-shorthand\\01-basic.js",
+      "method-shorthand\\03-this.js"
+    ],
+    "Object.prototype.inc": [
+      "method-shorthand\\06-multiple-methods.js"
+    ],
+    "Object.prototype.quad": [
+      "method-shorthand\\09-chain-style.js"
+    ],
+    "Object.prototype.pay": [
+      "method-shorthand\\10-real-world-example.js"
+    ],
+    "Object.prototype.summary": [
+      "method-shorthand\\10-real-world-example.js",
+      "object-literal-prototype\\10-real-world-example.js"
+    ],
+    "Object.prototype.hasOwnProperty": [
+      "object-inspection\\07-ownership.js"
+    ],
+    "Object.prototype.propertyIsEnumerable": [
+      "object-inspection\\08-enumerability.js"
+    ],
+    "Array.prototype.every": [
+      "object-keys\\04-validation.js",
+      "string-includes\\09-multiple-keywords.js"
+    ],
+    "Set.prototype.has": [
+      "object-keys\\10-real-world-example.js",
+      "set\\03-has.js",
+      "set\\08-intersection.js",
+      "set\\09-difference.js"
+    ],
+    "Object.prototype.isPrototypeOf": [
+      "object-prototypes\\04-predicate.js"
+    ],
+    "Number.prototype.toString": [
+      "octal-literals\\05-convert.js",
+      "octal-literals\\09-modern-prefix.js"
+    ],
+    "Promise.prototype.then": [
+      "promises\\03-new-promise.js",
+      "promises\\04-delayed-result.js"
+    ],
+    "RegExp.prototype.test": [
+      "regexp-dot-all\\01-newline.js",
+      "regexp-dot-all\\02-without-flag.js",
+      "regexp-dot-all\\03-carriage-return.js",
+      "regexp-dot-all\\04-line-separator.js",
+      "regexp-dot-all\\05-paragraph-separator.js",
+      "regexp-dot-all\\06-ordinary-character.js",
+      "regexp-dot-all\\07-missing-character.js",
+      "regexp-dot-all\\08-multiple-lines.js",
+      "regexp-dot-all\\09-unicode-combined.js",
+      "regexp-dot-all\\10-real-world-example.js",
+      "regexp-escape\\01-dot-literal.js",
+      "regexp-escape\\02-plus-literal.js",
+      "regexp-escape\\03-parentheses.js",
+      "regexp-escape\\04-brackets.js",
+      "regexp-escape\\05-hyphen.js",
+      "regexp-escape\\06-slash.js",
+      "regexp-escape\\09-backslash.js",
+      "regexp-escape\\10-real-world-example.js",
+      "regexp-lookbehind\\01-positive.js",
+      "regexp-lookbehind\\02-missing-prefix.js",
+      "regexp-lookbehind\\03-negative.js",
+      "regexp-lookbehind\\04-negative-excluded.js",
+      "regexp-lookbehind\\05-word-prefix.js",
+      "regexp-lookbehind\\06-anchor-context.js",
+      "regexp-lookbehind\\07-case-insensitive.js",
+      "regexp-lookbehind\\08-alternate-prefix.js",
+      "regexp-lookbehind\\09-capture-preceding-digit.js",
+      "regexp-lookbehind\\10-real-world-example.js",
+      "regexp-modifiers\\01-scoped-ignore-case.js",
+      "regexp-modifiers\\02-outside-case-sensitive.js",
+      "regexp-modifiers\\03-disable-ignore-case.js",
+      "regexp-modifiers\\04-disabled-mismatch.js",
+      "regexp-modifiers\\05-scoped-dotall.js",
+      "regexp-modifiers\\06-outside-dotall.js",
+      "regexp-modifiers\\07-scoped-multiline.js",
+      "regexp-modifiers\\08-combined-flags.js",
+      "regexp-modifiers\\09-nested-modifier.js",
+      "regexp-modifiers\\10-real-world-example.js",
+      "regexp-named-groups\\03-backreference.js",
+      "regexp-named-groups\\04-different-repeated-word.js",
+      "regexp-unicode-properties\\01-letter.js",
+      "regexp-unicode-properties\\02-number.js",
+      "regexp-unicode-properties\\03-nonletter.js",
+      "regexp-unicode-properties\\04-script.js",
+      "regexp-unicode-properties\\05-emoji.js",
+      "regexp-unicode-properties\\06-ascii.js",
+      "regexp-unicode-properties\\07-nonascii.js",
+      "regexp-unicode-properties\\08-mark.js",
+      "regexp-unicode-properties\\09-separator.js",
+      "regexp-unicode-properties\\10-real-world-example.js",
+      "regexp-unicode-sets\\01-intersection.js",
+      "regexp-unicode-sets\\02-intersection-excludes.js",
+      "regexp-unicode-sets\\03-subtraction.js",
+      "regexp-unicode-sets\\04-vowel-excluded.js",
+      "regexp-unicode-sets\\05-string-disjunction.js",
+      "regexp-unicode-sets\\06-string-miss.js",
+      "regexp-unicode-sets\\07-emoji-sequence.js",
+      "regexp-unicode-sets\\10-real-world-example.js",
+      "regexp-unicode-sticky\\01-unicode-code-point.js",
+      "regexp-unicode-sticky\\02-code-unit-contrast.js",
+      "regexp-unicode-sticky\\03-unicode-escape.js",
+      "regexp-unicode-sticky\\04-sticky-start.js",
+      "regexp-unicode-sticky\\05-sticky-position.js",
+      "regexp-unicode-sticky\\06-sticky-failure-reset.js",
+      "regexp-unicode-sticky\\09-constructor-copy.js",
+      "regular-expressions\\01-literal.js",
+      "regular-expressions\\02-constructor.js",
+      "regular-expressions\\03-ignore-case.js",
+      "regular-expressions\\04-digits.js",
+      "regular-expressions\\05-quantifier.js",
+      "regular-expressions\\08-global-state.js",
+      "regular-expressions\\10-real-world-example.js",
+      "string-raw\\10-real-world-example.js"
+    ],
+    "RegExp.prototype.exec": [
+      "regexp-duplicate-names\\01-first-alternative.js",
+      "regexp-duplicate-names\\02-second-alternative.js",
+      "regexp-duplicate-names\\03-no-match.js",
+      "regexp-duplicate-names\\06-indices.js",
+      "regexp-duplicate-names\\07-numeric-captures.js",
+      "regexp-duplicate-names\\09-case-flag.js",
+      "regexp-duplicate-names\\10-real-world-example.js",
+      "regexp-match-indices\\01-whole-match.js",
+      "regexp-match-indices\\02-capture.js",
+      "regexp-match-indices\\03-named-group.js",
+      "regexp-match-indices\\05-without-flag.js",
+      "regexp-match-indices\\06-missing-capture.js",
+      "regexp-match-indices\\07-zero-length.js",
+      "regexp-match-indices\\08-utf16-offsets.js",
+      "regexp-match-indices\\10-real-world-example.js",
+      "regexp-named-groups\\01-named-value.js",
+      "regexp-named-groups\\02-multiple-groups.js",
+      "regexp-named-groups\\06-optional-capture.js",
+      "regexp-named-groups\\07-null-prototype-groups.js",
+      "regexp-named-groups\\08-numeric-access-still-works.js",
+      "regexp-named-groups\\09-no-match.js",
+      "regexp-named-groups\\10-real-world-example.js",
+      "regexp-unicode-sticky\\10-real-world-example.js",
+      "regular-expressions\\06-capture.js",
+      "regular-expressions\\07-lookahead.js"
+    ],
+    "String.prototype.replace": [
+      "regexp-duplicate-names\\05-replacement.js",
+      "regexp-named-groups\\05-replace-token.js",
+      "regular-expressions\\09-replacement.js",
+      "string-basics\\09-immutability.js",
+      "symbol-hooks\\07-replace.js"
+    ],
+    "String.prototype.slice": [
+      "regexp-match-indices\\10-real-world-example.js",
+      "string-basics\\04-slice.js"
+    ],
+    "Set.prototype.add": [
+      "set\\02-add.js"
+    ],
+    "Set.prototype.delete": [
+      "set\\04-delete.js"
+    ],
+    "Set.prototype.union": [
+      "set-methods\\01-union.js",
+      "set-methods\\08-original-unchanged.js"
+    ],
+    "Set.prototype.intersection": [
+      "set-methods\\02-intersection.js",
+      "set-methods\\09-map-set-like.js"
+    ],
+    "Set.prototype.difference": [
+      "set-methods\\03-difference.js",
+      "set-methods\\10-real-world-example.js"
+    ],
+    "Set.prototype.symmetricDifference": [
+      "set-methods\\04-symmetric-difference.js"
+    ],
+    "Set.prototype.isSubsetOf": [
+      "set-methods\\05-subset.js"
+    ],
+    "Set.prototype.isSupersetOf": [
+      "set-methods\\06-superset.js"
+    ],
+    "Set.prototype.isDisjointFrom": [
+      "set-methods\\07-disjoint.js"
+    ],
+    "Int32Array.prototype.join": [
+      "shared-array-buffer\\02-zeroes.js"
+    ],
+    "SharedArrayBuffer.prototype.slice": [
+      "shared-array-buffer\\05-copy-slice.js"
+    ],
+    "String.prototype.charAt": [
+      "string-basics\\01-char.js"
+    ],
+    "String.prototype.charCodeAt": [
+      "string-basics\\02-code-unit.js",
+      "unicode-strings\\09-code-unit-contrast.js"
+    ],
+    "String.prototype.substring": [
+      "string-basics\\03-substring.js"
+    ],
+    "String.prototype.indexOf": [
+      "string-basics\\05-indexes.js",
+      "string-basics\\06-missing.js"
+    ],
+    "String.prototype.lastIndexOf": [
+      "string-basics\\05-indexes.js"
+    ],
+    "String.prototype.toLowerCase": [
+      "string-basics\\07-case.js"
+    ],
+    "String.prototype.toLocaleLowerCase": [
+      "string-basics\\07-case.js"
+    ],
+    "String.prototype.split": [
+      "string-basics\\08-split-concat.js",
+      "string-raw\\02-cooked-newline.js",
+      "symbol-hooks\\08-search-split.js"
+    ],
+    "String.prototype.concat": [
+      "string-basics\\08-split-concat.js"
+    ],
+    "String.prototype.localeCompare": [
+      "string-basics\\10-real-world-example.js"
+    ],
+    "Number.prototype.toFixed": [
+      "string-basics\\10-real-world-example.js"
+    ],
+    "Number.prototype.toPrecision": [
+      "string-basics\\10-real-world-example.js"
+    ],
+    "Number.prototype.toExponential": [
+      "string-basics\\10-real-world-example.js"
+    ],
+    "String.prototype.endsWith": [
+      "string-ends-with\\01-basic.js",
+      "string-ends-with\\02-case-sensitive.js",
+      "string-ends-with\\03-length-parameter.js",
+      "string-ends-with\\04-domain-suffix.js",
+      "string-ends-with\\05-file-extension.js",
+      "string-ends-with\\06-path.js",
+      "string-ends-with\\07-id-suffix.js",
+      "string-ends-with\\08-content-type.js",
+      "string-ends-with\\10-real-world-example.js"
+    ],
+    "String.prototype.includes": [
+      "string-includes\\01-basic.js",
+      "string-includes\\02-case-sensitive.js",
+      "string-includes\\03-start-position.js",
+      "string-includes\\04-missing.js",
+      "string-includes\\05-keyword-detection.js",
+      "string-includes\\06-url-check.js",
+      "string-includes\\07-input-validation.js",
+      "string-includes\\09-multiple-keywords.js",
+      "string-includes\\10-real-world-example.js"
+    ],
+    "String.prototype.padEnd": [
+      "string-pad-end\\01-basic.js",
+      "string-pad-end\\02-default-space.js",
+      "string-pad-end\\03-column.js",
+      "string-pad-end\\04-label.js",
+      "string-pad-end\\05-receipt.js",
+      "string-pad-end\\06-no-change.js",
+      "string-pad-end\\07-multi-char.js",
+      "string-pad-end\\08-table.js",
+      "string-pad-end\\09-status.js",
+      "string-pad-end\\10-real-world-example.js"
+    ],
+    "String.prototype.padStart": [
+      "string-pad-start\\01-zero-pad.js",
+      "string-pad-start\\02-default-space.js",
+      "string-pad-start\\03-id-format.js",
+      "string-pad-start\\06-mask.js",
+      "string-pad-start\\07-no-change.js",
+      "string-pad-start\\08-multi-char.js",
+      "string-pad-start\\09-table-number.js"
+    ],
+    "String.prototype.repeat": [
+      "string-repeat\\01-basic.js",
+      "string-repeat\\02-zero.js",
+      "string-repeat\\03-separator.js",
+      "string-repeat\\04-mask.js",
+      "string-repeat\\05-bar.js",
+      "string-repeat\\06-indent.js",
+      "string-repeat\\07-format-line.js",
+      "string-repeat\\08-repeat-word.js",
+      "string-repeat\\09-dynamic-count.js",
+      "string-repeat\\10-real-world-example.js"
+    ],
+    "String.prototype.startsWith": [
+      "string-starts-with\\01-basic.js",
+      "string-starts-with\\02-case-sensitive.js",
+      "string-starts-with\\03-position.js",
+      "string-starts-with\\04-protocol.js",
+      "string-starts-with\\05-file-prefix.js",
+      "string-starts-with\\06-command.js",
+      "string-starts-with\\07-id-validation.js",
+      "string-starts-with\\08-route.js",
+      "string-starts-with\\09-business-code.js",
+      "string-starts-with\\10-real-world-example.js",
+      "string-trim-start\\10-real-world-example.js"
+    ],
+    "String.prototype.trimEnd": [
+      "string-trim-end\\01-basic.js",
+      "string-trim-end\\02-preserve-start.js",
+      "string-trim-end\\03-tabs.js",
+      "string-trim-end\\04-newlines.js",
+      "string-trim-end\\05-input.js",
+      "string-trim-end\\06-log.js",
+      "string-trim-end\\07-imported-data.js",
+      "string-trim-end\\08-original-unchanged.js",
+      "string-trim-end\\09-compare-trim.js",
+      "string-trim-end\\10-real-world-example.js"
+    ],
+    "String.prototype.trim": [
+      "string-trim-end\\09-compare-trim.js",
+      "string-trim-start\\09-compare-trim.js"
+    ],
+    "String.prototype.trimStart": [
+      "string-trim-start\\01-basic.js",
+      "string-trim-start\\02-preserve-end.js",
+      "string-trim-start\\03-tabs.js",
+      "string-trim-start\\04-newlines.js",
+      "string-trim-start\\05-input.js",
+      "string-trim-start\\06-log.js",
+      "string-trim-start\\07-imported-data.js",
+      "string-trim-start\\08-original-unchanged.js",
+      "string-trim-start\\09-compare-trim.js",
+      "string-trim-start\\10-real-world-example.js"
+    ],
+    "Array.prototype.concat": [
+      "symbol-hooks\\04-concat-spreadable.js"
+    ],
+    "List.prototype.map": [
+      "symbol-hooks\\05-species.js"
+    ],
+    "String.prototype.match": [
+      "symbol-hooks\\06-match.js"
+    ],
+    "String.prototype.search": [
+      "symbol-hooks\\08-search-split.js"
+    ],
+    "WeakMap.prototype.delete": [
+      "symbols-in-weak-collections\\08-delete.js",
+      "weakmap\\03-delete.js"
+    ],
+    "Uint8Array.prototype.at": [
+      "typed-array-modern-methods\\01-at.js",
+      "typed-array-modern-methods\\02-out-of-range.js"
+    ],
+    "Uint8Array.prototype.findLast": [
+      "typed-array-modern-methods\\03-findlast.js"
+    ],
+    "Uint8Array.prototype.findLastIndex": [
+      "typed-array-modern-methods\\04-findlastindex.js"
+    ],
+    "Uint8Array.prototype.toSorted": [
+      "typed-array-modern-methods\\05-tosorted.js",
+      "typed-array-modern-methods\\08-unchanged.js"
+    ],
+    "Uint8Array.prototype.toReversed": [
+      "typed-array-modern-methods\\06-toreversed.js"
+    ],
+    "Uint8Array.prototype.subarray": [
+      "typed-arrays\\08-subarray-shared.js"
+    ],
+    "Uint8Array.prototype.slice": [
+      "typed-arrays\\09-slice-copied.js"
+    ],
+    "Uint8Array.prototype.toBase64": [
+      "uint8array-base64\\02-encode.js",
+      "uint8array-base64\\03-empty.js",
+      "uint8array-base64\\04-base64url.js",
+      "uint8array-base64\\09-omit-padding.js",
+      "uint8array-base64\\10-real-world-example.js"
+    ],
+    "Uint8Array.prototype.setFromBase64": [
+      "uint8array-base64\\08-existing-destination.js"
+    ],
+    "Uint8Array.prototype.toHex": [
+      "uint8array-hex\\02-encode.js",
+      "uint8array-hex\\09-leading-zero.js",
+      "uint8array-hex\\10-real-world-example.js"
+    ],
+    "Uint8Array.prototype.setFromHex": [
+      "uint8array-hex\\07-existing-destination.js",
+      "uint8array-hex\\08-bounded-destination.js"
+    ],
+    "String.prototype.codePointAt": [
+      "unicode-strings\\01-code-point.js",
+      "unicode-strings\\09-code-unit-contrast.js"
+    ],
+    "Counter.prototype.value": [
+      "weakmap\\06-class-private-data.js"
+    ],
+    "WeakMap.prototype.getOrInsert": [
+      "weakmap-get-or-insert\\01-insert-default.js",
+      "weakmap-get-or-insert\\02-retain-existing.js",
+      "weakmap-get-or-insert\\03-undefined-is-existing.js",
+      "weakmap-get-or-insert\\07-separate-keys.js"
+    ],
+    "WeakSet.prototype.delete": [
+      "weakset\\02-delete.js"
+    ],
+    "String.prototype.isWellFormed": [
+      "well-formed-strings\\01-ascii.js",
+      "well-formed-strings\\02-valid-emoji.js",
+      "well-formed-strings\\03-lone-high.js",
+      "well-formed-strings\\04-lone-low.js",
+      "well-formed-strings\\08-empty.js",
+      "well-formed-strings\\09-original-unchanged.js"
+    ],
+    "String.prototype.toWellFormed": [
+      "well-formed-strings\\05-repair-high.js",
+      "well-formed-strings\\06-repair-middle.js",
+      "well-formed-strings\\07-unchanged-valid.js",
+      "well-formed-strings\\08-empty.js",
+      "well-formed-strings\\09-original-unchanged.js",
+      "well-formed-strings\\10-real-world-example.js"
+    ]
+  },
+  "properties": {
+    "AggregateError.prototype.message": [
+      "aggregate-error\\01-construct.js"
+    ],
+    "AggregateError.prototype.errors": [
+      "aggregate-error\\01-construct.js",
+      "aggregate-error\\04-messages.js",
+      "aggregate-error\\05-arbitrary-errors.js",
+      "aggregate-error\\10-real-world-example.js",
+      "aggregate-error\\06-empty.js",
+      "aggregate-error\\07-iterable-input.js",
+      "error-types\\08-aggregate.js"
+    ],
+    "AggregateError.prototype.cause": [
+      "aggregate-error\\08-cause.js"
+    ],
+    "String.prototype.length": [
+      "aggregate-error\\10-real-world-example.js",
+      "string-repeat\\10-real-world-example.js",
+      "unicode-strings\\03-length-vs-iteration.js",
+      "unicode-strings\\06-decomposition.js",
+      "well-formed-strings\\08-empty.js"
+    ],
+    "Array.prototype.push": [
+      "aggregate-error\\10-real-world-example.js",
+      "array-basics\\01-push-pop.js",
+      "array-basics\\10-real-world-example.js",
+      "array-iterators\\07-live-array.js",
+      "array-iterators\\10-real-world-example.js",
+      "array-reduce-right\\07-indexes.js",
+      "async-generator-interaction\\05-delegate-sync.js",
+      "async-generator-interaction\\06-delegate-async.js",
+      "async-generator-interaction\\10-real-world-example.js",
+      "const\\04-array-mutation.js",
+      "ecmascript-learning\\for-await-of\\10-real-world-example.js",
+      "ecmascript-learning\\modern-closures\\07-loop-let.js",
+      "for-in\\08-compare-object-keys.js",
+      "for-in-order\\01-integer-keys.js",
+      "for-in-order\\02-string-insertion.js",
+      "for-in-order\\03-mixed.js",
+      "for-in-order\\04-prototype-after-own.js",
+      "for-in-order\\05-shadow-duplicate.js",
+      "for-in-order\\06-symbols-excluded.js",
+      "for-in-order\\07-nonenumerable-shadows.js",
+      "for-in-order\\08-delete-reinsert.js",
+      "for-in-order\\09-numeric-looking-strings.js",
+      "for-in-order\\10-real-world-example.js",
+      "iterator-helpers\\07-foreach.js",
+      "json-parse-source\\08-array-primitives.js",
+      "labelled-statements\\05-skip-row.js",
+      "promise-try\\05-synchronous-invocation.js",
+      "proxy\\10-real-world-example.js",
+      "switch\\05-fallthrough.js"
+    ],
+    "ArrayBuffer.prototype": [
+      "array-buffer-transfer\\09-second-transfer.js",
+      "resizable-array-buffer\\08-maximum-exceeded.js",
+      "resizable-array-buffer\\09-fixed-buffer.js",
+      "array-buffer-transfer\\01-transfer-bytes.js",
+      "array-buffer-transfer\\02-source-detached.js",
+      "array-buffer-transfer\\03-new-length.js",
+      "array-buffer-transfer\\04-zero-extension.js",
+      "array-buffer-transfer\\05-truncate.js",
+      "array-buffer-transfer\\06-old-view.js",
+      "array-buffer-transfer\\07-fixed-destination.js",
+      "array-buffer-transfer\\08-retain-resizing.js",
+      "array-buffer-transfer\\10-real-world-example.js",
+      "resizable-array-buffer\\01-create.js",
+      "resizable-array-buffer\\02-grow.js",
+      "resizable-array-buffer\\03-zero-new-bytes.js",
+      "resizable-array-buffer\\04-shrink.js",
+      "resizable-array-buffer\\05-tracking.js",
+      "resizable-array-buffer\\06-fixed-view.js",
+      "resizable-array-buffer\\07-out-of-bounds-view.js",
+      "resizable-array-buffer\\10-real-world-example.js"
+    ],
+    "ArrayBuffer.prototype.transfer": [
+      "array-buffer-transfer\\09-second-transfer.js",
+      "array-buffer-transfer\\01-transfer-bytes.js",
+      "array-buffer-transfer\\02-source-detached.js",
+      "array-buffer-transfer\\03-new-length.js",
+      "array-buffer-transfer\\04-zero-extension.js",
+      "array-buffer-transfer\\05-truncate.js",
+      "array-buffer-transfer\\06-old-view.js",
+      "array-buffer-transfer\\08-retain-resizing.js"
+    ],
+    "Array.prototype.find": [
+      "array-find\\08-date-like-sequence.js",
+      "array-find\\01-number.js",
+      "array-find\\02-no-match.js",
+      "array-find\\03-object.js",
+      "array-find\\04-string.js",
+      "array-find\\05-complex-predicate.js",
+      "array-find\\06-first-match.js",
+      "array-find\\07-destructure-callback.js",
+      "array-find\\09-validation.js",
+      "array-find\\10-real-world-example.js"
+    ],
+    "Array.fromAsync": [
+      "array-from-async\\09-source-error.js",
+      "array-from-async\\01-async-generator.js",
+      "array-from-async\\02-promises.js",
+      "array-from-async\\03-sync-iterable.js",
+      "array-from-async\\04-string.js",
+      "array-from-async\\05-array-like.js",
+      "array-from-async\\06-async-mapper.js",
+      "array-from-async\\07-mapper-index.js",
+      "array-from-async\\08-empty.js",
+      "array-from-async\\10-real-world-example.js"
+    ],
+    "Array.prototype.reduceRight": [
+      "array-reduce-right\\06-empty-error.js",
+      "array-reduce-right\\01-sum.js",
+      "array-reduce-right\\02-direction.js",
+      "array-reduce-right\\03-subtract.js",
+      "array-reduce-right\\04-initial.js",
+      "array-reduce-right\\05-empty-initial.js",
+      "array-reduce-right\\07-indexes.js",
+      "array-reduce-right\\08-holes.js",
+      "array-reduce-right\\09-groups.js",
+      "array-reduce-right\\10-real-world-example.js"
+    ],
+    "Atomics.waitAsync": [
+      "atomics-wait-async\\07-index-bounds.js",
+      "atomics-wait-async\\08-wrong-view.js",
+      "atomics-wait-async\\01-not-equal.js",
+      "atomics-wait-async\\02-zero-timeout.js",
+      "atomics-wait-async\\03-not-equal-priority.js",
+      "atomics-wait-async\\04-promise-wait.js",
+      "atomics-wait-async\\05-notify-count.js",
+      "atomics-wait-async\\06-store-notify.js",
+      "atomics-wait-async\\09-bigint-view.js",
+      "atomics-wait-async\\10-real-world-example.js"
+    ],
+    "Promise.reject": [
+      "await\\03-try-catch.js",
+      "await\\08-error-rethrow.js",
+      "ecmascript-learning\\promise-all\\05-rejection.js",
+      "ecmascript-learning\\promise-any\\03-all-reject.js",
+      "ecmascript-learning\\promise-any\\04-error-count.js",
+      "ecmascript-learning\\promise-any\\08-all-failure-messages.js",
+      "ecmascript-learning\\promise-finally\\02-after-reject.js",
+      "ecmascript-learning\\promise-race\\02-first-rejected.js",
+      "ecmascript-learning\\promise-race\\08-first-settled-not-success.js",
+      "ecmascript-learning\\promise-all-settled\\02-mixed.js",
+      "ecmascript-learning\\promise-all-settled\\04-reason-field.js",
+      "ecmascript-learning\\promise-all-settled\\09-retry-candidates.js",
+      "ecmascript-learning\\promise-all-settled\\10-real-world-example.js",
+      "ecmascript-learning\\promise-finally\\09-success-and-failure.js",
+      "ecmascript-learning\\top-level-await\\05-try-catch.js",
+      "promises\\02-reject.js",
+      "ecmascript-learning\\promise-all-settled\\06-count-success.js",
+      "ecmascript-learning\\promise-all-settled\\07-count-failures.js",
+      "ecmascript-learning\\promise-all-settled\\08-extract-values.js",
+      "ecmascript-learning\\promise-any\\02-ignore-rejection.js",
+      "ecmascript-learning\\promise-any\\06-provider-fallback.js",
+      "ecmascript-learning\\promise-any\\09-redundant-service.js"
+    ],
+    "DataView.prototype.getUint16": [
+      "data-view\\09-bounds.js",
+      "data-view\\08-unaligned-access.js",
+      "shared-array-buffer\\08-dataview.js"
+    ],
+    "Array.prototype.findLast": [
+      "ecmascript-learning\\array-find-last\\10-real-world-example.js",
+      "ecmascript-learning\\array-find-last\\01-number.js",
+      "ecmascript-learning\\array-find-last\\02-no-match.js",
+      "ecmascript-learning\\array-find-last\\03-object.js",
+      "ecmascript-learning\\array-find-last\\04-duplicates.js",
+      "ecmascript-learning\\array-find-last\\05-log.js",
+      "ecmascript-learning\\array-find-last\\06-transaction.js",
+      "ecmascript-learning\\array-find-last\\07-callback-index.js",
+      "ecmascript-learning\\array-find-last\\08-filter-difference.js",
+      "ecmascript-learning\\array-find-last\\09-status.js"
+    ],
+    "Array.prototype.with": [
+      "ecmascript-learning\\array-with\\09-out-of-range.js",
+      "ecmascript-learning\\array-with\\01-basic.js",
+      "ecmascript-learning\\array-with\\02-negative-index.js",
+      "ecmascript-learning\\array-with\\03-first.js",
+      "ecmascript-learning\\array-with\\04-original-unchanged.js",
+      "ecmascript-learning\\array-with\\05-new-array.js",
+      "ecmascript-learning\\array-with\\06-object-record.js",
+      "ecmascript-learning\\array-with\\07-dynamic-index.js",
+      "ecmascript-learning\\array-with\\08-chain.js",
+      "ecmascript-learning\\array-with\\10-real-world-example.js"
+    ],
+    "Object.prototype.next": [
+      "ecmascript-learning\\async-iterators\\07-error.js",
+      "ecmascript-learning\\async-iterators\\01-basic.js",
+      "ecmascript-learning\\async-iterators\\02-done.js",
+      "ecmascript-learning\\async-iterators\\05-consume-manually.js",
+      "iterators\\04-manual-iterator.js"
+    ],
+    "Error.prototype.cause": [
+      "ecmascript-learning\\error-cause\\03-try-catch-wrap.js",
+      "ecmascript-learning\\error-cause\\05-cause-type.js",
+      "ecmascript-learning\\error-cause\\06-rethrow.js",
+      "ecmascript-learning\\error-cause\\07-service-layer.js",
+      "ecmascript-learning\\error-cause\\09-optional-cause.js",
+      "error-types\\10-real-world-example.js",
+      "ecmascript-learning\\error-cause\\01-basic-cause.js",
+      "ecmascript-learning\\error-cause\\02-message-and-cause.js",
+      "ecmascript-learning\\error-cause\\04-nested-causes.js",
+      "ecmascript-learning\\error-cause\\08-format-chain.js"
+    ],
+    "Error.prototype.message": [
+      "ecmascript-learning\\error-cause\\06-rethrow.js",
+      "error-types\\10-real-world-example.js",
+      "ecmascript-learning\\error-cause\\02-message-and-cause.js",
+      "ecmascript-learning\\error-cause\\08-format-chain.js",
+      "error-is-error\\10-real-world-example.js",
+      "error-types\\01-error.js"
+    ],
+    "Promise.all": [
+      "ecmascript-learning\\promise-all\\05-rejection.js",
+      "await\\06-independent-all.js",
+      "dynamic-import\\09-parallel-loading.js",
+      "ecmascript-learning\\promise-all\\01-basic.js",
+      "ecmascript-learning\\promise-all\\02-order-preserved.js",
+      "ecmascript-learning\\promise-all\\03-values-and-promises.js",
+      "ecmascript-learning\\promise-all\\04-empty.js",
+      "ecmascript-learning\\promise-all\\06-destructure.js",
+      "ecmascript-learning\\promise-all\\07-independent-jobs.js",
+      "ecmascript-learning\\promise-all\\08-map-to-promises.js",
+      "ecmascript-learning\\promise-all\\09-aggregate-total.js",
+      "ecmascript-learning\\promise-all\\10-real-world-example.js",
+      "ecmascript-learning\\top-level-await\\07-parallel-top-level.js",
+      "promise-with-resolvers\\08-multiple-consumers.js"
+    ],
+    "Promise.resolve": [
+      "ecmascript-learning\\promise-all\\05-rejection.js",
+      "ecmascript-learning\\promise-finally\\07-finally-throws.js",
+      "promises\\07-error-propagation.js",
+      "ecmascript-learning\\promise-all-settled\\02-mixed.js",
+      "ecmascript-learning\\promise-all-settled\\09-retry-candidates.js",
+      "ecmascript-learning\\promise-all-settled\\10-real-world-example.js",
+      "ecmascript-learning\\promise-finally\\09-success-and-failure.js",
+      "array-from-async\\02-promises.js",
+      "async\\06-return-promise.js",
+      "async\\08-await-inside-async.js",
+      "async-generator-interaction\\07-await-yielded-promise.js",
+      "await\\01-await-value.js",
+      "await\\04-sequential.js",
+      "await\\05-dependent-steps.js",
+      "await\\06-independent-all.js",
+      "await\\07-await-loop.js",
+      "ecmascript-learning\\async-iterators\\09-stream-like.js",
+      "ecmascript-learning\\for-await-of\\03-promises-array.js",
+      "ecmascript-learning\\for-await-of\\10-real-world-example.js",
+      "ecmascript-learning\\promise-all\\01-basic.js",
+      "ecmascript-learning\\promise-all\\02-order-preserved.js",
+      "ecmascript-learning\\promise-all\\03-values-and-promises.js",
+      "ecmascript-learning\\promise-all\\06-destructure.js",
+      "ecmascript-learning\\promise-all\\07-independent-jobs.js",
+      "ecmascript-learning\\promise-all\\08-map-to-promises.js",
+      "ecmascript-learning\\promise-all\\09-aggregate-total.js",
+      "ecmascript-learning\\promise-all\\10-real-world-example.js",
+      "ecmascript-learning\\promise-all-settled\\01-all-fulfilled.js",
+      "ecmascript-learning\\promise-all-settled\\03-value-field.js",
+      "ecmascript-learning\\promise-all-settled\\06-count-success.js",
+      "ecmascript-learning\\promise-all-settled\\07-count-failures.js",
+      "ecmascript-learning\\promise-all-settled\\08-extract-values.js",
+      "ecmascript-learning\\promise-any\\01-first-success.js",
+      "ecmascript-learning\\promise-any\\05-plain-value.js",
+      "ecmascript-learning\\promise-any\\06-provider-fallback.js",
+      "ecmascript-learning\\promise-any\\09-redundant-service.js",
+      "ecmascript-learning\\promise-finally\\01-after-fulfill.js",
+      "ecmascript-learning\\promise-finally\\03-pass-through.js",
+      "ecmascript-learning\\promise-finally\\04-loading-flag.js",
+      "ecmascript-learning\\promise-finally\\05-log-cleanup.js",
+      "ecmascript-learning\\promise-finally\\06-chain.js",
+      "ecmascript-learning\\promise-finally\\08-resource-release.js",
+      "ecmascript-learning\\promise-finally\\10-real-world-example.js",
+      "ecmascript-learning\\promise-race\\01-first-fulfilled.js",
+      "ecmascript-learning\\promise-race\\03-plain-value.js",
+      "ecmascript-learning\\promise-race\\09-wrapper-function.js",
+      "ecmascript-learning\\top-level-await\\01-basic-top-level-await.js",
+      "ecmascript-learning\\top-level-await\\04-dependent-initialization.js",
+      "ecmascript-learning\\top-level-await\\07-parallel-top-level.js",
+      "modules\\configuration.js",
+      "promise-try\\03-promise-return.js",
+      "promise-with-resolvers\\05-adopt-promise.js",
+      "promises\\01-resolve.js",
+      "promises\\05-chaining.js",
+      "promises\\06-return-promise.js",
+      "promises\\08-finally.js",
+      "promises\\09-sequential-steps.js",
+      "promises\\10-real-world-example.js",
+      "ecmascript-learning\\top-level-await\\configuration.mjs"
+    ],
+    "Promise.any": [
+      "ecmascript-learning\\promise-any\\03-all-reject.js",
+      "ecmascript-learning\\promise-any\\04-error-count.js",
+      "ecmascript-learning\\promise-any\\08-all-failure-messages.js",
+      "ecmascript-learning\\promise-any\\10-real-world-example.js",
+      "ecmascript-learning\\promise-any\\01-first-success.js",
+      "ecmascript-learning\\promise-any\\02-ignore-rejection.js",
+      "ecmascript-learning\\promise-any\\05-plain-value.js",
+      "ecmascript-learning\\promise-any\\06-provider-fallback.js",
+      "ecmascript-learning\\promise-any\\07-delayed-success.js",
+      "ecmascript-learning\\promise-any\\09-redundant-service.js"
+    ],
+    "Promise.race": [
+      "ecmascript-learning\\promise-race\\02-first-rejected.js",
+      "ecmascript-learning\\promise-race\\05-timeout-pattern.js",
+      "ecmascript-learning\\promise-race\\06-timeout-failure.js",
+      "ecmascript-learning\\promise-race\\08-first-settled-not-success.js",
+      "ecmascript-learning\\promise-race\\10-real-world-example.js",
+      "ecmascript-learning\\promise-race\\01-first-fulfilled.js",
+      "ecmascript-learning\\promise-race\\03-plain-value.js",
+      "ecmascript-learning\\promise-race\\04-delays.js",
+      "ecmascript-learning\\promise-race\\07-multiple-sources.js",
+      "ecmascript-learning\\promise-race\\09-wrapper-function.js"
+    ],
+    "JSON.parse": [
+      "error-types\\05-syntaxerror.js",
+      "json-parse\\04-syntax-error.js",
+      "try-catch-finally\\07-typed-error.js",
+      "eval\\06-json-alternative.js",
+      "json-parse\\01-object.js",
+      "json-parse\\02-array.js",
+      "json-parse\\03-primitives.js",
+      "json-parse\\05-transform.js",
+      "json-parse\\06-delete.js",
+      "json-parse\\07-root.js",
+      "json-parse\\08-date.js",
+      "json-parse\\09-prototype-key.js",
+      "json-parse\\10-real-world-example.js",
+      "json-parse-source\\01-number-source.js",
+      "json-parse-source\\02-string-source.js",
+      "json-parse-source\\03-boolean-source.js",
+      "json-parse-source\\04-null-source.js",
+      "json-parse-source\\05-scientific-notation.js",
+      "json-parse-source\\06-large-integer.js",
+      "json-parse-source\\07-object-no-source.js",
+      "json-parse-source\\08-array-primitives.js",
+      "json-parse-source\\09-whitespace-excluded.js",
+      "json-parse-source\\10-real-world-example.js",
+      "json-unicode-semantics\\04-roundtrip.js",
+      "json-unicode-semantics\\08-line-separator-json.js",
+      "json-unicode-semantics\\10-real-world-example.js",
+      "object-literal-prototype\\08-json-distinction.js",
+      "optional-catch-binding\\02-parse-fallback.js",
+      "optional-catch-binding\\06-return-fallback.js",
+      "optional-catch-binding\\09-valid-json.js",
+      "optional-catch-binding\\10-real-world-example.js"
+    ],
+    "EvalError.prototype.name": [
+      "error-types\\07-legacy-evalerror.js"
+    ],
+    "FinalizationRegistry.prototype.register": [
+      "finalization-registry\\07-primitive-invalid.js",
+      "finalization-registry\\08-same-target-holdings-invalid.js",
+      "ecmascript-learning\\weak-references\\09-supporting-finalization-concept.js",
+      "finalization-registry\\02-register-return.js",
+      "finalization-registry\\03-unregister-token.js",
+      "finalization-registry\\05-one-shot-unregister.js",
+      "finalization-registry\\06-multiple-registrations-token.js",
+      "finalization-registry\\09-callback-not-synchronously-forced.js",
+      "finalization-registry\\10-real-world-example.js",
+      "symbols-in-weak-collections\\09-registry-target.js"
+    ],
+    "SharedArrayBuffer.prototype": [
+      "growable-shared-array-buffer\\06-no-shrink.js",
+      "growable-shared-array-buffer\\07-maximum.js",
+      "growable-shared-array-buffer\\01-create.js",
+      "growable-shared-array-buffer\\02-grow.js",
+      "growable-shared-array-buffer\\03-tracking.js",
+      "growable-shared-array-buffer\\04-fixed-view.js",
+      "growable-shared-array-buffer\\05-new-bytes-zero.js",
+      "growable-shared-array-buffer\\08-same-size.js",
+      "growable-shared-array-buffer\\09-fixed-buffer.js",
+      "growable-shared-array-buffer\\10-real-world-example.js"
+    ],
+    "SharedArrayBuffer.prototype.grow": [
+      "growable-shared-array-buffer\\06-no-shrink.js",
+      "growable-shared-array-buffer\\07-maximum.js",
+      "growable-shared-array-buffer\\02-grow.js",
+      "growable-shared-array-buffer\\03-tracking.js",
+      "growable-shared-array-buffer\\04-fixed-view.js",
+      "growable-shared-array-buffer\\05-new-bytes-zero.js",
+      "growable-shared-array-buffer\\08-same-size.js",
+      "growable-shared-array-buffer\\10-real-world-example.js"
+    ],
+    "Iterator.concat": [
+      "iterator-concat\\08-invalid-source.js",
+      "iterator-concat\\01-two-arrays.js",
+      "iterator-concat\\02-empty-source.js",
+      "iterator-concat\\03-zero-sources.js",
+      "iterator-concat\\04-set-source.js",
+      "iterator-concat\\05-generator-source.js",
+      "iterator-concat\\06-lazy-body.js",
+      "iterator-concat\\07-bounded.js",
+      "iterator-concat\\09-cleanup.js",
+      "iterator-concat\\10-real-world-example.js"
+    ],
+    "JSON.rawJSON": [
+      "json-raw\\07-array-disallowed.js",
+      "json-raw\\08-object-disallowed.js",
+      "json-raw\\01-raw-number.js",
+      "json-raw\\02-raw-predicate.js",
+      "json-raw\\03-plain-predicate.js",
+      "json-raw\\04-boolean.js",
+      "json-raw\\05-null.js",
+      "json-raw\\06-string.js",
+      "json-raw\\09-frozen-wrapper.js",
+      "json-raw\\10-real-world-example.js"
+    ],
+    "JSON.isRawJSON": [
+      "json-raw\\07-array-disallowed.js",
+      "json-raw\\08-object-disallowed.js",
+      "json-raw\\01-raw-number.js",
+      "json-raw\\02-raw-predicate.js",
+      "json-raw\\03-plain-predicate.js",
+      "json-raw\\04-boolean.js",
+      "json-raw\\05-null.js",
+      "json-raw\\06-string.js",
+      "json-raw\\09-frozen-wrapper.js",
+      "json-raw\\10-real-world-example.js"
+    ],
+    "Object.prototype.self": [
+      "json-stringify-options\\08-cycle.js"
+    ],
+    "JSON.stringify": [
+      "json-stringify-options\\08-cycle.js",
+      "array-fill\\08-sparse.js",
+      "array-flat\\08-depth-control.js",
+      "array-flat-map\\05-one-level-only.js",
+      "array-flat-map\\09-transform-records.js",
+      "array-iterators\\03-entries.js",
+      "array-iterators\\06-sparse-values.js",
+      "array-reduce-right\\09-groups.js",
+      "array-rest\\07-nested-array.js",
+      "arrow-functions\\05-return-object.js",
+      "async-generator-interaction\\03-return.js",
+      "collection-iteration\\03-map-entries.js",
+      "collection-iteration\\07-set-entries.js",
+      "computed-property-names\\04-loop-build.js",
+      "enhanced-object-literals\\05-variable-object.js",
+      "function\\arrow-function.js",
+      "function\\generator-function.js",
+      "generator-interaction\\03-return-closes.js",
+      "iterators\\02-next-done.js",
+      "json-parse\\06-delete.js",
+      "json-raw\\01-raw-number.js",
+      "json-raw\\04-boolean.js",
+      "json-raw\\05-null.js",
+      "json-raw\\06-string.js",
+      "json-raw\\10-real-world-example.js",
+      "json-stringify-options\\01-replacer.js",
+      "json-stringify-options\\02-whitelist.js",
+      "json-stringify-options\\03-indent.js",
+      "json-stringify-options\\04-tojson.js",
+      "json-stringify-options\\05-undefined-object.js",
+      "json-stringify-options\\06-unsupported-array.js",
+      "json-stringify-options\\07-nonfinite.js",
+      "json-stringify-options\\09-bigint.js",
+      "json-stringify-options\\10-real-world-example.js",
+      "json-unicode-semantics\\01-lone-high-surrogate.js",
+      "json-unicode-semantics\\02-lone-low-surrogate.js",
+      "json-unicode-semantics\\03-valid-pair.js",
+      "json-unicode-semantics\\04-roundtrip.js",
+      "json-unicode-semantics\\05-ordinary-string.js",
+      "json-unicode-semantics\\08-line-separator-json.js",
+      "json-unicode-semantics\\09-surrogate-record.js",
+      "json-unicode-semantics\\10-real-world-example.js",
+      "logical-and-assignment\\04-empty-string.js",
+      "nullish-assignment\\05-empty-string.js",
+      "object-entries\\01-basic.js",
+      "object-entries\\04-transform.js",
+      "object-entries\\10-real-world-example.js",
+      "object-from-entries\\01-basic.js",
+      "object-from-entries\\08-map-filter-pipeline.js",
+      "object-from-entries\\10-real-world-example.js",
+      "object-group-by\\01-parity.js",
+      "object-group-by\\02-strings.js",
+      "object-group-by\\06-iterable.js",
+      "object-group-by\\07-index-callback.js",
+      "object-property-shorthand\\03-function-local.js",
+      "object-property-shorthand\\04-api-payload.js",
+      "object-property-shorthand\\09-array-map.js",
+      "object-rest\\02-exclude-field.js",
+      "object-rest\\03-exclude-multiple.js",
+      "object-rest\\08-immutable-exclusion.js",
+      "object-rest\\10-real-world-example.js",
+      "optional-catch-binding\\02-parse-fallback.js",
+      "regexp-duplicate-names\\06-indices.js",
+      "regexp-match-indices\\01-whole-match.js",
+      "regexp-match-indices\\02-capture.js",
+      "regexp-match-indices\\03-named-group.js",
+      "regexp-match-indices\\07-zero-length.js",
+      "regexp-match-indices\\08-utf16-offsets.js",
+      "regexp-match-indices\\09-all-offsets.js",
+      "string-trim-end\\02-preserve-start.js",
+      "string-trim-end\\08-original-unchanged.js",
+      "string-trim-end\\09-compare-trim.js",
+      "string-trim-end\\10-real-world-example.js",
+      "string-trim-start\\02-preserve-end.js",
+      "string-trim-start\\08-original-unchanged.js",
+      "string-trim-start\\09-compare-trim.js",
+      "symbol-description\\03-empty-label.js",
+      "tagged-template-literals\\03-return-object.js",
+      "tagged-template-literals\\08-log-tag.js"
+    ],
+    "Map.prototype": [
+      "map-get-or-insert\\08-callback-throw.js",
+      "map-get-or-insert\\09-invalid-callback.js",
+      "map-get-or-insert\\01-insert-default.js",
+      "map-get-or-insert\\02-retain-existing.js",
+      "map-get-or-insert\\03-undefined-is-existing.js",
+      "map-get-or-insert\\04-computed-default.js",
+      "map-get-or-insert\\05-lazy-callback.js",
+      "map-get-or-insert\\06-key-argument.js",
+      "map-get-or-insert\\07-separate-keys.js",
+      "map-get-or-insert\\10-real-world-example.js"
+    ],
+    "Map.prototype.getOrInsertComputed": [
+      "map-get-or-insert\\08-callback-throw.js",
+      "map-get-or-insert\\09-invalid-callback.js",
+      "map-get-or-insert\\04-computed-default.js",
+      "map-get-or-insert\\05-lazy-callback.js",
+      "map-get-or-insert\\06-key-argument.js",
+      "map-get-or-insert\\10-real-world-example.js"
+    ],
+    "Map.prototype.has": [
+      "map-get-or-insert\\08-callback-throw.js",
+      "ecmascript-learning\\modern-closures\\08-memoization.js",
+      "map\\02-has.js",
+      "map\\09-cache.js",
+      "map-get-or-insert\\03-undefined-is-existing.js"
+    ],
+    "Math.sumPrecise": [
+      "math-sum-precise\\09-nonnumber-rejected.js",
+      "math-sum-precise\\01-basic.js",
+      "math-sum-precise\\02-cancellation.js",
+      "math-sum-precise\\03-iterable.js",
+      "math-sum-precise\\04-empty-negative-zero.js",
+      "math-sum-precise\\05-positive-zero.js",
+      "math-sum-precise\\06-negative-zero.js",
+      "math-sum-precise\\07-nan.js",
+      "math-sum-precise\\08-opposite-infinity.js",
+      "math-sum-precise\\10-real-world-example.js"
+    ],
+    "Object.prototype.age": [
+      "object-accessors\\05-validation.js",
+      "ecmascript-learning\\logical-operators\\10-real-world-example.js",
+      "enhanced-object-literals\\01-property-shorthand.js"
+    ],
+    "Object.prototype.value": [
+      "object-accessors\\06-getter-only.js",
+      "function-bind\\05-live-object.js",
+      "object-accessors\\01-getter.js",
+      "object-accessors\\02-setter.js"
+    ],
+    "Object.freeze": [
+      "object-integrity\\06-strict-write-failure.js",
+      "strict-mode\\03-frozen-write.js",
+      "object-integrity\\05-freeze.js",
+      "object-integrity\\07-shallow.js",
+      "object-integrity\\08-implications.js",
+      "object-integrity\\10-real-world-example.js"
+    ],
+    "Object.setPrototypeOf": [
+      "object-set-prototype-of\\06-cycle-rejected.js",
+      "object-set-prototype-of\\07-nonextensible-rejected.js",
+      "object-set-prototype-of\\01-set-prototype.js",
+      "object-set-prototype-of\\02-return-target.js",
+      "object-set-prototype-of\\03-null-prototype.js",
+      "object-set-prototype-of\\04-own-shadow.js",
+      "object-set-prototype-of\\05-inherited-update.js",
+      "object-set-prototype-of\\08-same-allowed.js"
+    ],
+    "Object.preventExtensions": [
+      "object-set-prototype-of\\07-nonextensible-rejected.js",
+      "object-integrity\\01-prevent-extensions.js",
+      "object-integrity\\02-existing-write.js",
+      "object-integrity\\09-empty-object.js",
+      "object-set-prototype-of\\08-same-allowed.js",
+      "object-set-prototype-of\\09-reflect-return.js"
+    ],
+    "Promise.try": [
+      "promise-try\\02-sync-throw.js",
+      "promise-try\\10-real-world-example.js",
+      "promise-try\\01-plain-return.js",
+      "promise-try\\03-promise-return.js",
+      "promise-try\\04-arguments.js",
+      "promise-try\\05-synchronous-invocation.js",
+      "promise-try\\06-async-result.js",
+      "promise-try\\07-thenable.js",
+      "promise-try\\08-chaining.js",
+      "promise-try\\09-cleanup.js"
+    ],
+    "Promise.withResolvers": [
+      "promise-with-resolvers\\02-reject.js",
+      "promise-with-resolvers\\01-resolve.js",
+      "promise-with-resolvers\\03-shape.js",
+      "promise-with-resolvers\\04-first-settlement.js",
+      "promise-with-resolvers\\05-adopt-promise.js",
+      "promise-with-resolvers\\06-thenable.js",
+      "promise-with-resolvers\\07-async-callback.js",
+      "promise-with-resolvers\\08-multiple-consumers.js",
+      "promise-with-resolvers\\09-subclass.js",
+      "promise-with-resolvers\\10-real-world-example.js"
+    ],
+    "Object.defineProperty": [
+      "property-descriptors\\08-mixed-invalid.js",
+      "property-descriptors\\09-fixed-redefinition.js",
+      "strict-mode\\04-delete-fixed.js",
+      "for-in-order\\07-nonenumerable-shadows.js",
+      "json-stringify-options\\10-real-world-example.js",
+      "object-accessors\\08-define-accessor.js",
+      "object-get-own-property-symbols\\07-nonenumerable-included.js",
+      "object-inspection\\01-own-names.js",
+      "object-inspection\\02-keys-vs-names.js",
+      "object-prototypes\\07-enumerable.js",
+      "property-descriptors\\01-define.js",
+      "property-descriptors\\02-defaults.js",
+      "property-descriptors\\03-writable.js",
+      "property-descriptors\\04-enumerable.js",
+      "property-descriptors\\05-configurable.js",
+      "property-descriptors\\07-accessor.js"
+    ],
+    "Reflect.set": [
+      "proxy\\03-set-validation.js",
+      "reflect\\02-set.js",
+      "reflect\\08-extensibility.js"
+    ],
+    "Proxy.prototype.age": [
+      "proxy\\03-set-validation.js"
+    ],
+    "Proxy.revocable": [
+      "proxy\\09-revocable.js"
+    ],
+    "ArrayBuffer.prototype.resize": [
+      "resizable-array-buffer\\08-maximum-exceeded.js",
+      "resizable-array-buffer\\09-fixed-buffer.js",
+      "resizable-array-buffer\\02-grow.js",
+      "resizable-array-buffer\\03-zero-new-bytes.js",
+      "resizable-array-buffer\\04-shrink.js",
+      "resizable-array-buffer\\05-tracking.js",
+      "resizable-array-buffer\\06-fixed-view.js",
+      "resizable-array-buffer\\07-out-of-bounds-view.js",
+      "resizable-array-buffer\\10-real-world-example.js"
+    ],
+    "ArrayBuffer.prototype.resizable": [
+      "resizable-array-buffer\\09-fixed-buffer.js",
+      "resizable-array-buffer\\01-create.js"
+    ],
+    "Number.prototype.extra": [
+      "strict-mode\\08-primitive-write.js"
+    ],
+    "String.prototype.matchAll": [
+      "string-match-all\\05-global-required.js",
+      "regexp-duplicate-names\\04-global-alternatives.js",
+      "regexp-match-indices\\09-all-offsets.js",
+      "string-match-all\\01-all-matches.js",
+      "string-match-all\\02-captures.js",
+      "string-match-all\\03-indexes.js",
+      "string-match-all\\04-no-match.js",
+      "string-match-all\\06-string-pattern.js",
+      "string-match-all\\07-named-capture.js",
+      "string-match-all\\08-original-state.js",
+      "string-match-all\\09-single-use-iterator.js",
+      "string-match-all\\10-real-world-example.js",
+      "symbol-hooks\\09-matchall.js"
+    ],
+    "String.prototype.replaceAll": [
+      "string-replace-all\\05-nonglobal-error.js",
+      "string-replace-all\\01-string-pattern.js",
+      "string-replace-all\\02-no-match.js",
+      "string-replace-all\\03-case-sensitive.js",
+      "string-replace-all\\04-global-regex.js",
+      "string-replace-all\\06-callback.js",
+      "string-replace-all\\07-empty-pattern.js",
+      "string-replace-all\\08-literal-dollar.js",
+      "string-replace-all\\09-immutability.js",
+      "string-replace-all\\10-real-world-example.js"
+    ],
+    "Symbol.keyFor": [
+      "symbol-registry\\09-invalid-lookup.js",
+      "symbol-registry\\03-key-lookup.js",
+      "symbol-registry\\04-unregistered-key.js",
+      "symbol-registry\\05-description-not-key.js"
+    ],
+    "Symbol.for": [
+      "symbols-in-weak-collections\\04-registered-key-rejected.js",
+      "symbols-in-weak-collections\\05-registered-set-rejected.js",
+      "symbols-in-weak-collections\\06-registered-ref-rejected.js",
+      "symbol-description\\04-registered-label.js",
+      "symbol-registry\\02-registered.js",
+      "symbol-registry\\03-key-lookup.js",
+      "symbol-registry\\06-object-key.js",
+      "symbol-registry\\07-different-keys.js",
+      "symbol-registry\\08-conversion.js",
+      "symbol-registry\\10-real-world-example.js"
+    ],
+    "Uint8Array.prototype.with": [
+      "typed-array-modern-methods\\09-range-error.js",
+      "typed-array-modern-methods\\07-with.js",
+      "typed-array-modern-methods\\10-real-world-example.js"
+    ],
+    "Uint8Array.fromBase64": [
+      "uint8array-base64\\07-invalid.js",
+      "uint8array-base64\\01-decode.js",
+      "uint8array-base64\\02-encode.js",
+      "uint8array-base64\\03-empty.js",
+      "uint8array-base64\\04-base64url.js",
+      "uint8array-base64\\05-url-decode.js",
+      "uint8array-base64\\06-whitespace.js",
+      "uint8array-base64\\08-existing-destination.js",
+      "uint8array-base64\\09-omit-padding.js",
+      "uint8array-base64\\10-real-world-example.js"
+    ],
+    "Uint8Array.prototype": [
+      "uint8array-base64\\07-invalid.js",
+      "uint8array-hex\\05-odd-length.js",
+      "uint8array-hex\\06-invalid-digit.js",
+      "uint8array-base64\\01-decode.js",
+      "uint8array-base64\\02-encode.js",
+      "uint8array-base64\\03-empty.js",
+      "uint8array-base64\\04-base64url.js",
+      "uint8array-base64\\05-url-decode.js",
+      "uint8array-base64\\06-whitespace.js",
+      "uint8array-base64\\08-existing-destination.js",
+      "uint8array-base64\\09-omit-padding.js",
+      "uint8array-base64\\10-real-world-example.js",
+      "uint8array-hex\\01-decode.js",
+      "uint8array-hex\\02-encode.js",
+      "uint8array-hex\\03-uppercase-input.js",
+      "uint8array-hex\\04-empty.js",
+      "uint8array-hex\\07-existing-destination.js",
+      "uint8array-hex\\08-bounded-destination.js",
+      "uint8array-hex\\09-leading-zero.js",
+      "uint8array-hex\\10-real-world-example.js"
+    ],
+    "Uint8Array.fromHex": [
+      "uint8array-hex\\05-odd-length.js",
+      "uint8array-hex\\06-invalid-digit.js",
+      "uint8array-hex\\01-decode.js",
+      "uint8array-hex\\02-encode.js",
+      "uint8array-hex\\03-uppercase-input.js",
+      "uint8array-hex\\04-empty.js",
+      "uint8array-hex\\07-existing-destination.js",
+      "uint8array-hex\\08-bounded-destination.js",
+      "uint8array-hex\\09-leading-zero.js",
+      "uint8array-hex\\10-real-world-example.js"
+    ],
+    "String.prototype.normalize": [
+      "unicode-strings\\08-invalid-form.js",
+      "unicode-strings\\05-normalization.js",
+      "unicode-strings\\06-decomposition.js",
+      "unicode-strings\\07-compatibility.js",
+      "unicode-strings\\10-real-world-example.js"
+    ],
+    "WeakMap.prototype": [
+      "weakmap-get-or-insert\\08-callback-throw.js",
+      "weakmap-get-or-insert\\09-invalid-callback.js",
+      "weakmap-get-or-insert\\01-insert-default.js",
+      "weakmap-get-or-insert\\02-retain-existing.js",
+      "weakmap-get-or-insert\\03-undefined-is-existing.js",
+      "weakmap-get-or-insert\\04-computed-default.js",
+      "weakmap-get-or-insert\\05-lazy-callback.js",
+      "weakmap-get-or-insert\\06-key-argument.js",
+      "weakmap-get-or-insert\\07-separate-keys.js",
+      "weakmap-get-or-insert\\10-real-world-example.js"
+    ],
+    "WeakMap.prototype.getOrInsertComputed": [
+      "weakmap-get-or-insert\\08-callback-throw.js",
+      "weakmap-get-or-insert\\09-invalid-callback.js",
+      "weakmap-get-or-insert\\04-computed-default.js",
+      "weakmap-get-or-insert\\05-lazy-callback.js",
+      "weakmap-get-or-insert\\06-key-argument.js",
+      "weakmap-get-or-insert\\10-real-world-example.js"
+    ],
+    "WeakMap.prototype.has": [
+      "weakmap-get-or-insert\\08-callback-throw.js",
+      "symbols-in-weak-collections\\07-symbol-identity.js",
+      "symbols-in-weak-collections\\08-delete.js",
+      "weakmap\\02-has.js",
+      "weakmap\\03-delete.js",
+      "weakmap-get-or-insert\\03-undefined-is-existing.js"
+    ],
+    "AggregateError.prototype.name": [
+      "aggregate-error\\02-name.js"
+    ],
+    "Error.isError": [
+      "error-is-error\\03-aggregateerror.js",
+      "error-is-error\\01-error.js",
+      "error-is-error\\02-typeerror.js",
+      "error-is-error\\04-plain-object.js",
+      "error-is-error\\05-prototype-imitation.js",
+      "error-is-error\\06-null.js",
+      "error-is-error\\07-string.js",
+      "error-is-error\\08-subclass.js",
+      "error-is-error\\09-proxy.js",
+      "error-is-error\\10-real-world-example.js"
+    ],
+    "ValidationError.prototype.name": [
+      "class-inheritance\\08-error-subclass.js"
+    ],
+    "Array.prototype.join": [
+      "ecmascript-learning\\error-cause\\08-format-chain.js",
+      "arguments-object\\05-spread.js",
+      "array-basics\\01-push-pop.js",
+      "array-basics\\02-shift-unshift.js",
+      "array-basics\\03-slice.js",
+      "array-basics\\04-negative-slice.js",
+      "array-basics\\05-splice-removed.js",
+      "array-basics\\06-numeric-sort.js",
+      "array-basics\\08-truncate.js",
+      "array-basics\\10-real-world-example.js",
+      "array-buffer\\02-zero-initialized.js",
+      "array-copy-within\\01-copy-suffix.js",
+      "array-copy-within\\02-end.js",
+      "array-copy-within\\03-overlap.js",
+      "array-copy-within\\04-negative-target.js",
+      "array-copy-within\\05-negative-source.js",
+      "array-copy-within\\10-real-world-example.js",
+      "array-fill\\01-all.js",
+      "array-fill\\02-start.js",
+      "array-fill\\03-exclusive-end.js",
+      "array-fill\\04-negative-start.js",
+      "array-fill\\05-empty-range.js",
+      "array-find-index\\05-delete-record.js",
+      "array-from\\01-string.js",
+      "array-from\\02-set.js",
+      "array-from\\03-map-keys.js",
+      "array-from\\04-array-like.js",
+      "array-from\\05-mapping-callback.js",
+      "array-from\\06-sequence.js",
+      "array-from\\07-range.js",
+      "array-from\\08-deduplicate.js",
+      "array-from\\10-real-world-example.js",
+      "array-index-of\\10-real-world-example.js",
+      "array-iterators\\01-keys.js",
+      "array-iterators\\02-values.js",
+      "array-iterators\\05-sparse-keys.js",
+      "array-iterators\\07-live-array.js",
+      "array-iterators\\10-real-world-example.js",
+      "array-of\\02-multiple-values.js",
+      "array-reduce-right\\07-indexes.js",
+      "array-spread\\01-copy.js",
+      "array-spread\\02-merge.js",
+      "array-spread\\03-insert.js",
+      "array-spread\\05-string.js",
+      "array-spread\\06-set.js",
+      "array-spread\\09-conditional-composition.js",
+      "arrow-functions\\06-array-map.js",
+      "arrow-functions\\07-array-filter.js",
+      "async-generator-interaction\\05-delegate-sync.js",
+      "async-generator-interaction\\06-delegate-async.js",
+      "async-generator-interaction\\10-real-world-example.js",
+      "collection-iteration\\01-map-keys.js",
+      "collection-iteration\\02-map-values.js",
+      "collection-iteration\\06-set-keys-values.js",
+      "collection-iteration\\10-real-world-example.js",
+      "const\\04-array-mutation.js",
+      "data-view\\03-uint16-big-endian.js",
+      "data-view\\04-little-endian.js",
+      "ecmascript-learning\\array-find-last-index\\06-remove-last.js",
+      "ecmascript-learning\\array-to-reversed\\01-basic.js",
+      "ecmascript-learning\\array-to-reversed\\02-original-unchanged.js",
+      "ecmascript-learning\\array-to-reversed\\03-strings.js",
+      "ecmascript-learning\\array-to-reversed\\04-objects.js",
+      "ecmascript-learning\\array-to-reversed\\06-chain.js",
+      "ecmascript-learning\\array-to-reversed\\07-history.js",
+      "ecmascript-learning\\array-to-reversed\\08-compare-reverse.js",
+      "ecmascript-learning\\array-to-reversed\\10-real-world-example.js",
+      "ecmascript-learning\\array-to-sorted\\01-numbers.js",
+      "ecmascript-learning\\array-to-sorted\\02-original-unchanged.js",
+      "ecmascript-learning\\array-to-sorted\\03-descending.js",
+      "ecmascript-learning\\array-to-sorted\\04-strings.js",
+      "ecmascript-learning\\array-to-sorted\\05-objects.js",
+      "ecmascript-learning\\array-to-sorted\\07-multi-field.js",
+      "ecmascript-learning\\array-to-sorted\\08-chaining.js",
+      "ecmascript-learning\\array-to-sorted\\09-sort-vs-tosorted.js",
+      "ecmascript-learning\\array-to-sorted\\10-real-world-example.js",
+      "ecmascript-learning\\array-to-spliced\\06-original-unchanged.js",
+      "ecmascript-learning\\array-to-spliced\\09-compare-splice.js",
+      "ecmascript-learning\\array-to-spliced\\10-real-world-example.js",
+      "ecmascript-learning\\array-with\\01-basic.js",
+      "ecmascript-learning\\array-with\\02-negative-index.js",
+      "ecmascript-learning\\array-with\\03-first.js",
+      "ecmascript-learning\\array-with\\04-original-unchanged.js",
+      "ecmascript-learning\\array-with\\07-dynamic-index.js",
+      "ecmascript-learning\\array-with\\08-chain.js",
+      "ecmascript-learning\\callback-functions\\04-array-callback.js",
+      "ecmascript-learning\\for-await-of\\10-real-world-example.js",
+      "ecmascript-learning\\higher-order-functions\\03-map.js",
+      "ecmascript-learning\\higher-order-functions\\04-filter.js",
+      "ecmascript-learning\\higher-order-functions\\06-predicate-factory.js",
+      "ecmascript-learning\\modern-closures\\07-loop-let.js",
+      "ecmascript-learning\\ternary-operator\\08-array-map.js",
+      "float16\\09-little-endian.js",
+      "for-in\\08-compare-object-keys.js",
+      "for-in-order\\01-integer-keys.js",
+      "for-in-order\\02-string-insertion.js",
+      "for-in-order\\03-mixed.js",
+      "for-in-order\\04-prototype-after-own.js",
+      "for-in-order\\05-shadow-duplicate.js",
+      "for-in-order\\06-symbols-excluded.js",
+      "for-in-order\\08-delete-reinsert.js",
+      "for-in-order\\09-numeric-looking-strings.js",
+      "for-in-order\\10-real-world-example.js",
+      "function\\anonymous-function.js",
+      "function\\arrow-function.js",
+      "function-apply\\07-append.js",
+      "function-bind\\10-real-world-example.js",
+      "generator-interaction\\06-delegate-array.js",
+      "generator-interaction\\07-delegate-return.js",
+      "generator-interaction\\10-real-world-example.js",
+      "iterator-helpers\\07-foreach.js",
+      "iterators\\05-custom-iterable.js",
+      "iterators\\07-spread-integration.js",
+      "iterators\\09-resettable-iterable.js",
+      "json-parse-source\\08-array-primitives.js",
+      "labelled-statements\\05-skip-row.js",
+      "let\\07-array-reference.js",
+      "map\\07-map-to-array.js",
+      "map-group-by\\09-insertion-order.js",
+      "number-parsing\\09-callback-radix.js",
+      "object-assign\\08-array-target.js",
+      "parameter-destructuring\\08-callback.js",
+      "promise-try\\05-synchronous-invocation.js",
+      "proxy\\10-real-world-example.js",
+      "regexp-duplicate-names\\04-global-alternatives.js",
+      "set\\01-create.js",
+      "set\\04-delete.js",
+      "set\\05-array-dedup.js",
+      "set\\07-union.js",
+      "set\\08-intersection.js",
+      "set\\09-difference.js",
+      "set\\10-real-world-example.js",
+      "set-methods\\01-union.js",
+      "set-methods\\02-intersection.js",
+      "set-methods\\03-difference.js",
+      "set-methods\\04-symmetric-difference.js",
+      "set-methods\\09-map-set-like.js",
+      "set-methods\\10-real-world-example.js",
+      "spread-operator\\01-copy-array.js",
+      "spread-operator\\02-merge-arrays.js",
+      "spread-operator\\07-spread-string.js",
+      "spread-operator\\08-insert-array.js",
+      "stable-sort\\01-equal-keys.js",
+      "stable-sort\\02-mixed-keys.js",
+      "stable-sort\\03-zero-comparator.js",
+      "stable-sort\\04-descending-ties.js",
+      "stable-sort\\06-copy-sorting.js",
+      "stable-sort\\07-tosorted-stable.js",
+      "stable-sort\\08-secondary-key.js",
+      "stable-sort\\10-real-world-example.js",
+      "string-ends-with\\09-list-filter.js",
+      "string-includes\\08-search-filter.js",
+      "string-match-all\\01-all-matches.js",
+      "string-match-all\\02-captures.js",
+      "string-match-all\\03-indexes.js",
+      "switch\\05-fallthrough.js",
+      "symbol-hooks\\09-matchall.js",
+      "template-literals\\07-array-format.js",
+      "typed-arrays\\01-creation.js"
+    ],
+    "Promise.allSettled": [
+      "ecmascript-learning\\promise-all-settled\\02-mixed.js",
+      "ecmascript-learning\\promise-all-settled\\04-reason-field.js",
+      "ecmascript-learning\\promise-all-settled\\09-retry-candidates.js",
+      "ecmascript-learning\\promise-all-settled\\10-real-world-example.js",
+      "ecmascript-learning\\promise-all-settled\\01-all-fulfilled.js",
+      "ecmascript-learning\\promise-all-settled\\03-value-field.js",
+      "ecmascript-learning\\promise-all-settled\\05-empty.js",
+      "ecmascript-learning\\promise-all-settled\\06-count-success.js",
+      "ecmascript-learning\\promise-all-settled\\07-count-failures.js",
+      "ecmascript-learning\\promise-all-settled\\08-extract-values.js"
+    ],
+    "Array.prototype.map": [
+      "ecmascript-learning\\promise-all-settled\\09-retry-candidates.js",
+      "array-flat\\07-order-items.js",
+      "array-flat\\10-real-world-example.js",
+      "array-flat-map\\08-map-flat-equivalence.js",
+      "array-from\\10-real-world-example.js",
+      "arrow-functions\\06-array-map.js",
+      "arrow-functions\\10-real-world-example.js",
+      "ecmascript-learning\\array-to-reversed\\04-objects.js",
+      "ecmascript-learning\\array-to-reversed\\06-chain.js",
+      "ecmascript-learning\\array-to-sorted\\05-objects.js",
+      "ecmascript-learning\\array-to-sorted\\07-multi-field.js",
+      "ecmascript-learning\\array-to-sorted\\08-chaining.js",
+      "ecmascript-learning\\array-to-sorted\\10-real-world-example.js",
+      "ecmascript-learning\\callback-functions\\04-array-callback.js",
+      "ecmascript-learning\\higher-order-functions\\03-map.js",
+      "ecmascript-learning\\lexical-this\\09-bind-vs-arrow.js",
+      "ecmascript-learning\\modern-closures\\07-loop-let.js",
+      "ecmascript-learning\\promise-all\\08-map-to-promises.js",
+      "ecmascript-learning\\promise-all\\09-aggregate-total.js",
+      "ecmascript-learning\\ternary-operator\\08-array-map.js",
+      "function\\anonymous-function.js",
+      "function\\arrow-function.js",
+      "function-bind\\10-real-world-example.js",
+      "map\\10-real-world-example.js",
+      "number-parsing\\09-callback-radix.js",
+      "object-from-entries\\03-transform-values.js",
+      "object-from-entries\\05-rename-keys.js",
+      "object-property-shorthand\\09-array-map.js",
+      "parameter-destructuring\\08-callback.js",
+      "regexp-duplicate-names\\04-global-alternatives.js",
+      "regexp-match-indices\\09-all-offsets.js",
+      "stable-sort\\01-equal-keys.js",
+      "stable-sort\\02-mixed-keys.js",
+      "stable-sort\\04-descending-ties.js",
+      "stable-sort\\07-tosorted-stable.js",
+      "stable-sort\\08-secondary-key.js",
+      "stable-sort\\10-real-world-example.js",
+      "string-match-all\\01-all-matches.js",
+      "string-match-all\\02-captures.js",
+      "string-match-all\\03-indexes.js",
+      "string-match-all\\10-real-world-example.js"
+    ],
+    "Object.create": [
+      "error-is-error\\05-prototype-imitation.js",
+      "array-is-array\\08-fake-prototype.js",
+      "for-in\\04-own-check.js",
+      "for-in-order\\04-prototype-after-own.js",
+      "for-in-order\\05-shadow-duplicate.js",
+      "for-in-order\\07-nonenumerable-shadows.js",
+      "for-in-order\\10-real-world-example.js",
+      "object-accessors\\09-inherited-receiver.js",
+      "object-get-own-property-symbols\\06-inherited-excluded.js",
+      "object-keys\\08-inherited-excluded.js",
+      "object-prototypes\\01-inherit.js",
+      "object-prototypes\\02-own-keys.js",
+      "object-prototypes\\03-prototype.js",
+      "object-prototypes\\04-predicate.js",
+      "object-prototypes\\05-shadow.js",
+      "object-prototypes\\06-delete-shadow.js",
+      "object-prototypes\\08-null-prototype.js",
+      "object-prototypes\\10-real-world-example.js",
+      "object-set-prototype-of\\08-same-allowed.js",
+      "object-set-prototype-of\\10-real-world-example.js",
+      "operators\\02-in.js"
+    ],
+    "Error.prototype": [
+      "error-is-error\\05-prototype-imitation.js"
+    ],
+    "ValidationError.prototype.toString": [
+      "error-types\\09-custom-error.js"
+    ],
+    "Array.isArray": [
+      "arguments-object\\03-not-array.js",
+      "arguments-object\\10-real-world-example.js",
+      "array-is-array\\01-array.js",
+      "array-is-array\\02-empty.js",
+      "array-is-array\\03-object.js",
+      "array-is-array\\04-array-like.js",
+      "array-is-array\\05-null.js",
+      "array-is-array\\06-typed-array.js",
+      "array-is-array\\07-array-prototype.js",
+      "array-is-array\\08-fake-prototype.js",
+      "array-is-array\\09-proxy.js",
+      "array-is-array\\10-real-world-example.js",
+      "data-types\\08-arrays.js",
+      "hashbang\\05-argument-array.js",
+      "json-parse\\10-real-world-example.js",
+      "symbol-hooks\\05-species.js"
+    ],
+    "Array.prototype.reduce": [
+      "arguments-object\\04-convert.js",
+      "arrow-functions\\10-real-world-example.js",
+      "ecmascript-learning\\higher-order-functions\\05-reduce.js",
+      "ecmascript-learning\\modern-closures\\10-real-world-example.js",
+      "hashbang\\10-real-world-example.js",
+      "string-match-all\\10-real-world-example.js",
+      "template-literals\\09-nested-expression.js"
+    ],
+    "Array.from": [
+      "arguments-object\\04-convert.js",
+      "array-fill\\10-real-world-example.js",
+      "array-from\\01-string.js",
+      "array-from\\02-set.js",
+      "array-from\\03-map-keys.js",
+      "array-from\\04-array-like.js",
+      "array-from\\05-mapping-callback.js",
+      "array-from\\06-sequence.js",
+      "array-from\\07-range.js",
+      "array-from\\08-deduplicate.js",
+      "array-from\\09-object-records.js",
+      "array-from\\10-real-world-example.js"
+    ],
+    "Array.prototype.at": [
+      "array-at\\01-positive-index.js",
+      "array-at\\02-negative-index.js",
+      "array-at\\03-second-last.js",
+      "array-at\\04-zero-index.js",
+      "array-at\\05-out-of-range.js",
+      "array-at\\06-empty-array.js",
+      "array-at\\08-dynamic-index.js",
+      "array-at\\09-readability.js",
+      "array-at\\10-real-world-example.js"
+    ],
+    "String.prototype.at": [
+      "array-at\\07-string-at.js"
+    ],
+    "Array.prototype.length": [
+      "array-at\\09-readability.js",
+      "array-basics\\07-sparse-slots.js",
+      "array-basics\\08-truncate.js",
+      "array-copy-within\\07-length.js",
+      "array-copy-within\\08-empty.js",
+      "array-copy-within\\09-holes-copied.js",
+      "array-fill\\07-empty-array.js",
+      "array-of\\01-single-number.js",
+      "array-of\\04-mixed-values.js",
+      "array-of\\06-compare-array-constructor.js",
+      "array-of\\07-null-undefined.js",
+      "array-of\\09-nested.js",
+      "array-spread\\07-immutable-add.js",
+      "array-spread\\10-real-world-example.js",
+      "do-while\\07-array.js",
+      "do-while\\10-real-world-example.js",
+      "ecmascript-learning\\array-find-last\\08-filter-difference.js",
+      "ecmascript-learning\\array-to-reversed\\09-empty.js",
+      "ecmascript-learning\\logical-operators\\08-falsy-values.js",
+      "ecmascript-learning\\modern-closures\\10-real-world-example.js",
+      "for-in-order\\07-nonenumerable-shadows.js",
+      "stable-sort\\09-empty.js",
+      "string-match-all\\04-no-match.js",
+      "string-match-all\\06-string-pattern.js",
+      "string-match-all\\08-original-state.js",
+      "string-match-all\\09-single-use-iterator.js",
+      "template-literals\\09-nested-expression.js",
+      "unicode-strings\\03-length-vs-iteration.js"
+    ],
+    "Array.prototype.pop": [
+      "array-basics\\01-push-pop.js"
+    ],
+    "Array.prototype.unshift": [
+      "array-basics\\02-shift-unshift.js"
+    ],
+    "Array.prototype.shift": [
+      "array-basics\\02-shift-unshift.js",
+      "array-basics\\10-real-world-example.js"
+    ],
+    "Array.prototype.slice": [
+      "array-basics\\03-slice.js",
+      "array-basics\\04-negative-slice.js",
+      "array-basics\\09-shallow-slice.js",
+      "array-copy-within\\10-real-world-example.js",
+      "array-spread\\03-insert.js",
+      "spread-operator\\08-insert-array.js"
+    ],
+    "Array.prototype.splice": [
+      "array-basics\\05-splice-removed.js",
+      "array-find-index\\05-delete-record.js",
+      "array-index-of\\10-real-world-example.js",
+      "ecmascript-learning\\array-find-last-index\\06-remove-last.js",
+      "ecmascript-learning\\array-to-spliced\\09-compare-splice.js"
+    ],
+    "Array.prototype.sort": [
+      "array-basics\\06-numeric-sort.js",
+      "ecmascript-learning\\array-to-sorted\\09-sort-vs-tosorted.js",
+      "stable-sort\\01-equal-keys.js",
+      "stable-sort\\02-mixed-keys.js",
+      "stable-sort\\03-zero-comparator.js",
+      "stable-sort\\04-descending-ties.js",
+      "stable-sort\\05-mutation.js",
+      "stable-sort\\06-copy-sorting.js",
+      "stable-sort\\08-secondary-key.js",
+      "stable-sort\\09-empty.js",
+      "stable-sort\\10-real-world-example.js"
+    ],
+    "ArrayBuffer.prototype.byteLength": [
+      "array-buffer\\01-byte-length.js",
+      "array-buffer\\09-empty.js",
+      "array-buffer-transfer\\02-source-detached.js",
+      "resizable-array-buffer\\01-create.js",
+      "resizable-array-buffer\\02-grow.js",
+      "resizable-array-buffer\\04-shrink.js"
+    ],
+    "ArrayBuffer.isView": [
+      "array-buffer\\04-view-predicate.js",
+      "shared-array-buffer\\06-typed-view.js"
+    ],
+    "ArrayBuffer.prototype.slice": [
+      "array-buffer\\05-slice-copy.js"
+    ],
+    "Uint8Array.prototype.byteOffset": [
+      "array-buffer\\06-offset-view.js"
+    ],
+    "Uint8Array.prototype.byteLength": [
+      "array-buffer\\06-offset-view.js"
+    ],
+    "Uint8Array.prototype.buffer": [
+      "array-buffer\\07-buffer-identity.js"
+    ],
+    "Uint8Array.prototype.set": [
+      "array-buffer\\10-real-world-example.js",
+      "array-buffer-transfer\\01-transfer-bytes.js",
+      "array-buffer-transfer\\05-truncate.js",
+      "array-buffer-transfer\\10-real-world-example.js",
+      "growable-shared-array-buffer\\05-new-bytes-zero.js",
+      "resizable-array-buffer\\03-zero-new-bytes.js",
+      "resizable-array-buffer\\10-real-world-example.js",
+      "typed-arrays\\07-set.js"
+    ],
+    "Uint8Array.prototype.join": [
+      "array-buffer\\10-real-world-example.js",
+      "array-buffer-transfer\\01-transfer-bytes.js",
+      "array-buffer-transfer\\04-zero-extension.js",
+      "array-buffer-transfer\\05-truncate.js",
+      "growable-shared-array-buffer\\05-new-bytes-zero.js",
+      "resizable-array-buffer\\03-zero-new-bytes.js",
+      "resizable-array-buffer\\10-real-world-example.js",
+      "typed-array-modern-methods\\05-tosorted.js",
+      "typed-array-modern-methods\\06-toreversed.js",
+      "typed-array-modern-methods\\07-with.js",
+      "typed-array-modern-methods\\08-unchanged.js",
+      "typed-array-modern-methods\\10-real-world-example.js",
+      "typed-arrays\\02-width-coercion.js",
+      "typed-arrays\\07-set.js",
+      "typed-arrays\\08-subarray-shared.js",
+      "uint8array-base64\\01-decode.js",
+      "uint8array-base64\\06-whitespace.js",
+      "uint8array-base64\\08-existing-destination.js",
+      "uint8array-base64\\10-real-world-example.js",
+      "uint8array-hex\\01-decode.js",
+      "uint8array-hex\\07-existing-destination.js",
+      "uint8array-hex\\10-real-world-example.js"
+    ],
+    "ArrayBuffer.prototype.detached": [
+      "array-buffer-transfer\\02-source-detached.js",
+      "array-buffer-transfer\\07-fixed-destination.js",
+      "array-buffer-transfer\\10-real-world-example.js"
+    ],
+    "Uint8Array.prototype.length": [
+      "array-buffer-transfer\\06-old-view.js",
+      "growable-shared-array-buffer\\03-tracking.js",
+      "growable-shared-array-buffer\\04-fixed-view.js",
+      "resizable-array-buffer\\05-tracking.js",
+      "resizable-array-buffer\\06-fixed-view.js",
+      "resizable-array-buffer\\07-out-of-bounds-view.js",
+      "uint8array-base64\\03-empty.js",
+      "uint8array-hex\\04-empty.js"
+    ],
+    "ArrayBuffer.prototype.transferToFixedLength": [
+      "array-buffer-transfer\\07-fixed-destination.js",
+      "array-buffer-transfer\\10-real-world-example.js"
+    ],
+    "Array.prototype.copyWithin": [
+      "array-copy-within\\01-copy-suffix.js",
+      "array-copy-within\\02-end.js",
+      "array-copy-within\\03-overlap.js",
+      "array-copy-within\\04-negative-target.js",
+      "array-copy-within\\05-negative-source.js",
+      "array-copy-within\\06-same-array.js",
+      "array-copy-within\\07-length.js",
+      "array-copy-within\\08-empty.js",
+      "array-copy-within\\09-holes-copied.js",
+      "array-copy-within\\10-real-world-example.js"
+    ],
+    "Array.prototype.fill": [
+      "array-fill\\01-all.js",
+      "array-fill\\02-start.js",
+      "array-fill\\03-exclusive-end.js",
+      "array-fill\\04-negative-start.js",
+      "array-fill\\05-empty-range.js",
+      "array-fill\\06-same-array.js",
+      "array-fill\\07-empty-array.js",
+      "array-fill\\08-sparse.js",
+      "array-fill\\09-shared-reference.js"
+    ],
+    "Array.prototype.findIndex": [
+      "array-find-index\\01-number-index.js",
+      "array-find-index\\02-no-match.js",
+      "array-find-index\\03-object-index.js",
+      "array-find-index\\04-update-record.js",
+      "array-find-index\\05-delete-record.js",
+      "array-find-index\\06-complex-condition.js",
+      "array-find-index\\07-duplicate-values.js",
+      "array-find-index\\08-status-lookup.js",
+      "array-find-index\\09-safe-update.js",
+      "array-find-index\\10-real-world-example.js",
+      "ecmascript-learning\\array-find-last-index\\08-compare-find-index.js"
+    ],
+    "Array.prototype.flat": [
+      "array-flat\\01-default-depth.js",
+      "array-flat\\02-depth-two.js",
+      "array-flat\\03-infinity.js",
+      "array-flat\\04-no-nesting.js",
+      "array-flat\\05-empty-slots.js",
+      "array-flat\\06-grouped-values.js",
+      "array-flat\\07-order-items.js",
+      "array-flat\\08-depth-control.js",
+      "array-flat\\09-matrix-rows.js",
+      "array-flat\\10-real-world-example.js",
+      "array-flat-map\\08-map-flat-equivalence.js"
+    ],
+    "Array.prototype.flatMap": [
+      "array-flat-map\\01-basic-transform.js",
+      "array-flat-map\\02-return-single-values.js",
+      "array-flat-map\\03-filter-with-empty-array.js",
+      "array-flat-map\\04-split-sentences.js",
+      "array-flat-map\\05-one-level-only.js",
+      "array-flat-map\\06-expand-orders.js",
+      "array-flat-map\\07-normalize-tags.js",
+      "array-flat-map\\08-map-flat-equivalence.js",
+      "array-flat-map\\09-transform-records.js",
+      "array-flat-map\\10-real-world-example.js"
+    ],
+    "Map.prototype.keys": [
+      "array-from\\03-map-keys.js",
+      "collection-iteration\\01-map-keys.js",
+      "collection-iteration\\10-real-world-example.js",
+      "map\\07-map-to-array.js"
+    ],
+    "Array.prototype.includes": [
+      "array-includes\\01-basic.js",
+      "array-includes\\02-missing.js",
+      "array-includes\\03-start-index.js",
+      "array-includes\\04-negative-index.js",
+      "array-includes\\05-nan.js",
+      "array-includes\\06-string-values.js",
+      "array-includes\\07-validation.js",
+      "array-includes\\08-permission.js",
+      "array-includes\\09-object-reference.js",
+      "array-includes\\10-real-world-example.js",
+      "array-index-of\\08-nan.js"
+    ],
+    "Array.prototype.indexOf": [
+      "array-index-of\\01-first.js",
+      "array-index-of\\03-missing.js",
+      "array-index-of\\04-start.js",
+      "array-index-of\\05-negative-start.js",
+      "array-index-of\\07-types.js",
+      "array-index-of\\08-nan.js",
+      "array-index-of\\09-identity.js",
+      "array-index-of\\10-real-world-example.js"
+    ],
+    "Array.prototype.lastIndexOf": [
+      "array-index-of\\02-last.js",
+      "array-index-of\\06-backward-start.js"
+    ],
+    "Array.prototype": [
+      "array-is-array\\07-array-prototype.js",
+      "array-is-array\\08-fake-prototype.js",
+      "function-apply\\07-append.js",
+      "function-call\\07-array-like-join.js",
+      "object-inspection\\06-prototype.js",
+      "object-inspection\\09-prototype-predicate.js"
+    ],
+    "Object.prototype.items": [
+      "array-is-array\\10-real-world-example.js",
+      "optional-chaining\\08-array-missing.js"
+    ],
+    "Array.prototype.keys": [
+      "array-iterators\\01-keys.js",
+      "array-iterators\\05-sparse-keys.js"
+    ],
+    "Array.prototype.values": [
+      "array-iterators\\02-values.js",
+      "array-iterators\\04-next.js",
+      "array-iterators\\06-sparse-values.js",
+      "array-iterators\\07-live-array.js",
+      "array-iterators\\08-iterator-itself.js"
+    ],
+    "Array.prototype.entries": [
+      "array-iterators\\03-entries.js",
+      "array-iterators\\09-empty.js",
+      "array-iterators\\10-real-world-example.js",
+      "for-of\\06-array-entries.js"
+    ],
+    "Symbol.iterator": [
+      "array-iterators\\08-iterator-itself.js",
+      "ecmascript-learning\\weak-ref\\07-no-enumeration.js",
+      "for-of\\09-custom-iterable.js",
+      "iterators\\01-array-iterator.js",
+      "iterators\\02-next-done.js",
+      "iterators\\03-string-iterator.js",
+      "iterators\\05-custom-iterable.js",
+      "iterators\\06-for-of-integration.js",
+      "iterators\\07-spread-integration.js",
+      "iterators\\09-resettable-iterable.js",
+      "iterators\\10-real-world-example.js",
+      "weakmap\\08-no-enumeration.js",
+      "weakset\\07-no-iteration.js"
+    ],
+    "Array.of": [
+      "array-of\\01-single-number.js",
+      "array-of\\02-multiple-values.js",
+      "array-of\\03-string.js",
+      "array-of\\04-mixed-values.js",
+      "array-of\\05-object.js",
+      "array-of\\06-compare-array-constructor.js",
+      "array-of\\07-null-undefined.js",
+      "array-of\\08-helper.js",
+      "array-of\\09-nested.js",
+      "array-of\\10-real-world-example.js"
+    ],
+    "Math.max": [
+      "array-spread\\04-function-args.js",
+      "function-apply\\03-maximum.js",
+      "function-apply\\09-spread-comparison.js",
+      "function-to-string\\04-native-placeholder.js",
+      "math-basics\\08-empty-extrema.js",
+      "object-values\\08-max.js",
+      "rest-operator\\04-find-max.js",
+      "spread-operator\\03-function-arguments.js"
+    ],
+    "Array.prototype.filter": [
+      "arrow-functions\\07-array-filter.js",
+      "arrow-functions\\10-real-world-example.js",
+      "ecmascript-learning\\array-find-last\\08-filter-difference.js",
+      "ecmascript-learning\\higher-order-functions\\04-filter.js",
+      "ecmascript-learning\\higher-order-functions\\06-predicate-factory.js",
+      "ecmascript-learning\\logical-operators\\08-falsy-values.js",
+      "set\\08-intersection.js",
+      "set\\09-difference.js",
+      "string-ends-with\\09-list-filter.js",
+      "string-includes\\08-search-filter.js"
+    ],
+    "Object.prototype.labels": [
+      "arrow-functions\\08-lexical-this.js",
+      "ecmascript-learning\\lexical-this\\03-map-callback.js"
+    ],
+    "Object.prototype.load": [
+      "async\\05-async-method.js",
+      "method-shorthand\\05-async-method.js"
+    ],
+    "Atomics.store": [
+      "atomics\\01-store-load.js",
+      "atomics-wait-async\\06-store-notify.js",
+      "atomics-wait-async\\10-real-world-example.js",
+      "growable-shared-array-buffer\\10-real-world-example.js",
+      "shared-array-buffer\\09-atomic-store-load.js"
+    ],
+    "Atomics.load": [
+      "atomics\\01-store-load.js",
+      "atomics-wait-async\\06-store-notify.js",
+      "atomics-wait-async\\10-real-world-example.js",
+      "growable-shared-array-buffer\\10-real-world-example.js",
+      "shared-array-buffer\\09-atomic-store-load.js",
+      "shared-array-buffer\\10-real-world-example.js"
+    ],
+    "Atomics.add": [
+      "atomics\\02-add-old-value.js",
+      "shared-array-buffer\\10-real-world-example.js"
+    ],
+    "Atomics.sub": [
+      "atomics\\03-subtract.js"
+    ],
+    "Atomics.exchange": [
+      "atomics\\04-exchange.js"
+    ],
+    "Atomics.compareExchange": [
+      "atomics\\05-compare-exchange.js",
+      "atomics\\06-failed-compare.js"
+    ],
+    "Atomics.and": [
+      "atomics\\07-bitwise.js"
+    ],
+    "Atomics.or": [
+      "atomics\\07-bitwise.js"
+    ],
+    "Atomics.xor": [
+      "atomics\\07-bitwise.js"
+    ],
+    "Atomics.wait": [
+      "atomics\\08-wait-not-equal.js",
+      "atomics\\09-wait-timeout.js"
+    ],
+    "Atomics.notify": [
+      "atomics\\10-real-world-example.js",
+      "atomics-wait-async\\04-promise-wait.js",
+      "atomics-wait-async\\05-notify-count.js",
+      "atomics-wait-async\\06-store-notify.js",
+      "atomics-wait-async\\10-real-world-example.js"
+    ],
+    "Atomics.isLockFree": [
+      "atomics\\10-real-world-example.js"
+    ],
+    "BigInt.prototype.toString": [
+      "bigint\\08-safe-integer.js",
+      "numeric-separators\\05-bigint.js"
+    ],
+    "BigInt64Array.BYTES_PER_ELEMENT": [
+      "bigint-typed-arrays\\07-bytes.js"
+    ],
+    "DataView.prototype.setBigInt64": [
+      "bigint-typed-arrays\\08-dataview-signed.js"
+    ],
+    "DataView.prototype.getBigInt64": [
+      "bigint-typed-arrays\\08-dataview-signed.js"
+    ],
+    "DataView.prototype.setBigUint64": [
+      "bigint-typed-arrays\\09-dataview-unsigned.js"
+    ],
+    "DataView.prototype.getBigUint64": [
+      "bigint-typed-arrays\\09-dataview-unsigned.js"
+    ],
+    "Counter.prototype.value": [
+      "class-fields\\01-public-field.js",
+      "weakmap\\06-class-private-data.js"
+    ],
+    "Counter.prototype.read": [
+      "class-fields\\03-private-field.js",
+      "class-fields\\05-private-method.js",
+      "ecmascript-learning\\lexical-this\\06-class-arrow-field-concept.js"
+    ],
+    "Counter.prototype.run": [
+      "class-fields\\06-private-accessors.js"
+    ],
+    "Order.prototype.format": [
+      "class-fields\\10-real-world-example.js"
+    ],
+    "Dog.prototype.speak": [
+      "class-inheritance\\01-extends.js"
+    ],
+    "Admin.prototype.name": [
+      "class-inheritance\\02-super-constructor.js"
+    ],
+    "B.prototype.read": [
+      "class-inheritance\\03-override.js",
+      "class-inheritance\\04-super-method.js"
+    ],
+    "List.prototype.total": [
+      "class-inheritance\\07-array-subclass.js"
+    ],
+    "AuditService.prototype.format": [
+      "class-inheritance\\10-real-world-example.js"
+    ],
+    "Calc.prototype.add": [
+      "class-static-methods\\02-not-on-instance.js"
+    ],
+    "Number.isFinite": [
+      "class-static-methods\\10-real-world-example.js",
+      "date\\10-real-world-example.js",
+      "number-behavior\\09-finite.js",
+      "number-methods\\02-isfinite.js",
+      "number-parsing\\08-isfinite-coercion.js",
+      "type-conversion\\10-real-world-example.js"
+    ],
+    "User.prototype.name": [
+      "classes\\01-declaration.js"
+    ],
+    "Counter.prototype.inc": [
+      "classes\\02-method.js",
+      "weakmap\\06-class-private-data.js"
+    ],
+    "User.prototype.role": [
+      "classes\\03-expression.js"
+    ],
+    "Item.prototype.read": [
+      "classes\\05-shared-method.js",
+      "classes\\09-strict-methods.js"
+    ],
+    "Box.prototype.doubled": [
+      "classes\\06-getter.js"
+    ],
+    "Box.prototype.value": [
+      "classes\\07-setter.js"
+    ],
+    "Box.prototype.n": [
+      "classes\\07-setter.js"
+    ],
+    "Order.prototype.summary": [
+      "classes\\10-real-world-example.js"
+    ],
+    "Map.prototype.values": [
+      "collection-iteration\\02-map-values.js"
+    ],
+    "Map.prototype.entries": [
+      "collection-iteration\\03-map-entries.js"
+    ],
+    "Map.prototype.forEach": [
+      "collection-iteration\\04-map-foreach.js"
+    ],
+    "Map.prototype.clear": [
+      "collection-iteration\\05-map-clear.js"
+    ],
+    "Map.prototype.size": [
+      "collection-iteration\\05-map-clear.js",
+      "map\\03-delete.js",
+      "map\\06-from-array.js",
+      "map\\09-cache.js"
+    ],
+    "Set.prototype.keys": [
+      "collection-iteration\\06-set-keys-values.js"
+    ],
+    "Set.prototype.values": [
+      "collection-iteration\\06-set-keys-values.js"
+    ],
+    "Set.prototype.entries": [
+      "collection-iteration\\07-set-entries.js"
+    ],
+    "Set.prototype.forEach": [
+      "collection-iteration\\08-set-foreach.js"
+    ],
+    "Set.prototype.clear": [
+      "collection-iteration\\09-set-clear.js"
+    ],
+    "Set.prototype.size": [
+      "collection-iteration\\09-set-clear.js",
+      "set\\02-add.js",
+      "set-methods\\08-original-unchanged.js"
+    ],
+    "Map.prototype.delete": [
+      "collection-iteration\\10-real-world-example.js",
+      "map\\03-delete.js"
+    ],
+    "Map.prototype.set": [
+      "collection-iteration\\10-real-world-example.js",
+      "ecmascript-learning\\modern-closures\\08-memoization.js",
+      "ecmascript-learning\\weak-references\\07-cache-shape.js",
+      "ecmascript-learning\\weak-references\\08-weakmap-vs-map.js",
+      "ecmascript-learning\\weak-references\\10-real-world-example.js",
+      "map\\01-set-get.js",
+      "map\\08-frequency.js",
+      "map\\09-cache.js",
+      "map-get-or-insert\\02-retain-existing.js",
+      "map-get-or-insert\\03-undefined-is-existing.js",
+      "map-get-or-insert\\05-lazy-callback.js"
+    ],
+    "Object.prototype.name": [
+      "computed-property-names\\01-variable-key.js",
+      "ecmascript-learning\\logical-operators\\10-real-world-example.js",
+      "enhanced-object-literals\\01-property-shorthand.js",
+      "object-property-shorthand\\01-basic.js",
+      "object-property-shorthand\\02-multiple.js",
+      "optional-chaining\\01-property.js",
+      "spread-operator\\04-copy-object.js",
+      "template-literals\\04-object-values.js",
+      "template-literals\\10-real-world-example.js"
+    ],
+    "Object.prototype.userId": [
+      "computed-property-names\\02-expression-key.js",
+      "enhanced-object-literals\\04-expression-key.js"
+    ],
+    "Object.prototype.status": [
+      "computed-property-names\\03-dynamic-status.js",
+      "ecmascript-learning\\ternary-operator\\04-object-property.js",
+      "enhanced-object-literals\\03-computed-property.js",
+      "object-property-shorthand\\10-real-world-example.js"
+    ],
+    "Array.prototype.forEach": [
+      "computed-property-names\\04-loop-build.js"
+    ],
+    "Object.prototype.email": [
+      "computed-property-names\\05-form-fields.js"
+    ],
+    "Object.prototype.ADMIN": [
+      "computed-property-names\\06-grouping.js"
+    ],
+    "Object.prototype.item_2": [
+      "computed-property-names\\07-function-result-key.js"
+    ],
+    "Object.prototype.prodUrl": [
+      "computed-property-names\\09-dynamic-config.js"
+    ],
+    "Object.prototype.west": [
+      "computed-property-names\\10-real-world-example.js"
+    ],
+    "Object.prototype.role": [
+      "const\\03-object-mutation.js",
+      "object-assign\\09-clone-then-update.js",
+      "object-literal-prototype\\01-initializer.js",
+      "object-literal-prototype\\07-own-overrides.js",
+      "object-spread\\03-override.js",
+      "object-spread\\04-order.js",
+      "object-spread\\09-conditional-spread.js",
+      "spread-operator\\06-override-property.js",
+      "template-literals\\04-object-values.js"
+    ],
+    "Object.prototype.theme": [
+      "const\\05-reference-stability.js",
+      "nullish-assignment\\10-real-world-example.js"
+    ],
+    "DataView.prototype.setUint8": [
+      "data-view\\01-uint8.js",
+      "data-view\\10-real-world-example.js"
+    ],
+    "DataView.prototype.getUint8": [
+      "data-view\\01-uint8.js",
+      "data-view\\10-real-world-example.js"
+    ],
+    "DataView.prototype.setInt8": [
+      "data-view\\02-int8.js"
+    ],
+    "DataView.prototype.getInt8": [
+      "data-view\\02-int8.js"
+    ],
+    "DataView.prototype.setUint16": [
+      "data-view\\03-uint16-big-endian.js",
+      "data-view\\04-little-endian.js",
+      "data-view\\08-unaligned-access.js",
+      "shared-array-buffer\\08-dataview.js"
+    ],
+    "DataView.prototype.buffer": [
+      "data-view\\03-uint16-big-endian.js",
+      "data-view\\04-little-endian.js",
+      "float16\\09-little-endian.js"
+    ],
+    "DataView.prototype.setInt16": [
+      "data-view\\05-int16.js"
+    ],
+    "DataView.prototype.getInt16": [
+      "data-view\\05-int16.js"
+    ],
+    "DataView.prototype.setInt32": [
+      "data-view\\06-int32-uint32.js"
+    ],
+    "DataView.prototype.getInt32": [
+      "data-view\\06-int32-uint32.js"
+    ],
+    "DataView.prototype.getUint32": [
+      "data-view\\06-int32-uint32.js",
+      "data-view\\10-real-world-example.js"
+    ],
+    "DataView.prototype.setFloat32": [
+      "data-view\\07-floats.js"
+    ],
+    "DataView.prototype.setFloat64": [
+      "data-view\\07-floats.js"
+    ],
+    "DataView.prototype.getFloat32": [
+      "data-view\\07-floats.js"
+    ],
+    "DataView.prototype.getFloat64": [
+      "data-view\\07-floats.js"
+    ],
+    "DataView.prototype.setUint32": [
+      "data-view\\10-real-world-example.js"
+    ],
+    "Date.prototype.toISOString": [
+      "date\\01-iso.js",
+      "date\\02-epoch.js",
+      "date\\03-utc-factory.js",
+      "date\\08-update.js"
+    ],
+    "Date.UTC": [
+      "date\\03-utc-factory.js"
+    ],
+    "Date.prototype.getUTCFullYear": [
+      "date\\04-utc-fields.js"
+    ],
+    "Date.prototype.getUTCMonth": [
+      "date\\04-utc-fields.js"
+    ],
+    "Date.prototype.getUTCDate": [
+      "date\\04-utc-fields.js",
+      "date\\08-update.js"
+    ],
+    "Date.prototype.getUTCHours": [
+      "date\\04-utc-fields.js"
+    ],
+    "Date.parse": [
+      "date\\05-parse.js"
+    ],
+    "Number.isNaN": [
+      "date\\06-invalid.js",
+      "float16\\06-nan.js",
+      "math-sum-precise\\07-nan.js",
+      "math-sum-precise\\08-opposite-infinity.js",
+      "number-behavior\\03-nan.js",
+      "number-methods\\01-isnan.js",
+      "number-methods\\09-nan-invalid-input.js",
+      "number-parsing\\03-prefix.js",
+      "number-parsing\\06-invalid.js",
+      "number-parsing\\07-isnan-coercion.js",
+      "type-conversion\\02-invalid.js",
+      "type-conversion\\04-nullish.js"
+    ],
+    "Date.prototype.getTime": [
+      "date\\06-invalid.js"
+    ],
+    "Date.prototype.setUTCDate": [
+      "date\\08-update.js"
+    ],
+    "Date.prototype.toJSON": [
+      "date\\09-json.js"
+    ],
+    "Date.now": [
+      "date\\10-real-world-example.js"
+    ],
+    "Number.isInteger": [
+      "date\\10-real-world-example.js",
+      "function\\recursive-function.js",
+      "number-methods\\03-isinteger.js",
+      "number-parsing\\10-real-world-example.js"
+    ],
+    "Date.prototype.getHours": [
+      "date\\10-real-world-example.js"
+    ],
+    "Date.prototype.toLocaleString": [
+      "date\\10-real-world-example.js"
+    ],
+    "Array.prototype.findLastIndex": [
+      "ecmascript-learning\\array-find-last-index\\01-number.js",
+      "ecmascript-learning\\array-find-last-index\\02-no-match.js",
+      "ecmascript-learning\\array-find-last-index\\03-object.js",
+      "ecmascript-learning\\array-find-last-index\\04-duplicates.js",
+      "ecmascript-learning\\array-find-last-index\\05-update-last.js",
+      "ecmascript-learning\\array-find-last-index\\06-remove-last.js",
+      "ecmascript-learning\\array-find-last-index\\07-index-callback.js",
+      "ecmascript-learning\\array-find-last-index\\08-compare-find-index.js",
+      "ecmascript-learning\\array-find-last-index\\09-history.js",
+      "ecmascript-learning\\array-find-last-index\\10-real-world-example.js"
+    ],
+    "Array.prototype.toReversed": [
+      "ecmascript-learning\\array-to-reversed\\01-basic.js",
+      "ecmascript-learning\\array-to-reversed\\02-original-unchanged.js",
+      "ecmascript-learning\\array-to-reversed\\03-strings.js",
+      "ecmascript-learning\\array-to-reversed\\04-objects.js",
+      "ecmascript-learning\\array-to-reversed\\05-new-array.js",
+      "ecmascript-learning\\array-to-reversed\\06-chain.js",
+      "ecmascript-learning\\array-to-reversed\\07-history.js",
+      "ecmascript-learning\\array-to-reversed\\08-compare-reverse.js",
+      "ecmascript-learning\\array-to-reversed\\09-empty.js",
+      "ecmascript-learning\\array-to-reversed\\10-real-world-example.js"
+    ],
+    "Array.prototype.reverse": [
+      "ecmascript-learning\\array-to-reversed\\08-compare-reverse.js"
+    ],
+    "Array.prototype.toSorted": [
+      "ecmascript-learning\\array-to-sorted\\01-numbers.js",
+      "ecmascript-learning\\array-to-sorted\\02-original-unchanged.js",
+      "ecmascript-learning\\array-to-sorted\\03-descending.js",
+      "ecmascript-learning\\array-to-sorted\\04-strings.js",
+      "ecmascript-learning\\array-to-sorted\\05-objects.js",
+      "ecmascript-learning\\array-to-sorted\\06-copy-semantics.js",
+      "ecmascript-learning\\array-to-sorted\\07-multi-field.js",
+      "ecmascript-learning\\array-to-sorted\\08-chaining.js",
+      "ecmascript-learning\\array-to-sorted\\09-sort-vs-tosorted.js",
+      "ecmascript-learning\\array-to-sorted\\10-real-world-example.js",
+      "stable-sort\\07-tosorted-stable.js"
+    ],
+    "Array.prototype.toSpliced": [
+      "ecmascript-learning\\array-to-spliced\\01-delete.js",
+      "ecmascript-learning\\array-to-spliced\\02-insert.js",
+      "ecmascript-learning\\array-to-spliced\\03-replace.js",
+      "ecmascript-learning\\array-to-spliced\\04-multiple-insert.js",
+      "ecmascript-learning\\array-to-spliced\\05-negative-start.js",
+      "ecmascript-learning\\array-to-spliced\\06-original-unchanged.js",
+      "ecmascript-learning\\array-to-spliced\\07-zero-delete.js",
+      "ecmascript-learning\\array-to-spliced\\08-object-records.js",
+      "ecmascript-learning\\array-to-spliced\\09-compare-splice.js",
+      "ecmascript-learning\\array-to-spliced\\10-real-world-example.js"
+    ],
+    "Symbol.asyncIterator": [
+      "ecmascript-learning\\async-iterators\\03-symbol-async-iterator.js",
+      "ecmascript-learning\\async-iterators\\04-delayed-next.js",
+      "ecmascript-learning\\async-iterators\\08-page-iterator.js",
+      "ecmascript-learning\\async-iterators\\10-real-world-example.js",
+      "ecmascript-learning\\for-await-of\\02-custom-iterable.js"
+    ],
+    "Object.keys": [
+      "ecmascript-learning\\enhanced-function-parameters\\09-destructure-plus-rest.js",
+      "ecmascript-learning\\enhanced-function-parameters\\10-real-world-example.js",
+      "json-modules\\06-namespace-shape.js",
+      "object-assign\\05-multiple-sources.js",
+      "object-from-entries\\04-filter-properties.js",
+      "object-get-own-property-symbols\\05-strings-excluded.js",
+      "object-group-by\\03-empty.js",
+      "object-inspection\\02-keys-vs-names.js",
+      "object-keys\\01-basic.js",
+      "object-keys\\02-count.js",
+      "object-keys\\03-iterate.js",
+      "object-keys\\04-validation.js",
+      "object-keys\\05-filter-keys.js",
+      "object-keys\\06-dynamic-processing.js",
+      "object-keys\\07-symbol-limitation.js",
+      "object-keys\\08-inherited-excluded.js",
+      "object-keys\\09-empty-check.js",
+      "object-keys\\10-real-world-example.js",
+      "object-prototypes\\02-own-keys.js",
+      "object-rest\\05-function-parameter.js",
+      "parameter-destructuring\\06-rest-properties.js",
+      "property-descriptors\\04-enumerable.js",
+      "proxy\\05-delete.js",
+      "proxy\\06-ownkeys.js"
+    ],
+    "Object.prototype.read": [
+      "ecmascript-learning\\lexical-this\\01-arrow-captures-this.js",
+      "ecmascript-learning\\lexical-this\\02-normal-function-different.js",
+      "ecmascript-learning\\lexical-this\\07-object-method-needed.js",
+      "ecmascript-learning\\lexical-this\\08-detached-normal-method.js",
+      "function-bind\\03-detached-method.js",
+      "function-call\\03-borrowing.js",
+      "function-metadata\\04-method-name.js",
+      "function-to-string\\06-method-source.js",
+      "method-shorthand\\06-multiple-methods.js",
+      "method-shorthand\\08-method-vs-arrow.js"
+    ],
+    "Object.prototype.run": [
+      "ecmascript-learning\\lexical-this\\04-timer.js",
+      "ecmascript-learning\\lexical-this\\05-nested-arrow.js",
+      "ecmascript-learning\\lexical-this\\09-bind-vs-arrow.js",
+      "enhanced-object-literals\\06-dynamic-method-name.js",
+      "function-call\\06-arrow-receiver.js",
+      "method-shorthand\\04-computed-method.js",
+      "optional-chaining\\05-optional-method.js",
+      "optional-chaining\\06-missing-method.js"
+    ],
+    "OrderService.prototype.format": [
+      "ecmascript-learning\\lexical-this\\10-real-world-example.js"
+    ],
+    "Object.prototype.active": [
+      "ecmascript-learning\\logical-operators\\09-guard-expression.js",
+      "logical-and-assignment\\05-object-property.js",
+      "object-spread\\05-add-property.js"
+    ],
+    "Map.prototype.get": [
+      "ecmascript-learning\\modern-closures\\08-memoization.js",
+      "ecmascript-learning\\weak-ref\\05-cache-entry.js",
+      "ecmascript-learning\\weak-references\\07-cache-shape.js",
+      "ecmascript-learning\\weak-references\\08-weakmap-vs-map.js",
+      "ecmascript-learning\\weak-references\\10-real-world-example.js",
+      "map\\01-set-get.js",
+      "map\\04-object-key.js",
+      "map\\08-frequency.js",
+      "map\\09-cache.js",
+      "map\\10-real-world-example.js",
+      "map-get-or-insert\\01-insert-default.js",
+      "map-get-or-insert\\07-separate-keys.js",
+      "map-get-or-insert\\10-real-world-example.js",
+      "object-entries\\05-to-map.js"
+    ],
+    "Object.prototype.stock": [
+      "ecmascript-learning\\ternary-operator\\10-real-world-example.js"
+    ],
+    "Object.prototype.paid": [
+      "ecmascript-learning\\ternary-operator\\10-real-world-example.js"
+    ],
+    "WeakRef.prototype.deref": [
+      "ecmascript-learning\\weak-ref\\02-deref.js",
+      "ecmascript-learning\\weak-ref\\03-optional-deref.js",
+      "ecmascript-learning\\weak-ref\\04-multiple-refs.js",
+      "ecmascript-learning\\weak-ref\\06-strong-reference-still-present.js",
+      "ecmascript-learning\\weak-ref\\09-compare-weakmap.js",
+      "ecmascript-learning\\weak-references\\04-weakref-create.js",
+      "ecmascript-learning\\weak-references\\05-deref-while-strong.js",
+      "ecmascript-learning\\weak-references\\06-no-gc-assumption.js",
+      "symbols-in-weak-collections\\03-weakref-symbol.js"
+    ],
+    "WeakMap.prototype.get": [
+      "ecmascript-learning\\weak-ref\\09-compare-weakmap.js",
+      "ecmascript-learning\\weak-references\\02-weakmap-metadata.js",
+      "ecmascript-learning\\weak-references\\08-weakmap-vs-map.js",
+      "symbols-in-weak-collections\\01-weakmap-key.js",
+      "symbols-in-weak-collections\\10-real-world-example.js",
+      "weakmap\\01-set-get.js",
+      "weakmap\\04-private-metadata.js",
+      "weakmap\\05-multiple-objects.js",
+      "weakmap\\06-class-private-data.js",
+      "weakmap\\07-object-identity.js",
+      "weakmap\\09-metadata-helper.js",
+      "weakmap\\10-real-world-example.js",
+      "weakmap-get-or-insert\\01-insert-default.js",
+      "weakmap-get-or-insert\\07-separate-keys.js",
+      "weakmap-get-or-insert\\10-real-world-example.js"
+    ],
+    "WeakCache.prototype.set": [
+      "ecmascript-learning\\weak-ref\\10-real-world-example.js"
+    ],
+    "WeakCache.prototype.get": [
+      "ecmascript-learning\\weak-ref\\10-real-world-example.js"
+    ],
+    "Object.prototype.id": [
+      "ecmascript-learning\\weak-references\\01-strong-reference.js",
+      "ecmascript-learning\\weak-references\\07-cache-shape.js",
+      "ecmascript-learning\\weak-references\\10-real-world-example.js",
+      "object-property-shorthand\\02-multiple.js",
+      "template-literals\\08-dynamic-message.js"
+    ],
+    "WeakMap.prototype.set": [
+      "ecmascript-learning\\weak-references\\02-weakmap-metadata.js",
+      "ecmascript-learning\\weak-references\\08-weakmap-vs-map.js",
+      "weakmap\\01-set-get.js",
+      "weakmap\\02-has.js",
+      "weakmap\\03-delete.js",
+      "weakmap\\04-private-metadata.js",
+      "weakmap\\05-multiple-objects.js",
+      "weakmap\\06-class-private-data.js",
+      "weakmap\\07-object-identity.js",
+      "weakmap\\08-no-enumeration.js",
+      "weakmap\\09-metadata-helper.js",
+      "weakmap\\10-real-world-example.js",
+      "weakmap-get-or-insert\\02-retain-existing.js",
+      "weakmap-get-or-insert\\03-undefined-is-existing.js",
+      "weakmap-get-or-insert\\05-lazy-callback.js"
+    ],
+    "WeakSet.prototype.add": [
+      "ecmascript-learning\\weak-references\\03-weakset-marker.js",
+      "weakset\\01-add-has.js",
+      "weakset\\02-delete.js",
+      "weakset\\03-identity.js",
+      "weakset\\04-processed-marker.js",
+      "weakset\\05-multiple-objects.js",
+      "weakset\\06-no-size.js",
+      "weakset\\08-guard-duplicate.js",
+      "weakset\\09-tree-visited.js",
+      "weakset\\10-real-world-example.js"
+    ],
+    "WeakSet.prototype.has": [
+      "ecmascript-learning\\weak-references\\03-weakset-marker.js",
+      "symbols-in-weak-collections\\02-weakset-member.js",
+      "weakset\\01-add-has.js",
+      "weakset\\02-delete.js",
+      "weakset\\03-identity.js",
+      "weakset\\04-processed-marker.js",
+      "weakset\\05-multiple-objects.js",
+      "weakset\\08-guard-duplicate.js",
+      "weakset\\09-tree-visited.js",
+      "weakset\\10-real-world-example.js"
+    ],
+    "FinalizationRegistry.prototype.unregister": [
+      "ecmascript-learning\\weak-references\\09-supporting-finalization-concept.js",
+      "finalization-registry\\03-unregister-token.js",
+      "finalization-registry\\04-unknown-token.js",
+      "finalization-registry\\05-one-shot-unregister.js",
+      "finalization-registry\\06-multiple-registrations-token.js",
+      "finalization-registry\\10-real-world-example.js",
+      "symbols-in-weak-collections\\09-registry-target.js"
+    ],
+    "Object.prototype.add": [
+      "enhanced-object-literals\\02-method-shorthand.js",
+      "method-shorthand\\02-parameters.js",
+      "trailing-commas\\06-method.js"
+    ],
+    "Object.prototype.save": [
+      "enhanced-object-literals\\07-concise-service.js",
+      "method-shorthand\\07-service-object.js"
+    ],
+    "Object.prototype.find": [
+      "enhanced-object-literals\\07-concise-service.js",
+      "method-shorthand\\07-service-object.js"
+    ],
+    "Object.prototype.host": [
+      "enhanced-object-literals\\08-config-builder.js",
+      "logical-or-assignment\\06-object-property.js",
+      "logical-or-assignment\\10-real-world-example.js",
+      "nullish-coalescing\\10-real-world-example.js",
+      "object-property-shorthand\\05-config.js",
+      "object-spread\\06-config-merge.js"
+    ],
+    "Object.prototype.port": [
+      "enhanced-object-literals\\08-config-builder.js",
+      "logical-or-assignment\\10-real-world-example.js",
+      "nullish-coalescing\\10-real-world-example.js",
+      "object-assign\\07-existing-target.js",
+      "object-property-shorthand\\05-config.js",
+      "object-spread\\06-config-merge.js"
+    ],
+    "Object.prototype.describe": [
+      "enhanced-object-literals\\09-combined-features.js"
+    ],
+    "Object.is": [
+      "equality-comparison\\07-nan.js",
+      "equality-comparison\\08-zero.js",
+      "float16\\07-negative-zero.js",
+      "math-sum-precise\\04-empty-negative-zero.js",
+      "math-sum-precise\\05-positive-zero.js",
+      "math-sum-precise\\06-negative-zero.js",
+      "number-behavior\\06-negative-zero.js",
+      "object-is\\01-same-number.js",
+      "object-is\\02-different-types.js",
+      "object-is\\03-nan.js",
+      "object-is\\04-negative-zero.js",
+      "object-is\\05-null.js",
+      "object-is\\06-undefined.js",
+      "object-is\\07-same-object.js",
+      "object-is\\08-different-objects.js",
+      "object-is\\09-symbols.js",
+      "object-is\\10-real-world-example.js"
+    ],
+    "Object.prototype.sum": [
+      "eval\\10-real-world-example.js"
+    ],
+    "Math.sqrt": [
+      "exponentiation-operator\\07-distance-formula.js",
+      "math-basics\\03-power-root.js"
+    ],
+    "Math.pow": [
+      "exponentiation-operator\\09-compare-math-pow.js",
+      "math-basics\\03-power-root.js"
+    ],
+    "Math.f16round": [
+      "float16\\01-create.js",
+      "float16\\02-bytes.js",
+      "float16\\03-round.js",
+      "float16\\04-precision.js",
+      "float16\\05-overflow.js",
+      "float16\\06-nan.js",
+      "float16\\07-negative-zero.js",
+      "float16\\08-dataview.js",
+      "float16\\09-little-endian.js",
+      "float16\\10-real-world-example.js"
+    ],
+    "DataView.prototype": [
+      "float16\\01-create.js",
+      "float16\\02-bytes.js",
+      "float16\\03-round.js",
+      "float16\\04-precision.js",
+      "float16\\05-overflow.js",
+      "float16\\06-nan.js",
+      "float16\\07-negative-zero.js",
+      "float16\\08-dataview.js",
+      "float16\\09-little-endian.js",
+      "float16\\10-real-world-example.js"
+    ],
+    "Float16Array.BYTES_PER_ELEMENT": [
+      "float16\\02-bytes.js"
+    ],
+    "Float16Array.prototype.byteLength": [
+      "float16\\02-bytes.js"
+    ],
+    "DataView.prototype.setFloat16": [
+      "float16\\08-dataview.js",
+      "float16\\09-little-endian.js"
+    ],
+    "DataView.prototype.getFloat16": [
+      "float16\\08-dataview.js"
+    ],
+    "Float16Array.prototype.reduce": [
+      "float16\\10-real-world-example.js"
+    ],
+    "Object.hasOwn": [
+      "for-in\\04-own-check.js",
+      "for-in-order\\10-real-world-example.js",
+      "function-metadata\\09-arrow-no-prototype.js",
+      "global-this\\05-local-distinct.js",
+      "global-this\\08-cleanup.js",
+      "import-meta\\03-own-url.js",
+      "json-parse\\09-prototype-key.js",
+      "lexical-scope\\10-real-world-example.js",
+      "object-literal-prototype\\04-not-own-property.js",
+      "object-literal-prototype\\05-computed-data-key.js",
+      "object-literal-prototype\\08-json-distinction.js",
+      "object-prototypes\\08-null-prototype.js",
+      "operators\\01-delete.js",
+      "operators\\02-in.js"
+    ],
+    "Base.prototype.local": [
+      "for-in\\09-prototype-example.js"
+    ],
+    "Object.prototype.a": [
+      "for-in-order\\08-delete-reinsert.js",
+      "object-set-prototype-of\\01-set-prototype.js",
+      "object-set-prototype-of\\04-own-shadow.js",
+      "object-set-prototype-of\\05-inherited-update.js",
+      "object-spread\\02-merge.js",
+      "operators\\01-delete.js",
+      "reflect\\02-set.js",
+      "spread-operator\\05-merge-objects.js"
+    ],
+    "User.prototype.describe": [
+      "function\\constructor-function.js"
+    ],
+    "Bound.prototype.name": [
+      "function-bind\\08-constructor.js"
+    ],
+    "Object.prototype.make": [
+      "function-bind\\09-arrow-unchanged.js"
+    ],
+    "Object.prototype.format": [
+      "function-bind\\10-real-world-example.js"
+    ],
+    "Object.prototype": [
+      "function-call\\08-object-tag.js",
+      "function-call\\09-safe-ownership.js",
+      "json-parse\\09-prototype-key.js",
+      "object-literal-prototype\\06-primitive-ignored.js",
+      "object-literal-prototype\\09-spread-distinction.js",
+      "symbol-hooks\\03-tostringtag.js"
+    ],
+    "Function.prototype.length": [
+      "function-constructor\\03-length.js"
+    ],
+    "Function.prototype.name": [
+      "function-constructor\\04-name.js"
+    ],
+    "Object.getOwnPropertyDescriptor": [
+      "function-metadata\\05-accessor-names.js",
+      "object-accessors\\07-descriptor.js",
+      "object-inspection\\03-descriptor.js",
+      "object-inspection\\04-missing.js",
+      "property-descriptors\\02-defaults.js",
+      "property-descriptors\\10-real-world-example.js"
+    ],
+    "SharedArrayBuffer.prototype.growable": [
+      "growable-shared-array-buffer\\01-create.js",
+      "growable-shared-array-buffer\\09-fixed-buffer.js"
+    ],
+    "SharedArrayBuffer.prototype.maxByteLength": [
+      "growable-shared-array-buffer\\01-create.js"
+    ],
+    "SharedArrayBuffer.prototype.byteLength": [
+      "growable-shared-array-buffer\\02-grow.js",
+      "growable-shared-array-buffer\\08-same-size.js",
+      "shared-array-buffer\\01-allocation.js"
+    ],
+    "Object.getPrototypeOf": [
+      "import-meta\\04-null-prototype.js",
+      "json-parse\\09-prototype-key.js",
+      "object-group-by\\04-null-prototype.js",
+      "object-inspection\\06-prototype.js",
+      "object-literal-prototype\\02-identity.js",
+      "object-literal-prototype\\03-null.js",
+      "object-literal-prototype\\06-primitive-ignored.js",
+      "object-literal-prototype\\09-spread-distinction.js",
+      "object-prototypes\\03-prototype.js",
+      "object-prototypes\\05-shadow.js",
+      "object-prototypes\\08-null-prototype.js",
+      "object-prototypes\\09-constructor-prototype.js",
+      "object-prototypes\\10-real-world-example.js",
+      "object-set-prototype-of\\03-null-prototype.js",
+      "regexp-named-groups\\07-null-prototype-groups.js"
+    ],
+    "URL.prototype.pathname": [
+      "import-meta\\07-relative-url.js",
+      "import-meta\\10-real-world-example.js"
+    ],
+    "Iterator.from": [
+      "iterator-helpers\\01-from-map.js",
+      "iterator-helpers\\02-filter.js",
+      "iterator-helpers\\03-take.js",
+      "iterator-helpers\\04-drop.js",
+      "iterator-helpers\\05-flatmap.js",
+      "iterator-helpers\\06-reduce.js",
+      "iterator-helpers\\07-foreach.js",
+      "iterator-helpers\\08-some-every-find.js",
+      "iterator-helpers\\09-lazy-consumption.js",
+      "iterator-helpers\\10-real-world-example.js"
+    ],
+    "Iterator.prototype.toArray": [
+      "iterator-helpers\\01-from-map.js",
+      "iterator-helpers\\02-filter.js"
+    ],
+    "Iterator.prototype.map": [
+      "iterator-helpers\\01-from-map.js",
+      "iterator-helpers\\09-lazy-consumption.js"
+    ],
+    "Iterator.prototype.filter": [
+      "iterator-helpers\\02-filter.js",
+      "iterator-helpers\\10-real-world-example.js"
+    ],
+    "Iterator.prototype.take": [
+      "iterator-helpers\\03-take.js",
+      "iterator-helpers\\09-lazy-consumption.js",
+      "iterator-helpers\\10-real-world-example.js"
+    ],
+    "Iterator.prototype.drop": [
+      "iterator-helpers\\04-drop.js"
+    ],
+    "Iterator.prototype.flatMap": [
+      "iterator-helpers\\05-flatmap.js"
+    ],
+    "Iterator.prototype.reduce": [
+      "iterator-helpers\\06-reduce.js"
+    ],
+    "Iterator.prototype.forEach": [
+      "iterator-helpers\\07-foreach.js"
+    ],
+    "Iterator.prototype.some": [
+      "iterator-helpers\\08-some-every-find.js"
+    ],
+    "Iterator.prototype.every": [
+      "iterator-helpers\\08-some-every-find.js"
+    ],
+    "Iterator.prototype.find": [
+      "iterator-helpers\\08-some-every-find.js"
+    ],
+    "Object.isFrozen": [
+      "json-raw\\09-frozen-wrapper.js",
+      "object-integrity\\05-freeze.js",
+      "object-integrity\\08-implications.js",
+      "object-integrity\\09-empty-object.js",
+      "tagged-template-escapes\\06-frozen-template.js"
+    ],
+    "String.fromCharCode": [
+      "json-unicode-semantics\\06-line-separator-source.js",
+      "json-unicode-semantics\\07-paragraph-separator-source.js",
+      "json-unicode-semantics\\08-line-separator-json.js",
+      "string-basics\\02-code-unit.js"
+    ],
+    "String.prototype.toUpperCase": [
+      "logical-and-assignment\\08-function-result.js"
+    ],
+    "Object.prototype.authenticated": [
+      "logical-and-assignment\\10-real-world-example.js"
+    ],
+    "Map.prototype.getOrInsert": [
+      "map-get-or-insert\\01-insert-default.js",
+      "map-get-or-insert\\02-retain-existing.js",
+      "map-get-or-insert\\03-undefined-is-existing.js",
+      "map-get-or-insert\\07-separate-keys.js"
+    ],
+    "Map.groupBy": [
+      "map-group-by\\01-parity.js",
+      "map-group-by\\02-object-key.js",
+      "map-group-by\\03-identity.js",
+      "map-group-by\\04-empty.js",
+      "map-group-by\\05-number-key.js",
+      "map-group-by\\06-nan.js",
+      "map-group-by\\07-iterable.js",
+      "map-group-by\\08-callback-index.js",
+      "map-group-by\\09-insertion-order.js",
+      "map-group-by\\10-real-world-example.js"
+    ],
+    "Math.floor": [
+      "math-basics\\01-round.js"
+    ],
+    "Math.ceil": [
+      "math-basics\\01-round.js"
+    ],
+    "Math.round": [
+      "math-basics\\01-round.js",
+      "math-basics\\10-real-world-example.js",
+      "object-accessors\\10-real-world-example.js"
+    ],
+    "Math.abs": [
+      "math-basics\\02-abs-min.js",
+      "number-behavior\\02-tolerance.js"
+    ],
+    "Math.min": [
+      "math-basics\\02-abs-min.js",
+      "math-basics\\08-empty-extrema.js"
+    ],
+    "Math.log": [
+      "math-basics\\04-log-exp.js"
+    ],
+    "Math.exp": [
+      "math-basics\\04-log-exp.js"
+    ],
+    "Math.sin": [
+      "math-basics\\05-trigonometry.js"
+    ],
+    "Math.cos": [
+      "math-basics\\05-trigonometry.js"
+    ],
+    "Math.tan": [
+      "math-basics\\05-trigonometry.js"
+    ],
+    "Math.asin": [
+      "math-basics\\06-inverse-trig.js"
+    ],
+    "Math.acos": [
+      "math-basics\\06-inverse-trig.js"
+    ],
+    "Math.atan": [
+      "math-basics\\06-inverse-trig.js"
+    ],
+    "Math.atan2": [
+      "math-basics\\06-inverse-trig.js"
+    ],
+    "Math.PI": [
+      "math-basics\\07-constants.js"
+    ],
+    "Math.E": [
+      "math-basics\\07-constants.js"
+    ],
+    "Math.LN2": [
+      "math-basics\\07-constants.js"
+    ],
+    "Math.LN10": [
+      "math-basics\\07-constants.js"
+    ],
+    "Math.LOG2E": [
+      "math-basics\\07-constants.js"
+    ],
+    "Math.LOG10E": [
+      "math-basics\\07-constants.js"
+    ],
+    "Math.SQRT1_2": [
+      "math-basics\\07-constants.js"
+    ],
+    "Math.SQRT2": [
+      "math-basics\\07-constants.js"
+    ],
+    "Math.random": [
+      "math-basics\\09-random-range.js"
+    ],
+    "Math.trunc": [
+      "math-es2015\\01-trunc-sign.js"
+    ],
+    "Math.sign": [
+      "math-es2015\\01-trunc-sign.js"
+    ],
+    "Math.cbrt": [
+      "math-es2015\\02-cbrt-hypot.js"
+    ],
+    "Math.hypot": [
+      "math-es2015\\02-cbrt-hypot.js",
+      "math-es2015\\10-real-world-example.js"
+    ],
+    "Math.imul": [
+      "math-es2015\\03-imul.js"
+    ],
+    "Math.clz32": [
+      "math-es2015\\04-clz32.js"
+    ],
+    "Math.fround": [
+      "math-es2015\\05-fround.js"
+    ],
+    "Math.log2": [
+      "math-es2015\\06-logarithms.js"
+    ],
+    "Math.log10": [
+      "math-es2015\\06-logarithms.js"
+    ],
+    "Math.log1p": [
+      "math-es2015\\06-logarithms.js"
+    ],
+    "Math.expm1": [
+      "math-es2015\\07-expm1.js"
+    ],
+    "Math.sinh": [
+      "math-es2015\\08-hyperbolic.js"
+    ],
+    "Math.cosh": [
+      "math-es2015\\08-hyperbolic.js"
+    ],
+    "Math.tanh": [
+      "math-es2015\\08-hyperbolic.js"
+    ],
+    "Math.asinh": [
+      "math-es2015\\09-inverse-hyperbolic.js"
+    ],
+    "Math.acosh": [
+      "math-es2015\\09-inverse-hyperbolic.js"
+    ],
+    "Math.atanh": [
+      "math-es2015\\09-inverse-hyperbolic.js"
+    ],
+    "Object.prototype.greet": [
+      "method-shorthand\\01-basic.js",
+      "method-shorthand\\03-this.js"
+    ],
+    "Object.prototype.inc": [
+      "method-shorthand\\06-multiple-methods.js"
+    ],
+    "Object.prototype.quad": [
+      "method-shorthand\\09-chain-style.js"
+    ],
+    "Object.prototype.pay": [
+      "method-shorthand\\10-real-world-example.js"
+    ],
+    "Object.prototype.summary": [
+      "method-shorthand\\10-real-world-example.js",
+      "object-literal-prototype\\10-real-world-example.js"
+    ],
+    "Reflect.construct": [
+      "new-target\\06-reflect-target.js",
+      "proxy\\08-construct-trap.js",
+      "reflect\\10-real-world-example.js"
+    ],
+    "Order.prototype.kind": [
+      "new-target\\10-real-world-example.js"
+    ],
+    "Object.prototype.timeout": [
+      "nullish-assignment\\06-object-property.js",
+      "nullish-coalescing\\07-config.js"
+    ],
+    "Object.prototype.darkMode": [
+      "nullish-assignment\\08-user-setting.js",
+      "nullish-coalescing\\08-user-setting.js"
+    ],
+    "Object.prototype.pageSize": [
+      "nullish-assignment\\10-real-world-example.js"
+    ],
+    "Object.prototype.count": [
+      "nullish-coalescing\\09-api-response.js",
+      "spread-operator\\10-real-world-example.js"
+    ],
+    "Number.EPSILON": [
+      "number-behavior\\02-tolerance.js",
+      "number-methods\\07-epsilon.js"
+    ],
+    "Number.MAX_SAFE_INTEGER": [
+      "number-behavior\\07-safe-bounds.js",
+      "number-behavior\\08-unsafe-arithmetic.js",
+      "number-methods\\08-limits.js"
+    ],
+    "Number.MIN_SAFE_INTEGER": [
+      "number-behavior\\07-safe-bounds.js",
+      "number-methods\\08-limits.js"
+    ],
+    "Number.isSafeInteger": [
+      "number-methods\\04-safe-integer.js",
+      "number-methods\\10-real-world-example.js"
+    ],
+    "Number.parseInt": [
+      "number-methods\\05-parseint.js",
+      "number-methods\\09-nan-invalid-input.js"
+    ],
+    "Number.parseFloat": [
+      "number-methods\\06-parsefloat.js"
+    ],
+    "Object.prototype._v": [
+      "object-accessors\\02-setter.js"
+    ],
+    "Object.prototype.total": [
+      "object-accessors\\03-computed.js",
+      "object-property-shorthand\\06-computed-value.js",
+      "object-property-shorthand\\10-real-world-example.js",
+      "template-literals\\08-dynamic-message.js"
+    ],
+    "Object.prototype.price": [
+      "object-accessors\\04-live.js"
+    ],
+    "Object.prototype.tax": [
+      "object-accessors\\04-live.js"
+    ],
+    "Object.prototype.balance": [
+      "object-accessors\\10-real-world-example.js"
+    ],
+    "Object.assign": [
+      "object-assign\\01-copy.js",
+      "object-assign\\02-mutate-target.js",
+      "object-assign\\03-merge.js",
+      "object-assign\\04-overwrite.js",
+      "object-assign\\05-multiple-sources.js",
+      "object-assign\\06-shallow-copy.js",
+      "object-assign\\07-existing-target.js",
+      "object-assign\\08-array-target.js",
+      "object-assign\\09-clone-then-update.js",
+      "object-assign\\10-real-world-example.js"
+    ],
+    "Object.prototype.b": [
+      "object-assign\\02-mutate-target.js",
+      "object-spread\\02-merge.js",
+      "spread-operator\\05-merge-objects.js"
+    ],
+    "Object.prototype.nested": [
+      "object-assign\\06-shallow-copy.js",
+      "object-rest\\07-shallow-copy.js",
+      "object-spread\\07-shallow-copy.js",
+      "spread-operator\\09-shallow-copy.js"
+    ],
+    "Object.prototype.mode": [
+      "object-assign\\07-existing-target.js"
+    ],
+    "Object.entries": [
+      "object-entries\\01-basic.js",
+      "object-entries\\02-iterate.js",
+      "object-entries\\03-filter.js",
+      "object-entries\\04-transform.js",
+      "object-entries\\05-to-map.js",
+      "object-entries\\06-from-entries-roundtrip.js",
+      "object-entries\\07-sum-values.js",
+      "object-entries\\08-rename-keys.js",
+      "object-entries\\09-config-output.js",
+      "object-entries\\10-real-world-example.js",
+      "object-from-entries\\04-filter-properties.js",
+      "object-from-entries\\06-invert.js",
+      "object-from-entries\\08-map-filter-pipeline.js",
+      "object-from-entries\\10-real-world-example.js"
+    ],
+    "Object.fromEntries": [
+      "object-entries\\06-from-entries-roundtrip.js",
+      "object-entries\\08-rename-keys.js",
+      "object-entries\\10-real-world-example.js",
+      "object-from-entries\\01-basic.js",
+      "object-from-entries\\02-from-map.js",
+      "object-from-entries\\03-transform-values.js",
+      "object-from-entries\\04-filter-properties.js",
+      "object-from-entries\\05-rename-keys.js",
+      "object-from-entries\\06-invert.js",
+      "object-from-entries\\07-query-like-data.js",
+      "object-from-entries\\08-map-filter-pipeline.js",
+      "object-from-entries\\09-dynamic-config.js",
+      "object-from-entries\\10-real-world-example.js"
+    ],
+    "Object.getOwnPropertySymbols": [
+      "object-get-own-property-symbols\\01-one-symbol.js",
+      "object-get-own-property-symbols\\02-no-symbols.js",
+      "object-get-own-property-symbols\\03-key-identity.js",
+      "object-get-own-property-symbols\\04-read-value.js",
+      "object-get-own-property-symbols\\05-strings-excluded.js",
+      "object-get-own-property-symbols\\06-inherited-excluded.js",
+      "object-get-own-property-symbols\\07-nonenumerable-included.js",
+      "object-get-own-property-symbols\\08-description.js",
+      "object-get-own-property-symbols\\10-real-world-example.js",
+      "symbol-description\\10-real-world-example.js"
+    ],
+    "Reflect.ownKeys": [
+      "object-get-own-property-symbols\\09-reflect-comparison.js",
+      "object-inspection\\10-real-world-example.js",
+      "proxy\\06-ownkeys.js",
+      "reflect\\05-own-keys.js"
+    ],
+    "Object.groupBy": [
+      "object-group-by\\01-parity.js",
+      "object-group-by\\02-strings.js",
+      "object-group-by\\03-empty.js",
+      "object-group-by\\04-null-prototype.js",
+      "object-group-by\\05-identity-retained.js",
+      "object-group-by\\06-iterable.js",
+      "object-group-by\\07-index-callback.js",
+      "object-group-by\\08-symbol-key.js",
+      "object-group-by\\09-prototype-like-key.js",
+      "object-group-by\\10-real-world-example.js"
+    ],
+    "Object.getOwnPropertyNames": [
+      "object-inspection\\01-own-names.js",
+      "object-inspection\\02-keys-vs-names.js"
+    ],
+    "Object.getOwnPropertyDescriptors": [
+      "object-inspection\\05-descriptors.js",
+      "object-inspection\\10-real-world-example.js",
+      "property-descriptors\\10-real-world-example.js"
+    ],
+    "Object.prototype.hasOwnProperty": [
+      "object-inspection\\07-ownership.js"
+    ],
+    "Object.prototype.propertyIsEnumerable": [
+      "object-inspection\\08-enumerability.js"
+    ],
+    "Object.isExtensible": [
+      "object-integrity\\01-prevent-extensions.js",
+      "object-integrity\\08-implications.js"
+    ],
+    "Object.isSealed": [
+      "object-integrity\\03-seal.js",
+      "object-integrity\\08-implications.js",
+      "object-integrity\\09-empty-object.js"
+    ],
+    "Object.seal": [
+      "object-integrity\\03-seal.js",
+      "object-integrity\\04-sealed-write.js"
+    ],
+    "Array.prototype.every": [
+      "object-keys\\04-validation.js",
+      "string-includes\\09-multiple-keywords.js"
+    ],
+    "Set.prototype.has": [
+      "object-keys\\10-real-world-example.js",
+      "set\\03-has.js",
+      "set\\08-intersection.js",
+      "set\\09-difference.js"
+    ],
+    "Object.prototype.address": [
+      "object-property-shorthand\\08-nested-build.js",
+      "optional-chaining\\02-missing-property.js"
+    ],
+    "Object.prototype.orderId": [
+      "object-property-shorthand\\10-real-world-example.js"
+    ],
+    "Object.prototype.customer": [
+      "object-property-shorthand\\10-real-world-example.js"
+    ],
+    "Object.prototype.isPrototypeOf": [
+      "object-prototypes\\04-predicate.js"
+    ],
+    "Reflect.setPrototypeOf": [
+      "object-set-prototype-of\\09-reflect-return.js",
+      "reflect\\07-prototype.js"
+    ],
+    "Object.prototype.x": [
+      "object-spread\\01-copy.js"
+    ],
+    "Object.prototype.user": [
+      "object-spread\\08-nested-update.js",
+      "optional-chaining\\09-short-circuit.js"
+    ],
+    "Object.prototype.cart": [
+      "object-spread\\10-real-world-example.js"
+    ],
+    "Object.values": [
+      "object-values\\01-basic.js",
+      "object-values\\02-sum.js",
+      "object-values\\03-filter.js",
+      "object-values\\04-search.js",
+      "object-values\\05-strings.js",
+      "object-values\\06-boolean-count.js",
+      "object-values\\07-nested.js",
+      "object-values\\08-max.js",
+      "object-values\\09-average.js",
+      "object-values\\10-real-world-example.js"
+    ],
+    "Number.prototype.toString": [
+      "octal-literals\\05-convert.js",
+      "octal-literals\\09-modern-prefix.js"
+    ],
+    "Object.prototype.profile": [
+      "optional-chaining\\03-nested.js"
+    ],
+    "Object.prototype.data": [
+      "optional-chaining\\10-real-world-example.js"
+    ],
+    "Promise.prototype.then": [
+      "promises\\03-new-promise.js",
+      "promises\\04-delayed-result.js"
+    ],
+    "Object.defineProperties": [
+      "property-descriptors\\06-multiple.js",
+      "property-descriptors\\10-real-world-example.js"
+    ],
+    "Reflect.get": [
+      "proxy\\01-get.js",
+      "proxy\\10-real-world-example.js",
+      "reflect\\01-get.js"
+    ],
+    "Proxy.prototype.value": [
+      "proxy\\01-get.js"
+    ],
+    "Proxy.prototype.name": [
+      "proxy\\02-default-get.js"
+    ],
+    "Reflect.has": [
+      "proxy\\04-has.js",
+      "reflect\\03-has.js"
+    ],
+    "Reflect.deleteProperty": [
+      "proxy\\05-delete.js",
+      "reflect\\04-delete.js"
+    ],
+    "Proxy.prototype.a": [
+      "proxy\\05-delete.js"
+    ],
+    "Reflect.apply": [
+      "proxy\\07-apply-trap.js",
+      "reflect\\09-apply.js"
+    ],
+    "P.prototype.n": [
+      "proxy\\08-construct-trap.js"
+    ],
+    "Proxy.prototype.total": [
+      "proxy\\10-real-world-example.js"
+    ],
+    "Reflect.defineProperty": [
+      "reflect\\06-descriptor.js"
+    ],
+    "Reflect.getOwnPropertyDescriptor": [
+      "reflect\\06-descriptor.js"
+    ],
+    "Reflect.getPrototypeOf": [
+      "reflect\\07-prototype.js"
+    ],
+    "Reflect.preventExtensions": [
+      "reflect\\08-extensibility.js"
+    ],
+    "Reflect.isExtensible": [
+      "reflect\\08-extensibility.js"
+    ],
+    "RegExp.prototype.test": [
+      "regexp-dot-all\\01-newline.js",
+      "regexp-dot-all\\02-without-flag.js",
+      "regexp-dot-all\\03-carriage-return.js",
+      "regexp-dot-all\\04-line-separator.js",
+      "regexp-dot-all\\05-paragraph-separator.js",
+      "regexp-dot-all\\06-ordinary-character.js",
+      "regexp-dot-all\\07-missing-character.js",
+      "regexp-dot-all\\08-multiple-lines.js",
+      "regexp-dot-all\\09-unicode-combined.js",
+      "regexp-dot-all\\10-real-world-example.js",
+      "regexp-escape\\01-dot-literal.js",
+      "regexp-escape\\02-plus-literal.js",
+      "regexp-escape\\03-parentheses.js",
+      "regexp-escape\\04-brackets.js",
+      "regexp-escape\\05-hyphen.js",
+      "regexp-escape\\06-slash.js",
+      "regexp-escape\\09-backslash.js",
+      "regexp-escape\\10-real-world-example.js",
+      "regexp-lookbehind\\01-positive.js",
+      "regexp-lookbehind\\02-missing-prefix.js",
+      "regexp-lookbehind\\03-negative.js",
+      "regexp-lookbehind\\04-negative-excluded.js",
+      "regexp-lookbehind\\05-word-prefix.js",
+      "regexp-lookbehind\\06-anchor-context.js",
+      "regexp-lookbehind\\07-case-insensitive.js",
+      "regexp-lookbehind\\08-alternate-prefix.js",
+      "regexp-lookbehind\\09-capture-preceding-digit.js",
+      "regexp-lookbehind\\10-real-world-example.js",
+      "regexp-modifiers\\01-scoped-ignore-case.js",
+      "regexp-modifiers\\02-outside-case-sensitive.js",
+      "regexp-modifiers\\03-disable-ignore-case.js",
+      "regexp-modifiers\\04-disabled-mismatch.js",
+      "regexp-modifiers\\05-scoped-dotall.js",
+      "regexp-modifiers\\06-outside-dotall.js",
+      "regexp-modifiers\\07-scoped-multiline.js",
+      "regexp-modifiers\\08-combined-flags.js",
+      "regexp-modifiers\\09-nested-modifier.js",
+      "regexp-modifiers\\10-real-world-example.js",
+      "regexp-named-groups\\03-backreference.js",
+      "regexp-named-groups\\04-different-repeated-word.js",
+      "regexp-unicode-properties\\01-letter.js",
+      "regexp-unicode-properties\\02-number.js",
+      "regexp-unicode-properties\\03-nonletter.js",
+      "regexp-unicode-properties\\04-script.js",
+      "regexp-unicode-properties\\05-emoji.js",
+      "regexp-unicode-properties\\06-ascii.js",
+      "regexp-unicode-properties\\07-nonascii.js",
+      "regexp-unicode-properties\\08-mark.js",
+      "regexp-unicode-properties\\09-separator.js",
+      "regexp-unicode-properties\\10-real-world-example.js",
+      "regexp-unicode-sets\\01-intersection.js",
+      "regexp-unicode-sets\\02-intersection-excludes.js",
+      "regexp-unicode-sets\\03-subtraction.js",
+      "regexp-unicode-sets\\04-vowel-excluded.js",
+      "regexp-unicode-sets\\05-string-disjunction.js",
+      "regexp-unicode-sets\\06-string-miss.js",
+      "regexp-unicode-sets\\07-emoji-sequence.js",
+      "regexp-unicode-sets\\10-real-world-example.js",
+      "regexp-unicode-sticky\\01-unicode-code-point.js",
+      "regexp-unicode-sticky\\02-code-unit-contrast.js",
+      "regexp-unicode-sticky\\03-unicode-escape.js",
+      "regexp-unicode-sticky\\04-sticky-start.js",
+      "regexp-unicode-sticky\\05-sticky-position.js",
+      "regexp-unicode-sticky\\06-sticky-failure-reset.js",
+      "regexp-unicode-sticky\\09-constructor-copy.js",
+      "regular-expressions\\01-literal.js",
+      "regular-expressions\\02-constructor.js",
+      "regular-expressions\\03-ignore-case.js",
+      "regular-expressions\\04-digits.js",
+      "regular-expressions\\05-quantifier.js",
+      "regular-expressions\\08-global-state.js",
+      "regular-expressions\\10-real-world-example.js",
+      "string-raw\\10-real-world-example.js"
+    ],
+    "RegExp.prototype.exec": [
+      "regexp-duplicate-names\\01-first-alternative.js",
+      "regexp-duplicate-names\\02-second-alternative.js",
+      "regexp-duplicate-names\\03-no-match.js",
+      "regexp-duplicate-names\\06-indices.js",
+      "regexp-duplicate-names\\07-numeric-captures.js",
+      "regexp-duplicate-names\\09-case-flag.js",
+      "regexp-duplicate-names\\10-real-world-example.js",
+      "regexp-match-indices\\01-whole-match.js",
+      "regexp-match-indices\\02-capture.js",
+      "regexp-match-indices\\03-named-group.js",
+      "regexp-match-indices\\05-without-flag.js",
+      "regexp-match-indices\\06-missing-capture.js",
+      "regexp-match-indices\\07-zero-length.js",
+      "regexp-match-indices\\08-utf16-offsets.js",
+      "regexp-match-indices\\10-real-world-example.js",
+      "regexp-named-groups\\01-named-value.js",
+      "regexp-named-groups\\02-multiple-groups.js",
+      "regexp-named-groups\\06-optional-capture.js",
+      "regexp-named-groups\\07-null-prototype-groups.js",
+      "regexp-named-groups\\08-numeric-access-still-works.js",
+      "regexp-named-groups\\09-no-match.js",
+      "regexp-named-groups\\10-real-world-example.js",
+      "regexp-unicode-sticky\\10-real-world-example.js",
+      "regular-expressions\\06-capture.js",
+      "regular-expressions\\07-lookahead.js"
+    ],
+    "String.prototype.replace": [
+      "regexp-duplicate-names\\05-replacement.js",
+      "regexp-named-groups\\05-replace-token.js",
+      "regular-expressions\\09-replacement.js",
+      "string-basics\\09-immutability.js",
+      "symbol-hooks\\07-replace.js"
+    ],
+    "RegExp.escape": [
+      "regexp-escape\\01-dot-literal.js",
+      "regexp-escape\\02-plus-literal.js",
+      "regexp-escape\\03-parentheses.js",
+      "regexp-escape\\04-brackets.js",
+      "regexp-escape\\05-hyphen.js",
+      "regexp-escape\\06-slash.js",
+      "regexp-escape\\07-leading-letter.js",
+      "regexp-escape\\08-empty.js",
+      "regexp-escape\\09-backslash.js",
+      "regexp-escape\\10-real-world-example.js"
+    ],
+    "RegExp.prototype.hasIndices": [
+      "regexp-match-indices\\04-flag-property.js"
+    ],
+    "String.prototype.slice": [
+      "regexp-match-indices\\10-real-world-example.js",
+      "string-basics\\04-slice.js"
+    ],
+    "RegExp.prototype.unicodeSets": [
+      "regexp-unicode-sets\\08-flag-property.js"
+    ],
+    "RegExp.prototype.lastIndex": [
+      "regexp-unicode-sticky\\05-sticky-position.js",
+      "regexp-unicode-sticky\\06-sticky-failure-reset.js",
+      "regexp-unicode-sticky\\10-real-world-example.js",
+      "regular-expressions\\08-global-state.js",
+      "string-match-all\\08-original-state.js"
+    ],
+    "RegExp.prototype.flags": [
+      "regexp-unicode-sticky\\07-flags.js",
+      "regexp-unicode-sticky\\09-constructor-copy.js"
+    ],
+    "RegExp.prototype.unicode": [
+      "regexp-unicode-sticky\\08-boolean-properties.js"
+    ],
+    "RegExp.prototype.sticky": [
+      "regexp-unicode-sticky\\08-boolean-properties.js"
+    ],
+    "ArrayBuffer.prototype.maxByteLength": [
+      "resizable-array-buffer\\01-create.js"
+    ],
+    "Set.prototype.add": [
+      "set\\02-add.js"
+    ],
+    "Set.prototype.delete": [
+      "set\\04-delete.js"
+    ],
+    "Set.prototype": [
+      "set-methods\\01-union.js",
+      "set-methods\\02-intersection.js",
+      "set-methods\\03-difference.js",
+      "set-methods\\04-symmetric-difference.js",
+      "set-methods\\05-subset.js",
+      "set-methods\\06-superset.js",
+      "set-methods\\07-disjoint.js",
+      "set-methods\\08-original-unchanged.js",
+      "set-methods\\09-map-set-like.js",
+      "set-methods\\10-real-world-example.js"
+    ],
+    "Set.prototype.union": [
+      "set-methods\\01-union.js",
+      "set-methods\\08-original-unchanged.js"
+    ],
+    "Set.prototype.intersection": [
+      "set-methods\\02-intersection.js",
+      "set-methods\\09-map-set-like.js"
+    ],
+    "Set.prototype.difference": [
+      "set-methods\\03-difference.js",
+      "set-methods\\10-real-world-example.js"
+    ],
+    "Set.prototype.symmetricDifference": [
+      "set-methods\\04-symmetric-difference.js"
+    ],
+    "Set.prototype.isSubsetOf": [
+      "set-methods\\05-subset.js"
+    ],
+    "Set.prototype.isSupersetOf": [
+      "set-methods\\06-superset.js"
+    ],
+    "Set.prototype.isDisjointFrom": [
+      "set-methods\\07-disjoint.js"
+    ],
+    "Int32Array.prototype.join": [
+      "shared-array-buffer\\02-zeroes.js"
+    ],
+    "Int32Array.prototype.buffer": [
+      "shared-array-buffer\\04-identity.js"
+    ],
+    "SharedArrayBuffer.prototype.slice": [
+      "shared-array-buffer\\05-copy-slice.js"
+    ],
+    "Array.prototype.k": [
+      "stable-sort\\01-equal-keys.js",
+      "stable-sort\\02-mixed-keys.js",
+      "stable-sort\\04-descending-ties.js",
+      "stable-sort\\07-tosorted-stable.js"
+    ],
+    "String.prototype.charAt": [
+      "string-basics\\01-char.js"
+    ],
+    "String.prototype.charCodeAt": [
+      "string-basics\\02-code-unit.js",
+      "unicode-strings\\09-code-unit-contrast.js"
+    ],
+    "String.prototype.substring": [
+      "string-basics\\03-substring.js"
+    ],
+    "String.prototype.indexOf": [
+      "string-basics\\05-indexes.js",
+      "string-basics\\06-missing.js"
+    ],
+    "String.prototype.lastIndexOf": [
+      "string-basics\\05-indexes.js"
+    ],
+    "String.prototype.toLowerCase": [
+      "string-basics\\07-case.js"
+    ],
+    "String.prototype.toLocaleLowerCase": [
+      "string-basics\\07-case.js"
+    ],
+    "String.prototype.split": [
+      "string-basics\\08-split-concat.js",
+      "string-raw\\02-cooked-newline.js",
+      "symbol-hooks\\08-search-split.js"
+    ],
+    "String.prototype.concat": [
+      "string-basics\\08-split-concat.js"
+    ],
+    "String.prototype.localeCompare": [
+      "string-basics\\10-real-world-example.js"
+    ],
+    "Number.prototype.toFixed": [
+      "string-basics\\10-real-world-example.js"
+    ],
+    "Number.prototype.toPrecision": [
+      "string-basics\\10-real-world-example.js"
+    ],
+    "Number.prototype.toExponential": [
+      "string-basics\\10-real-world-example.js"
+    ],
+    "String.prototype.endsWith": [
+      "string-ends-with\\01-basic.js",
+      "string-ends-with\\02-case-sensitive.js",
+      "string-ends-with\\03-length-parameter.js",
+      "string-ends-with\\04-domain-suffix.js",
+      "string-ends-with\\05-file-extension.js",
+      "string-ends-with\\06-path.js",
+      "string-ends-with\\07-id-suffix.js",
+      "string-ends-with\\08-content-type.js",
+      "string-ends-with\\10-real-world-example.js"
+    ],
+    "String.prototype.includes": [
+      "string-includes\\01-basic.js",
+      "string-includes\\02-case-sensitive.js",
+      "string-includes\\03-start-position.js",
+      "string-includes\\04-missing.js",
+      "string-includes\\05-keyword-detection.js",
+      "string-includes\\06-url-check.js",
+      "string-includes\\07-input-validation.js",
+      "string-includes\\09-multiple-keywords.js",
+      "string-includes\\10-real-world-example.js"
+    ],
+    "String.prototype.padEnd": [
+      "string-pad-end\\01-basic.js",
+      "string-pad-end\\02-default-space.js",
+      "string-pad-end\\03-column.js",
+      "string-pad-end\\04-label.js",
+      "string-pad-end\\05-receipt.js",
+      "string-pad-end\\06-no-change.js",
+      "string-pad-end\\07-multi-char.js",
+      "string-pad-end\\08-table.js",
+      "string-pad-end\\09-status.js",
+      "string-pad-end\\10-real-world-example.js"
+    ],
+    "String.prototype.padStart": [
+      "string-pad-start\\01-zero-pad.js",
+      "string-pad-start\\02-default-space.js",
+      "string-pad-start\\03-id-format.js",
+      "string-pad-start\\06-mask.js",
+      "string-pad-start\\07-no-change.js",
+      "string-pad-start\\08-multi-char.js",
+      "string-pad-start\\09-table-number.js"
+    ],
+    "String.raw": [
+      "string-raw\\01-raw-newline.js",
+      "string-raw\\03-path.js",
+      "string-raw\\04-substitution.js",
+      "string-raw\\05-unicode-escape.js",
+      "string-raw\\06-raw-object.js",
+      "string-raw\\07-multiple-substitutions.js",
+      "string-raw\\08-missing-substitution.js",
+      "string-raw\\09-substitution-not-escaped.js",
+      "string-raw\\10-real-world-example.js"
+    ],
+    "String.prototype.repeat": [
+      "string-repeat\\01-basic.js",
+      "string-repeat\\02-zero.js",
+      "string-repeat\\03-separator.js",
+      "string-repeat\\04-mask.js",
+      "string-repeat\\05-bar.js",
+      "string-repeat\\06-indent.js",
+      "string-repeat\\07-format-line.js",
+      "string-repeat\\08-repeat-word.js",
+      "string-repeat\\09-dynamic-count.js",
+      "string-repeat\\10-real-world-example.js"
+    ],
+    "String.prototype.startsWith": [
+      "string-starts-with\\01-basic.js",
+      "string-starts-with\\02-case-sensitive.js",
+      "string-starts-with\\03-position.js",
+      "string-starts-with\\04-protocol.js",
+      "string-starts-with\\05-file-prefix.js",
+      "string-starts-with\\06-command.js",
+      "string-starts-with\\07-id-validation.js",
+      "string-starts-with\\08-route.js",
+      "string-starts-with\\09-business-code.js",
+      "string-starts-with\\10-real-world-example.js",
+      "string-trim-start\\10-real-world-example.js"
+    ],
+    "String.prototype.trimEnd": [
+      "string-trim-end\\01-basic.js",
+      "string-trim-end\\02-preserve-start.js",
+      "string-trim-end\\03-tabs.js",
+      "string-trim-end\\04-newlines.js",
+      "string-trim-end\\05-input.js",
+      "string-trim-end\\06-log.js",
+      "string-trim-end\\07-imported-data.js",
+      "string-trim-end\\08-original-unchanged.js",
+      "string-trim-end\\09-compare-trim.js",
+      "string-trim-end\\10-real-world-example.js"
+    ],
+    "String.prototype.trim": [
+      "string-trim-end\\09-compare-trim.js",
+      "string-trim-start\\09-compare-trim.js"
+    ],
+    "String.prototype.trimStart": [
+      "string-trim-start\\01-basic.js",
+      "string-trim-start\\02-preserve-end.js",
+      "string-trim-start\\03-tabs.js",
+      "string-trim-start\\04-newlines.js",
+      "string-trim-start\\05-input.js",
+      "string-trim-start\\06-log.js",
+      "string-trim-start\\07-imported-data.js",
+      "string-trim-start\\08-original-unchanged.js",
+      "string-trim-start\\09-compare-trim.js",
+      "string-trim-start\\10-real-world-example.js"
+    ],
+    "Symbol.toPrimitive": [
+      "symbol-hooks\\01-toprimitive.js"
+    ],
+    "Symbol.hasInstance": [
+      "symbol-hooks\\02-hasinstance.js"
+    ],
+    "Symbol.toStringTag": [
+      "symbol-hooks\\03-tostringtag.js"
+    ],
+    "Symbol.isConcatSpreadable": [
+      "symbol-hooks\\04-concat-spreadable.js"
+    ],
+    "Array.prototype.concat": [
+      "symbol-hooks\\04-concat-spreadable.js"
+    ],
+    "Symbol.species": [
+      "symbol-hooks\\05-species.js"
+    ],
+    "List.prototype.map": [
+      "symbol-hooks\\05-species.js"
+    ],
+    "Symbol.match": [
+      "symbol-hooks\\06-match.js"
+    ],
+    "String.prototype.match": [
+      "symbol-hooks\\06-match.js"
+    ],
+    "Symbol.replace": [
+      "symbol-hooks\\07-replace.js"
+    ],
+    "Symbol.search": [
+      "symbol-hooks\\08-search-split.js"
+    ],
+    "Symbol.split": [
+      "symbol-hooks\\08-search-split.js"
+    ],
+    "String.prototype.search": [
+      "symbol-hooks\\08-search-split.js"
+    ],
+    "Symbol.matchAll": [
+      "symbol-hooks\\09-matchall.js"
+    ],
+    "Symbol.unscopables": [
+      "symbol-hooks\\10-real-world-example.js"
+    ],
+    "WeakMap.prototype.delete": [
+      "symbols-in-weak-collections\\08-delete.js",
+      "weakmap\\03-delete.js"
+    ],
+    "Object.prototype.salary": [
+      "template-literals\\10-real-world-example.js"
+    ],
+    "Object.prototype.bonus": [
+      "template-literals\\10-real-world-example.js"
+    ],
+    "Uint8Array.prototype.at": [
+      "typed-array-modern-methods\\01-at.js",
+      "typed-array-modern-methods\\02-out-of-range.js"
+    ],
+    "Uint8Array.prototype.findLast": [
+      "typed-array-modern-methods\\03-findlast.js"
+    ],
+    "Uint8Array.prototype.findLastIndex": [
+      "typed-array-modern-methods\\04-findlastindex.js"
+    ],
+    "Uint8Array.prototype.toSorted": [
+      "typed-array-modern-methods\\05-tosorted.js",
+      "typed-array-modern-methods\\08-unchanged.js"
+    ],
+    "Uint8Array.prototype.toReversed": [
+      "typed-array-modern-methods\\06-toreversed.js"
+    ],
+    "Int16Array.BYTES_PER_ELEMENT": [
+      "typed-arrays\\06-bytes-per-element.js"
+    ],
+    "Int16Array.prototype.byteLength": [
+      "typed-arrays\\06-bytes-per-element.js"
+    ],
+    "Uint8Array.prototype.subarray": [
+      "typed-arrays\\08-subarray-shared.js"
+    ],
+    "Uint8Array.prototype.slice": [
+      "typed-arrays\\09-slice-copied.js"
+    ],
+    "Uint8Array.prototype.toBase64": [
+      "uint8array-base64\\02-encode.js",
+      "uint8array-base64\\03-empty.js",
+      "uint8array-base64\\04-base64url.js",
+      "uint8array-base64\\09-omit-padding.js",
+      "uint8array-base64\\10-real-world-example.js"
+    ],
+    "Uint8Array.prototype.setFromBase64": [
+      "uint8array-base64\\08-existing-destination.js"
+    ],
+    "Uint8Array.prototype.toHex": [
+      "uint8array-hex\\02-encode.js",
+      "uint8array-hex\\09-leading-zero.js",
+      "uint8array-hex\\10-real-world-example.js"
+    ],
+    "Uint8Array.prototype.setFromHex": [
+      "uint8array-hex\\07-existing-destination.js",
+      "uint8array-hex\\08-bounded-destination.js"
+    ],
+    "String.prototype.codePointAt": [
+      "unicode-strings\\01-code-point.js",
+      "unicode-strings\\09-code-unit-contrast.js"
+    ],
+    "String.fromCodePoint": [
+      "unicode-strings\\02-from-code-point.js"
+    ],
+    "Object.prototype.path": [
+      "weakmap\\10-real-world-example.js"
+    ],
+    "WeakMap.prototype.getOrInsert": [
+      "weakmap-get-or-insert\\01-insert-default.js",
+      "weakmap-get-or-insert\\02-retain-existing.js",
+      "weakmap-get-or-insert\\03-undefined-is-existing.js",
+      "weakmap-get-or-insert\\07-separate-keys.js"
+    ],
+    "WeakSet.prototype.delete": [
+      "weakset\\02-delete.js"
+    ],
+    "WeakSet.prototype.size": [
+      "weakset\\06-no-size.js"
+    ],
+    "String.prototype": [
+      "well-formed-strings\\01-ascii.js",
+      "well-formed-strings\\02-valid-emoji.js",
+      "well-formed-strings\\03-lone-high.js",
+      "well-formed-strings\\04-lone-low.js",
+      "well-formed-strings\\05-repair-high.js",
+      "well-formed-strings\\06-repair-middle.js",
+      "well-formed-strings\\07-unchanged-valid.js",
+      "well-formed-strings\\08-empty.js",
+      "well-formed-strings\\09-original-unchanged.js",
+      "well-formed-strings\\10-real-world-example.js"
+    ],
+    "String.prototype.isWellFormed": [
+      "well-formed-strings\\01-ascii.js",
+      "well-formed-strings\\02-valid-emoji.js",
+      "well-formed-strings\\03-lone-high.js",
+      "well-formed-strings\\04-lone-low.js",
+      "well-formed-strings\\08-empty.js",
+      "well-formed-strings\\09-original-unchanged.js"
+    ],
+    "String.prototype.toWellFormed": [
+      "well-formed-strings\\05-repair-high.js",
+      "well-formed-strings\\06-repair-middle.js",
+      "well-formed-strings\\07-unchanged-valid.js",
+      "well-formed-strings\\08-empty.js",
+      "well-formed-strings\\09-original-unchanged.js",
+      "well-formed-strings\\10-real-world-example.js"
+    ]
+  }
+}
